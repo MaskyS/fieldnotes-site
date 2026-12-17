@@ -1,0 +1,1271 @@
+{
+ "id": "thermal-mass",
+ "kind": "term",
+ "title": "Thermal mass",
+ "pattern": null,
+ "neighbours": null,
+ "terms": [
+  "thermal mass"
+ ],
+ "term_group": "comfort",
+ "aliases_from_vocabulary": [],
+ "computed": {
+  "built": "2026-12-17T13:49:59",
+  "instance_hash": "3b9520222d20e706",
+  "counts": {
+   "instances": 8,
+   "places": 5,
+   "climate_classes": 4,
+   "climates": [
+    "BWh",
+    "Cfb",
+    "Dfa",
+    "Dfb"
+   ],
+   "places_without_climate": 0,
+   "cost_stated_for_instance": 0,
+   "running_cost_stated": 1,
+   "place_build_cost_stated": 1,
+   "claims": 15,
+   "claims_with_kind": 13,
+   "instances_with_no_claim": 3,
+   "seen_and_said": 7,
+   "seen_only": 0,
+   "said_only": 1,
+   "not_current": 1,
+   "follows": 0,
+   "departs": 0
+  },
+  "places": [
+   {
+    "film": "swrez2ZA0cc",
+    "title": "Morris homestead",
+    "where": "Ozarks, Missouri, United States",
+    "country": "United States",
+    "film_year": "2026",
+    "channel": "Kirsten Dirksen",
+    "derived": {
+     "climate": {
+      "koppen": "Dfa",
+      "name": "hot-summer humid continental"
+     },
+     "rain_mm": 1005,
+     "zone": "6b",
+     "elevation_m": null,
+     "from": "Missouri, United States",
+     "note": "Derived from the location the film discloses, not stated by the film."
+    },
+    "figures": {
+     "land area": [
+      {
+       "id": "claim-1",
+       "text": "360-acre homestead built over 20 years",
+       "by": "Kirsten Dirksen",
+       "at": null,
+       "about": null,
+       "scope": "place",
+       "quantity": {
+        "value": 360,
+        "unit": "acre",
+        "of": "land area"
+       }
+      }
+     ]
+    },
+    "claims_total": 6,
+    "claims_with_kind": 0,
+    "link": "?property=swrez2ZA0cc"
+   },
+   {
+    "film": "aucsiGWbEyU",
+    "title": "Mathieu Munsch's earth-and-straw house",
+    "where": "Vosges region, northeastern France",
+    "country": "France",
+    "film_year": "2026",
+    "channel": "Kirsten Dirksen",
+    "derived": {
+     "climate": {
+      "koppen": "Cfb",
+      "name": "temperate oceanic"
+     },
+     "rain_mm": 1058,
+     "zone": "7b",
+     "elevation_m": null,
+     "from": "Vosges, Grand Est, Metropolitan France, France",
+     "note": "Derived from the location the film discloses, not stated by the film."
+    },
+    "figures": {
+     "floor area": [
+      {
+       "id": "claim-2",
+       "text": "50 m² (538 ft²) main house, kept small on purpose",
+       "by": "Mathieu Munsch",
+       "at": 89,
+       "about": null,
+       "scope": "place",
+       "quantity": {
+        "value": 50,
+        "unit": "m2",
+        "of": "floor area"
+       },
+       "text_source": "automatic captions"
+      }
+     ],
+     "build cost": [
+      {
+       "id": "claim-3",
+       "text": "About €15,000 to build the house",
+       "by": "Mathieu Munsch",
+       "at": 83,
+       "about": null,
+       "scope": "place",
+       "quantity": {
+        "value": 15000,
+        "unit": "EUR",
+        "of": "build cost",
+        "approx": true
+       },
+       "text_source": "automatic captions"
+      }
+     ],
+     "running cost": [
+      {
+       "id": "claim-9",
+       "text": "No real living expenses; about €200 a month for going out with friends",
+       "by": "Mathieu Munsch",
+       "at": 2120.84,
+       "about": null,
+       "scope": "place",
+       "quantity": {
+        "value": 200,
+        "unit": "EUR",
+        "of": "running cost",
+        "per": "month",
+        "approx": true
+       },
+       "text_source": "automatic captions"
+      }
+     ],
+     "land price": [
+      {
+       "id": "claim-12",
+       "text": "€35,000 for a south-facing 4,000 m² plot",
+       "by": "Mathieu Munsch",
+       "at": 779.2,
+       "about": null,
+       "scope": "place",
+       "quantity": {
+        "value": 35000,
+        "unit": "EUR",
+        "of": "land price"
+       },
+       "text_source": "automatic captions"
+      }
+     ]
+    },
+    "claims_total": 21,
+    "claims_with_kind": 0,
+    "link": "?property=aucsiGWbEyU"
+   },
+   {
+    "film": "QHpo46tawBs",
+    "title": "Milagro Cohousing, Tucson",
+    "where": "Arizona, United States",
+    "country": "United States",
+    "film_year": "2026",
+    "channel": "Kirsten Dirksen",
+    "derived": {
+     "climate": {
+      "koppen": "BWh",
+      "name": "hot desert"
+     },
+     "rain_mm": 318,
+     "zone": "9b",
+     "elevation_m": 722,
+     "from": "Tucson, Pima County, Arizona, United States",
+     "note": "Derived from the location the film discloses, not stated by the film."
+    },
+    "figures": {
+     "count": [
+      {
+       "id": "k-06",
+       "text": "The founders initially considered putting their two houses on a shared piece of land.",
+       "by": "unnamed speaker",
+       "at": 115.96,
+       "about": null,
+       "scope": "place",
+       "kind": "alternative",
+       "kind_group": "why",
+       "quantity": {
+        "value": 2,
+        "unit": "home",
+        "of": "count"
+       },
+       "text_source": "automatic captions"
+      }
+     ],
+     "age": [
+      {
+       "id": "k-11",
+       "text": "A resident reports living here for 23 years.",
+       "by": "unnamed speaker",
+       "at": 177.88,
+       "about": null,
+       "scope": "place",
+       "kind": "time",
+       "kind_group": "relied on",
+       "quantity": {
+        "value": 23,
+        "unit": "year",
+        "of": "age"
+       },
+       "text_source": "automatic captions"
+      },
+      {
+       "id": "k-12",
+       "text": "A resident moved from Wisconsin, having drawn communities as a child and fallen in love with the Sonoran Desert at age five.",
+       "by": "unnamed speaker",
+       "at": 177.88,
+       "about": null,
+       "scope": "place",
+       "kind": "household",
+       "kind_group": "living",
+       "quantity": {
+        "value": 5,
+        "unit": "year",
+        "of": "age"
+       },
+       "text_source": "automatic captions"
+      },
+      {
+       "id": "k-25",
+       "text": "Beth’s family moved here when her daughter was nine years old.",
+       "by": "Beth",
+       "at": 398.24,
+       "about": null,
+       "scope": "place",
+       "kind": "household",
+       "kind_group": "living",
+       "quantity": {
+        "value": 9,
+        "unit": "year",
+        "of": "age"
+       },
+       "text_source": "automatic captions"
+      },
+      {
+       "id": "k-56",
+       "text": "A resident raised her children in the Midwest and moved to Tucson at age 44, later growing to love it.",
+       "by": "unnamed speaker",
+       "at": 841.52,
+       "about": null,
+       "scope": "place",
+       "kind": "household",
+       "kind_group": "living",
+       "quantity": {
+        "value": 44,
+        "unit": "year",
+        "of": "age"
+       },
+       "text_source": "automatic captions"
+      }
+     ],
+     "build time": [
+      {
+       "id": "k-87",
+       "text": "The description says 28 households have spent 28 years building the community.",
+       "by": "Kirsten Dirksen",
+       "at": null,
+       "about": null,
+       "scope": "place",
+       "kind": "time",
+       "kind_group": "relied on",
+       "doubt": "The description’s 28-year account differs from the film’s 1993 starting point; the periods described may be different.",
+       "quantity": {
+        "value": 28,
+        "unit": "year",
+        "of": "build time"
+       }
+      }
+     ]
+    },
+    "claims_total": 104,
+    "claims_with_kind": 102,
+    "link": "?property=QHpo46tawBs"
+   },
+   {
+    "film": "efI77fzBgvg",
+    "title": "Greater World’s Earthship community",
+    "where": "New Mexico, United States",
+    "country": "United States",
+    "film_year": "2014",
+    "channel": "Kirsten Dirksen",
+    "derived": {
+     "climate": {
+      "koppen": "Dfb",
+      "name": "warm-summer humid continental"
+     },
+     "rain_mm": 371,
+     "zone": "6a",
+     "elevation_m": 2125,
+     "from": "Taos, Taos County, New Mexico, 87571, United States",
+     "note": "Derived from the location the film discloses, not stated by the film."
+    },
+    "figures": {
+     "unit cost": [
+      {
+       "id": "global-price",
+       "text": "Globals cost about $225 per square foot.",
+       "by": "Tom Duke",
+       "at": 951.319,
+       "about": null,
+       "scope": "place",
+       "kind": "fact",
+       "kind_group": "what",
+       "quantity": {
+        "value": 225,
+        "unit": "USD",
+        "of": "unit cost",
+        "per": "ft2",
+        "approx": true
+       },
+       "text_source": "automatic captions"
+      },
+      {
+       "id": "water-delivery-spending",
+       "text": "$200 for a water delivery; about once a year, when it gets really dry, we need a delivery",
+       "by": "Tom Duke",
+       "at": 1670.04,
+       "about": null,
+       "scope": "place",
+       "kind": "upkeep",
+       "kind_group": "living",
+       "quantity": {
+        "value": 200,
+        "unit": "USD",
+        "of": "unit cost",
+        "per": "delivery"
+       },
+       "text_source": "automatic captions"
+      },
+      {
+       "id": "k-113",
+       "text": "Globals cost about $225 per square foot, comparable to a normal house, but save money each year of occupancy.",
+       "by": "Tom Duke",
+       "at": 955.68,
+       "about": null,
+       "scope": "place",
+       "kind": "upkeep",
+       "kind_group": "living",
+       "doubt": "Speaker turns are unmarked; Tom is inferred to give the comparison and savings claim after the question about being cheaper.",
+       "quantity": {
+        "value": 225,
+        "unit": "USD",
+        "of": "unit cost",
+        "per": "ft2",
+        "approx": true
+       },
+       "text_source": "automatic captions"
+      }
+     ],
+     "running cost": [
+      {
+       "id": "propane-spending",
+       "text": "$100 for the propane for my cooking stove",
+       "by": "Tom Duke",
+       "at": 1667.12,
+       "about": null,
+       "scope": "place",
+       "kind": "upkeep",
+       "kind_group": "living",
+       "doubt": "The question is cut; the segment opens with \"$300\" and no period is spoken for the $100 or the total.",
+       "quantity": {
+        "value": 100,
+        "unit": "USD",
+        "of": "running cost"
+       },
+       "text_source": "automatic captions"
+      },
+      {
+       "id": "k-74",
+       "text": "Tom pays $300 a year in utilities.",
+       "by": "Tom Duke",
+       "at": 1656.32,
+       "about": null,
+       "scope": "place",
+       "kind": "upkeep",
+       "kind_group": "living",
+       "quantity": {
+        "value": 300,
+        "unit": "USD",
+        "of": "running cost",
+        "per": "year"
+       },
+       "text_source": "automatic captions"
+      },
+      {
+       "id": "k-75",
+       "text": "Annual utilities comprise $100 for cooking propane and $200 for a water delivery needed about once a year when conditions become very dry.",
+       "by": "Tom Duke",
+       "at": 1667.12,
+       "about": null,
+       "scope": "place",
+       "kind": "upkeep",
+       "kind_group": "living",
+       "quantity": {
+        "value": 100,
+        "unit": "USD",
+        "of": "running cost",
+        "per": "year"
+       },
+       "text_source": "automatic captions"
+      }
+     ],
+     "other": [
+      {
+       "id": "k-19",
+       "text": "The Global design grew out of 40 years of Mike Reynolds’s architectural research.",
+       "by": "Tom Duke",
+       "at": 531.16,
+       "about": null,
+       "scope": "place",
+       "kind": "skill",
+       "kind_group": "relied on",
+       "quantity": {
+        "value": 40,
+        "unit": "year",
+        "of": "other"
+       },
+       "text_source": "automatic captions"
+      },
+      {
+       "id": "k-84",
+       "text": "Twenty years earlier, people could put $1,000 down on land here and start building the same day.",
+       "by": "Tom Duke",
+       "at": 1801.48,
+       "about": null,
+       "scope": "place",
+       "kind": "land",
+       "kind_group": "relied on",
+       "quantity": {
+        "value": 1000,
+        "unit": "USD",
+        "of": "other"
+       },
+       "text_source": "automatic captions"
+      },
+      {
+       "id": "k-94",
+       "text": "Earlier houses sometimes fell to 65 degrees, against the expected year-round 70 degrees.",
+       "by": "Tom Duke",
+       "at": 1997.76,
+       "about": null,
+       "scope": "place",
+       "kind": "climate",
+       "kind_group": "living",
+       "doubt": "Fahrenheit is inferred; the speaker says degrees without naming the scale.",
+       "quantity": {
+        "value": 65,
+        "unit": "F",
+        "of": "other"
+       },
+       "text_source": "automatic captions"
+      },
+      {
+       "id": "k-110",
+       "text": "The community is 20 minutes outside Taos on the high desert mesa, yet its technology draws visitors from around the world.",
+       "by": "Tom Duke",
+       "at": 2389.92,
+       "about": null,
+       "scope": "place",
+       "kind": "household",
+       "kind_group": "living",
+       "quantity": {
+        "value": 20,
+        "unit": "minute",
+        "of": "other"
+       },
+       "text_source": "automatic captions"
+      }
+     ],
+     "rainfall": [
+      {
+       "id": "k-41",
+       "text": "Tom finds living on eight inches of annual rain difficult, though some manage it; he believes 12 inches would support any American.",
+       "by": "Tom Duke",
+       "at": 932.639,
+       "about": null,
+       "scope": "place",
+       "kind": "climate",
+       "kind_group": "living",
+       "doubt": "Tom earlier estimates annual rainfall at nine inches.",
+       "quantity": {
+        "value": 8,
+        "unit": "in",
+        "of": "rainfall",
+        "per": "year"
+       },
+       "text_source": "automatic captions"
+      }
+     ],
+     "count": [
+      {
+       "id": "k-44",
+       "text": "Tom came from Los Angeles when the community had only about 25 houses and initially felt he needed to be in survival mode.",
+       "by": "Tom Duke",
+       "at": 1031.6,
+       "about": null,
+       "scope": "place",
+       "kind": "household",
+       "kind_group": "living",
+       "quantity": {
+        "value": 25,
+        "unit": "home",
+        "of": "count",
+        "approx": true
+       },
+       "text_source": "automatic captions"
+      },
+      {
+       "id": "k-82",
+       "text": "On their land in another Earthship community, Tom is building with his two sons to teach them the construction techniques.",
+       "by": "Tom Duke",
+       "at": 1762.96,
+       "about": null,
+       "scope": "place",
+       "kind": "skill",
+       "kind_group": "relied on",
+       "quantity": {
+        "value": 2,
+        "unit": "person",
+        "of": "count"
+       },
+       "text_source": "automatic captions"
+      },
+      {
+       "id": "k-112",
+       "text": "When their first son was born, they built their two-bedroom dream house on the property.",
+       "by": "Kirsten Dirksen",
+       "at": null,
+       "about": null,
+       "scope": "place",
+       "kind": "household",
+       "kind_group": "living",
+       "quantity": {
+        "value": 2,
+        "unit": "room",
+        "of": "count"
+       }
+      }
+     ],
+     "age": [
+      {
+       "id": "k-111",
+       "text": "Sixteen years earlier, after over a decade playing professional volleyball, Tom bought land here with his wife and began building a storage-shed-sized Earthship.",
+       "by": "Kirsten Dirksen",
+       "at": null,
+       "about": null,
+       "scope": "place",
+       "kind": "land",
+       "kind_group": "relied on",
+       "quantity": {
+        "value": 16,
+        "unit": "year",
+        "of": "age"
+       }
+      }
+     ]
+    },
+    "claims_total": 172,
+    "claims_with_kind": 172,
+    "link": "?property=efI77fzBgvg"
+   },
+   {
+    "film": "VBspR2p0YYM",
+    "title": "Rob Torcellini’s backyard aquaponic greenhouse",
+    "where": "Connecticut, United States",
+    "country": "United States",
+    "film_year": "2011",
+    "channel": "Kirsten Dirksen",
+    "derived": {
+     "climate": {
+      "koppen": "Dfa",
+      "name": "hot-summer humid continental"
+     },
+     "rain_mm": 1196,
+     "zone": "6b",
+     "elevation_m": null,
+     "from": "Connecticut, United States",
+     "note": "Derived from the location the film discloses, not stated by the film."
+    },
+    "figures": {},
+    "claims_total": 43,
+    "claims_with_kind": 0,
+    "link": "?property=VBspR2p0YYM"
+   }
+  ],
+  "instances": [
+   {
+    "id": "swrez2ZA0cc/masonry-mass",
+    "film": "swrez2ZA0cc",
+    "feature": "masonry-mass",
+    "title": "Masonry and thermal mass",
+    "place_title": "Upstairs living & kitchen",
+    "part_of": null,
+    "phase": "current",
+    "category": "Climate",
+    "terms": [
+     "concrete",
+     "insulation",
+     "thermal mass",
+     "insulated concrete form"
+    ],
+    "evidence_status": "visual_and_spoken",
+    "seen_or_said": "seen and said",
+    "description": "Josh describes an insulated-concrete-form structure with concrete between insulation layers and credits that thermal mass with moderating indoor temperature.",
+    "unknown": "The complete wall assembly is not visible in the finished room; thermal performance is a speaker claim.",
+    "thumbnail": "review/sample-0305.jpg",
+    "moments": {
+     "frames": [
+      1100.7,
+      1110.94
+     ],
+     "spoken": [
+      [
+       1089,
+       1115
+      ]
+     ]
+    },
+    "claims": [],
+    "figures": [],
+    "kinded": {},
+    "parts_counted": []
+   },
+   {
+    "id": "swrez2ZA0cc/dark-floor",
+    "film": "swrez2ZA0cc",
+    "feature": "dark-floor",
+    "title": "Dark tiled floor",
+    "place_title": "Upstairs living & kitchen",
+    "part_of": null,
+    "phase": "current",
+    "category": "Climate",
+    "terms": [
+     "tile",
+     "floor",
+     "passive solar",
+     "thermal mass"
+    ],
+    "evidence_status": "visual_and_spoken",
+    "seen_or_said": "seen and said",
+    "description": "The tiled floor is visible. Josh says its dark color was chosen to absorb winter sun, while the higher summer sun should avoid heating it.",
+    "unknown": "Dimensions and performance have not been independently measured.",
+    "thumbnail": "review/sample-0319.jpg",
+    "moments": {
+     "frames": [
+      1164.0,
+      1176.01
+     ],
+     "spoken": [
+      [
+       1163,
+       1178
+      ]
+     ]
+    },
+    "claims": [],
+    "figures": [],
+    "kinded": {},
+    "parts_counted": []
+   },
+   {
+    "id": "aucsiGWbEyU/thermal-mass",
+    "film": "aucsiGWbEyU",
+    "feature": "thermal-mass",
+    "title": "Earthen interior used as a heat store",
+    "place_title": "Main earth-and-straw house",
+    "part_of": null,
+    "phase": "current",
+    "category": "Climate",
+    "terms": [
+     "earth",
+     "thermal mass"
+    ],
+    "evidence_status": "visual_and_spoken",
+    "seen_or_said": "seen and said",
+    "description": "The house combines straw insulation with a substantial mass of earth inside, including the floor, and stone behind the stove to absorb warmth and release it after the fire goes out. Mathieu says three small logs provide enough heat for a whole day; after the previous day's fire, he reports 18° indoors and 0° outdoors [about 64°F and 32°F, assuming Celsius]. Sunlight also warms the earthen floor beside the windows, without underfloor heating.",
+    "unknown": "The scale is not spoken explicitly, and no thermometer or continuous record verifies the claim.",
+    "thumbnail": "review/aucsiGWbEyU/sample-0051.jpg",
+    "moments": {
+     "frames": [
+      185.93,
+      192.0,
+      195.37
+     ],
+     "spoken": [
+      [
+       182.52,
+       222.44
+      ],
+      [
+       247.72,
+       255.92
+      ],
+      [
+       287.84,
+       299.16
+      ]
+     ]
+    },
+    "claims": [],
+    "figures": [],
+    "kinded": {},
+    "parts_counted": []
+   },
+   {
+    "id": "QHpo46tawBs/beth-scored-concrete",
+    "film": "QHpo46tawBs",
+    "feature": "beth-scored-concrete",
+    "title": "Scored concrete floor in Beth’s living area",
+    "place_title": "Beth’s home",
+    "part_of": {
+     "id": "beth-compact-home",
+     "title": "Beth’s approximately 1,500-square-foot home"
+    },
+    "phase": "current",
+    "category": "Materials",
+    "terms": [
+     "concrete",
+     "floor",
+     "thermal mass"
+    ],
+    "evidence_status": "visual_and_spoken",
+    "seen_or_said": "seen and said",
+    "description": "The living area uses concrete as the finished floor, scored into large sections. Beth says it stays cool in warm weather and warm in winter.",
+    "unknown": "Finish product, slab thickness, subfloor insulation and heating method are not established.",
+    "thumbnail": "review/QHpo46tawBs/sample-0132.jpg",
+    "moments": {
+     "frames": [
+      473.7,
+      480.0
+     ],
+     "spoken": [
+      [
+       471.6,
+       479.2
+      ]
+     ]
+    },
+    "claims": [
+     {
+      "id": "k-31",
+      "text": "Beth says the concrete floor stays cool and is warm in winter.",
+      "by": "Beth",
+      "at": 471.6,
+      "about": "beth-scored-concrete",
+      "scope": "feature",
+      "kind": "climate",
+      "kind_group": "living",
+      "text_source": "automatic captions"
+     }
+    ],
+    "figures": [],
+    "kinded": {
+     "living": [
+      "k-31"
+     ]
+    },
+    "parts_counted": []
+   },
+   {
+    "id": "QHpo46tawBs/beth-adobe-mass",
+    "film": "QHpo46tawBs",
+    "feature": "beth-adobe-mass",
+    "title": "Deep adobe window reveals and claimed thermal moderation",
+    "place_title": "Beth’s home",
+    "part_of": {
+     "id": "beth-compact-home",
+     "title": "Beth’s approximately 1,500-square-foot home"
+    },
+    "phase": "current",
+    "category": "Climate",
+    "terms": [
+     "adobe",
+     "thermal mass",
+     "wall"
+    ],
+    "evidence_status": "visual_and_spoken",
+    "seen_or_said": "seen and said",
+    "description": "Beth credits the combination of thick adobe walls and solar with energy bills of about $25 a month. She agrees that the house stays cool without air conditioning running during the visit, and says the walls also retain heat once the house has been heated.",
+    "unknown": "Wall thickness, indoor temperature and thermal properties are unmeasured; the visit does not prove year-round cooling performance.",
+    "thumbnail": "review/QHpo46tawBs/sample-0138.jpg",
+    "moments": {
+     "frames": [
+      498.2,
+      516.0,
+      540.0
+     ],
+     "spoken": [
+      [
+       492.04,
+       507
+      ],
+      [
+       531.32,
+       547.72
+      ]
+     ]
+    },
+    "claims": [
+     {
+      "id": "beth-bill",
+      "text": "Energy bills about $25 a month",
+      "by": "Beth",
+      "at": 498.4,
+      "about": "beth-adobe-mass",
+      "scope": "feature",
+      "kind": "upkeep",
+      "kind_group": "living",
+      "quantity": {
+       "value": 25,
+       "unit": "USD",
+       "of": "running cost",
+       "per": "month",
+       "approx": true
+      },
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "claim-beth-energy-bill",
+      "text": "Beth’s reported $25 monthly energy bill",
+      "by": "unnamed speaker",
+      "at": 498.4,
+      "about": "beth-adobe-mass",
+      "scope": "feature",
+      "kind": "upkeep",
+      "kind_group": "living",
+      "quantity": {
+       "value": 25,
+       "unit": "USD",
+       "of": "running cost",
+       "per": "month"
+      },
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "k-33",
+      "text": "Beth attributes energy bills of about $25 a month to the combination of adobe and solar.",
+      "by": "Beth",
+      "at": 498.4,
+      "about": "beth-adobe-mass",
+      "scope": "feature",
+      "kind": "upkeep",
+      "kind_group": "living",
+      "quantity": {
+       "value": 25,
+       "unit": "USD",
+       "of": "running cost",
+       "per": "month",
+       "approx": true
+      },
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "k-35",
+      "text": "Beth agrees her house stays cool without air conditioning because of its thick adobe walls.",
+      "by": "Beth",
+      "at": 534.839,
+      "about": "beth-adobe-mass",
+      "scope": "feature",
+      "kind": "climate",
+      "kind_group": "living",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "k-92",
+      "text": "Beth says the adobe walls also retain heat after the house is heated.",
+      "by": "Beth",
+      "at": 541.24,
+      "about": "beth-adobe-mass",
+      "scope": "feature",
+      "kind": "climate",
+      "kind_group": "living",
+      "text_source": "automatic captions"
+     }
+    ],
+    "figures": [
+     {
+      "id": "beth-bill",
+      "text": "Energy bills about $25 a month",
+      "by": "Beth",
+      "at": 498.4,
+      "about": "beth-adobe-mass",
+      "scope": "feature",
+      "kind": "upkeep",
+      "kind_group": "living",
+      "quantity": {
+       "value": 25,
+       "unit": "USD",
+       "of": "running cost",
+       "per": "month",
+       "approx": true
+      },
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "claim-beth-energy-bill",
+      "text": "Beth’s reported $25 monthly energy bill",
+      "by": "unnamed speaker",
+      "at": 498.4,
+      "about": "beth-adobe-mass",
+      "scope": "feature",
+      "kind": "upkeep",
+      "kind_group": "living",
+      "quantity": {
+       "value": 25,
+       "unit": "USD",
+       "of": "running cost",
+       "per": "month"
+      },
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "k-33",
+      "text": "Beth attributes energy bills of about $25 a month to the combination of adobe and solar.",
+      "by": "Beth",
+      "at": 498.4,
+      "about": "beth-adobe-mass",
+      "scope": "feature",
+      "kind": "upkeep",
+      "kind_group": "living",
+      "quantity": {
+       "value": 25,
+       "unit": "USD",
+       "of": "running cost",
+       "per": "month",
+       "approx": true
+      },
+      "text_source": "automatic captions"
+     }
+    ],
+    "kinded": {
+     "living": [
+      "beth-bill",
+      "claim-beth-energy-bill",
+      "k-33",
+      "k-35",
+      "k-92"
+     ]
+    },
+    "parts_counted": []
+   },
+   {
+    "id": "efI77fzBgvg/global-mass-wall",
+    "film": "efI77fzBgvg",
+    "feature": "global-mass-wall",
+    "title": "Plaster-covered tire thermal-mass walls",
+    "place_title": "Global demonstration house, resident unnamed",
+    "part_of": null,
+    "phase": "current",
+    "category": "Climate",
+    "terms": [
+     "tyres",
+     "earth",
+     "cement",
+     "thermal mass",
+     "wall"
+    ],
+    "evidence_status": "visual_and_spoken",
+    "seen_or_said": "seen and said",
+    "description": "Tom Duke describes the Global’s thick tire walls and surrounding earth as thermal mass that holds the house around 70°F [21°C]; winter sun reaches deep inside to warm the walls, which release heat at night. He initially doubted the effect but says he can feel warmth coming from the walls on winter evenings. Free tires are covered with colored cement plaster to give the interior a conventional finish, addressing people’s reluctance to live with exposed tires and cans. Tom puts construction of a complete Global at about $225 per square foot [$2,422 per square metre], comparable to a conventional house, with savings during occupancy and opportunities to reduce the initial cost through the owner’s labor.",
+    "unknown": "The tires, wall section, thermal capacity and claimed stable temperature are not independently visible or measured.",
+    "thumbnail": "review/efI77fzBgvg/sample-0129.jpg",
+    "moments": {
+     "frames": [
+      551.3,
+      691.12,
+      705.69
+     ],
+     "spoken": [
+      [
+       554.19,
+       566
+      ],
+      [
+       572.27,
+       588
+      ],
+      [
+       690,
+       708.5
+      ]
+     ]
+    },
+    "claims": [
+     {
+      "id": "global-temperature",
+      "text": "The Global stays around 70 degrees.",
+      "by": "Tom Duke",
+      "at": 525,
+      "about": "global-mass-wall",
+      "scope": "feature",
+      "kind": "climate",
+      "kind_group": "living",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "k-20",
+      "text": "Massive tire walls and surrounding earth keep the house at a stable temperature.",
+      "by": "Tom Duke",
+      "at": 552,
+      "about": "global-mass-wall",
+      "scope": "feature",
+      "kind": "climate",
+      "kind_group": "living",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "k-21",
+      "text": "Winter sun reaches deep inside, heating the mass walls, which release the stored heat at night.",
+      "by": "Tom Duke",
+      "at": 570.24,
+      "about": "global-mass-wall",
+      "scope": "feature",
+      "kind": "reason",
+      "kind_group": "why",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "k-22",
+      "text": "Tom initially found heat-storing walls hard to believe, but says he can feel them releasing warmth on winter evenings.",
+      "by": "Tom Duke",
+      "at": 579.88,
+      "about": "global-mass-wall",
+      "scope": "feature",
+      "kind": "lesson",
+      "kind_group": "living",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "k-30",
+      "text": "They cover free tire thermal-mass walls with coloured cement so the surfaces resemble normal walls.",
+      "by": "Tom Duke",
+      "at": 697.76,
+      "about": "global-mass-wall",
+      "scope": "feature",
+      "kind": "sourcing",
+      "kind_group": "relied on",
+      "text_source": "automatic captions"
+     }
+    ],
+    "figures": [],
+    "kinded": {
+     "living": [
+      "global-temperature",
+      "k-20",
+      "k-22"
+     ],
+     "relied on": [
+      "k-30"
+     ],
+     "why": [
+      "k-21"
+     ]
+    },
+    "parts_counted": []
+   },
+   {
+    "id": "efI77fzBgvg/duke-adobe-tires",
+    "film": "efI77fzBgvg",
+    "feature": "duke-adobe-tires",
+    "title": "Rounded adobe-covered tire wall",
+    "place_title": "Duke living and kitchen space",
+    "part_of": null,
+    "phase": "current",
+    "category": "Materials",
+    "terms": [
+     "adobe",
+     "tyres",
+     "wall",
+     "thermal mass"
+    ],
+    "evidence_status": "visual_and_spoken",
+    "seen_or_said": "seen and said",
+    "description": "Tom Duke says the house’s walls are built from tires covered with adobe mud, including a freestanding wall in the living space. Winter sunlight heats that wall, which stores the energy and releases it after dark; Tom regards it as a principal heat store for the house.",
+    "unknown": "Tires and adobe recipe are concealed; structural role and measured heat storage are not established.",
+    "thumbnail": "review/efI77fzBgvg/sample-0211.jpg",
+    "moments": {
+     "frames": [
+      1248.0,
+      1252.85,
+      1259.99
+     ],
+     "spoken": [
+      [
+       1235.84,
+       1267
+      ]
+     ]
+    },
+    "claims": [
+     {
+      "id": "duke-wall-material",
+      "text": "The house walls are tires covered in adobe mud.",
+      "by": "Tom Duke",
+      "at": 1235.84,
+      "about": "duke-adobe-tires",
+      "scope": "feature",
+      "kind": "fact",
+      "kind_group": "what",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "k-56",
+      "text": "The freestanding tire wall absorbs winter sunlight and releases that heat at night, acting as the house’s heat store.",
+      "by": "Tom Duke",
+      "at": 1245.4,
+      "about": "duke-adobe-tires",
+      "scope": "feature",
+      "kind": "reason",
+      "kind_group": "why",
+      "text_source": "automatic captions"
+     }
+    ],
+    "figures": [],
+    "kinded": {
+     "what": [
+      "duke-wall-material"
+     ],
+     "why": [
+      "k-56"
+     ]
+    },
+    "parts_counted": []
+   },
+   {
+    "id": "VBspR2p0YYM/heat-storage-tank",
+    "film": "VBspR2p0YYM",
+    "feature": "heat-storage-tank",
+    "title": "Original water tank as heat sink",
+    "place_title": "Aquaponic greenhouse",
+    "part_of": {
+     "id": "greenhouse",
+     "title": "Backyard hobby greenhouse"
+    },
+    "phase": "historical",
+    "category": "Climate",
+    "terms": [
+     "tank",
+     "thermal mass"
+    ],
+    "evidence_status": "spoken_only",
+    "seen_or_said": "said, not shown",
+    "description": "Rob added a large water tank as a heat sink to help maintain the greenhouse temperature. When mosquitoes began breeding in it, he introduced fish to control them; the resulting need to clean the fish water led him towards aquaponics.",
+    "unknown": "The original tank is not securely identified among current vessels; capacity and thermal performance are unknown.",
+    "thumbnail": "review/VBspR2p0YYM/sample-0006.jpg",
+    "moments": {
+     "frames": [
+      21.5,
+      26.5
+     ],
+     "spoken": [
+      [
+       14.36,
+       27.8
+      ]
+     ]
+    },
+    "claims": [
+     {
+      "id": "heat-sink",
+      "text": "The original water tank helped maintain greenhouse temperature.",
+      "by": "Rob Torcellini",
+      "at": 14.36,
+      "about": "heat-storage-tank",
+      "scope": "feature",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "mosquitoes",
+      "text": "Fish were introduced to control mosquitoes breeding in the tank.",
+      "by": "Rob Torcellini",
+      "at": 20.64,
+      "about": "heat-storage-tank",
+      "scope": "feature",
+      "text_source": "automatic captions"
+     }
+    ],
+    "figures": [],
+    "kinded": {},
+    "parts_counted": []
+   }
+  ]
+ },
+ "synthesis": {
+  "written_by": "codex",
+  "instance_hash": "ed08e34a870cd846",
+  "sentences": [
+   {
+    "text": "Josh and Beth credit concrete or adobe with keeping homes cool, while Mathieu and Tom describe storing heat for later warmth.",
+    "cites": [
+     "swrez2ZA0cc/masonry-mass",
+     "QHpo46tawBs/beth-adobe-mass",
+     "aucsiGWbEyU/thermal-mass",
+     "efI77fzBgvg/global-mass-wall",
+     "efI77fzBgvg/duke-adobe-tires"
+    ]
+   },
+   {
+    "text": "Josh and Mathieu pair mass with insulation; Mathieu uses stove heat, while Tom and Josh describe capturing winter sun.",
+    "cites": [
+     "swrez2ZA0cc/masonry-mass",
+     "aucsiGWbEyU/thermal-mass",
+     "efI77fzBgvg/global-mass-wall",
+     "swrez2ZA0cc/dark-floor"
+    ]
+   },
+   {
+    "text": "These accounts concern house walls and floors, whereas Rob recalls adding a water tank to moderate greenhouse temperature.",
+    "cites": [
+     "swrez2ZA0cc/masonry-mass",
+     "swrez2ZA0cc/dark-floor",
+     "aucsiGWbEyU/thermal-mass",
+     "QHpo46tawBs/beth-adobe-mass",
+     "QHpo46tawBs/beth-scored-concrete",
+     "efI77fzBgvg/global-mass-wall",
+     "efI77fzBgvg/duke-adobe-tires",
+     "VBspR2p0YYM/heat-storage-tank"
+    ]
+   }
+  ],
+  "stale": true,
+  "published": true,
+  "rejected": [],
+  "changed_rows": [
+   "QHpo46tawBs/beth-adobe-mass",
+   "QHpo46tawBs/beth-scored-concrete",
+   "aucsiGWbEyU/thermal-mass",
+   "efI77fzBgvg/duke-adobe-tires",
+   "efI77fzBgvg/global-mass-wall"
+  ]
+ },
+ "aliases": [],
+ "lineage": [],
+ "gloss": {
+  "text": "Mathieu describes thermal mass as earth inside the house acting as a heat battery.",
+  "evidence": {
+   "film": "aucsiGWbEyU",
+   "at": 201.76,
+   "quote": "there's so much earth inside the house then that means that it acts more like as a heat battery."
+  },
+  "status": "proposed"
+ },
+ "checks": [
+  {
+   "rule": "stale",
+   "where": "synthesis",
+   "message": "written from instance set ed08e34a870cd846, current is 3b9520222d20e706"
+  }
+ ]
+}

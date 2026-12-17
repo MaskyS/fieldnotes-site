@@ -1,0 +1,508 @@
+{
+ "id": "apl-68",
+ "kind": "pattern",
+ "title": "Connected Play",
+ "pattern": {
+  "id": "apl-68",
+  "number": 68,
+  "name": "Connected Play",
+  "band": "towns",
+  "section": "Local Recreation",
+  "confidence": "medium",
+  "page": 341,
+  "problem": "If children don’t play enough with other children during the first five years of life, there is a great chance that they will have some kind of mental illness later in their lives.",
+  "solution": "Lay out common land, paths, gardens, and bridges so that groups of at least 64 households are connected by a swath of land that does not cross traffic. Establish this land as the connected play space for the children in these households.",
+  "url": "https://patternlanguage.cc/Patterns/Connected-Play-(68)",
+  "attribution": "Christopher Alexander, Sara Ishikawa, Murray Silverstein et al., A Pattern Language: Towns, Buildings, Construction (Oxford University Press, 1977); text via patternlanguage.cc, under its LICENSE",
+  "licence": "non-commercial, attribution",
+  "gloss": null,
+  "cite": "Christopher Alexander, Sara Ishikawa, Murray Silverstein et al., A Pattern Language: Towns, Buildings, Construction (Oxford University Press, 1977)",
+  "via": "https://patternlanguage.cc",
+  "licence_url": "https://patternlanguage.cc/LICENSE",
+  "orientation": false
+ },
+ "neighbours": {
+  "above": [
+   {
+    "id": "apl-67",
+    "number": 67,
+    "name": "Common Land",
+    "band": "towns",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Common-Land-(67)",
+    "said_by": [
+     "apl-67",
+     "apl-68"
+    ],
+    "text": [
+     "and connect the different and adjacent pieces of common land to one another to form swaths of connected play space - Connected Play (68).",
+     "suppose the common land that connects clusters to one another is being provided - Common Land (67)."
+    ],
+    "places": [
+     {
+      "film": "QHpo46tawBs",
+      "title": "Milagro Cohousing, Tucson",
+      "features": [
+       "common-lawn"
+      ]
+     }
+    ],
+    "both_here": [
+     {
+      "film": "QHpo46tawBs",
+      "title": "Milagro Cohousing, Tucson"
+     }
+    ]
+   },
+   {
+    "id": "apl-35",
+    "number": 35,
+    "name": "Household Mix",
+    "band": "towns",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Household-Mix-(35)",
+    "said_by": [
+     "apl-35"
+    ],
+    "text": [
+     "Make especially sure there are provisions for old people in every neighborhood - Old People Everywhere (40), and that even with this mix, young children will have enough playmates - Connected Play (68);"
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-39",
+    "number": 39,
+    "name": "Housing Hill",
+    "band": "towns",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Housing-Hill-(39)",
+    "said_by": [
+     "apl-39"
+    ],
+    "text": [
+     "and place the common land right at the bottom of the stair with playgrounds, flowers and vegetables for everyone - Common Land (67), Connected Play (68), Vegetable Garden (177) ..."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-57",
+    "number": 57,
+    "name": "Children in the City",
+    "band": "towns",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Children-in-the-City-(57)",
+    "said_by": [
+     "apl-57"
+    ],
+    "text": [
+     "make it touch the children's place all along the path -- Connected Play (68), Adventure Playground (73), Shopfront Schools (85), Children's Home (86), but also make it touch other phases of the life cycle -- Old People Everywhere (40), Work Community (41), University as a Marketplace (43), Grave Sites (70), Local Sports (72), Animals (74), Teenage Society (84) ..."
+    ],
+    "places": [],
+    "both_here": []
+   }
+  ],
+  "below": [
+   {
+    "id": "apl-37",
+    "number": 37,
+    "name": "House Cluster",
+    "band": "towns",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/House-Cluster-(37)",
+    "said_by": [
+     "apl-68"
+    ],
+    "text": [
+     "Do this by connecting several House Cluster (37) with Green Streets (51) and safe paths."
+    ],
+    "places": [
+     {
+      "film": "QHpo46tawBs",
+      "title": "Milagro Cohousing, Tucson",
+      "features": [
+       "clustered-households"
+      ]
+     }
+    ],
+    "both_here": [
+     {
+      "film": "QHpo46tawBs",
+      "title": "Milagro Cohousing, Tucson"
+     }
+    ]
+   },
+   {
+    "id": "apl-51",
+    "number": 51,
+    "name": "Green Streets",
+    "band": "towns",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Green-Streets-(51)",
+    "said_by": [
+     "apl-68"
+    ],
+    "text": [
+     "Do this by connecting several House Cluster (37) with Green Streets (51) and safe paths."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-71",
+    "number": 71,
+    "name": "Still Water",
+    "band": "towns",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Still-Water-(71)",
+    "said_by": [
+     "apl-68"
+    ],
+    "text": [
+     "Within the play space, make sure the children have access to mud, and plants, and animals, and water - Still Water (71), Animals (74);"
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-73",
+    "number": 73,
+    "name": "Adventure Playground",
+    "band": "towns",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Adventure-Playground-(73)",
+    "said_by": [
+     "apl-68",
+     "apl-73"
+    ],
+    "text": [
+     "set aside one area where there is all kinds of junk that they can use to make things - Adventure Playground (73) ...",
+     "inside the local neighborhood, even if there is common land where children can meet and play - Common Land (67), Connected Play (68);"
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-74",
+    "number": 74,
+    "name": "Animals",
+    "band": "towns",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Animals-(74)",
+    "said_by": [
+     "apl-68"
+    ],
+    "text": [
+     "Within the play space, make sure the children have access to mud, and plants, and animals, and water - Still Water (71), Animals (74);"
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-86",
+    "number": 86,
+    "name": "Children's Home",
+    "band": "towns",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Children's-Home-(86)",
+    "said_by": [
+     "apl-68",
+     "apl-86"
+    ],
+    "text": [
+     "Place the local Children's Home (86) in this play space.",
+     "The children, especially the young ones, are helped in their relation to the world by the patterns Children in the City (57) and Connected Play (68)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-137",
+    "number": 137,
+    "name": "Children's Realm",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Children's-Realm-(137)",
+    "said_by": [
+     "apl-137"
+    ],
+    "text": [
+     "It is that component of Connected Play (68) which acts within the individual houses."
+    ],
+    "places": [],
+    "both_here": []
+   }
+  ]
+ },
+ "terms": null,
+ "term_group": null,
+ "aliases_from_vocabulary": [],
+ "computed": {
+  "built": "2026-12-17T13:49:59",
+  "instance_hash": "348bd7b3d12a2c7f",
+  "counts": {
+   "instances": 1,
+   "places": 1,
+   "climate_classes": 1,
+   "climates": [
+    "BWh"
+   ],
+   "places_without_climate": 0,
+   "cost_stated_for_instance": 0,
+   "running_cost_stated": 0,
+   "place_build_cost_stated": 0,
+   "claims": 3,
+   "claims_with_kind": 3,
+   "instances_with_no_claim": 0,
+   "seen_and_said": 1,
+   "seen_only": 0,
+   "said_only": 0,
+   "not_current": 0,
+   "follows": 1,
+   "departs": 0
+  },
+  "places": [
+   {
+    "film": "QHpo46tawBs",
+    "title": "Milagro Cohousing, Tucson",
+    "where": "Arizona, United States",
+    "country": "United States",
+    "film_year": "2026",
+    "channel": "Kirsten Dirksen",
+    "derived": {
+     "climate": {
+      "koppen": "BWh",
+      "name": "hot desert"
+     },
+     "rain_mm": 318,
+     "zone": "9b",
+     "elevation_m": 722,
+     "from": "Tucson, Pima County, Arizona, United States",
+     "note": "Derived from the location the film discloses, not stated by the film."
+    },
+    "figures": {
+     "count": [
+      {
+       "id": "k-06",
+       "text": "The founders initially considered putting their two houses on a shared piece of land.",
+       "by": "unnamed speaker",
+       "at": 115.96,
+       "about": null,
+       "scope": "place",
+       "kind": "alternative",
+       "kind_group": "why",
+       "quantity": {
+        "value": 2,
+        "unit": "home",
+        "of": "count"
+       },
+       "text_source": "automatic captions"
+      }
+     ],
+     "age": [
+      {
+       "id": "k-11",
+       "text": "A resident reports living here for 23 years.",
+       "by": "unnamed speaker",
+       "at": 177.88,
+       "about": null,
+       "scope": "place",
+       "kind": "time",
+       "kind_group": "relied on",
+       "quantity": {
+        "value": 23,
+        "unit": "year",
+        "of": "age"
+       },
+       "text_source": "automatic captions"
+      },
+      {
+       "id": "k-12",
+       "text": "A resident moved from Wisconsin, having drawn communities as a child and fallen in love with the Sonoran Desert at age five.",
+       "by": "unnamed speaker",
+       "at": 177.88,
+       "about": null,
+       "scope": "place",
+       "kind": "household",
+       "kind_group": "living",
+       "quantity": {
+        "value": 5,
+        "unit": "year",
+        "of": "age"
+       },
+       "text_source": "automatic captions"
+      },
+      {
+       "id": "k-25",
+       "text": "Beth’s family moved here when her daughter was nine years old.",
+       "by": "Beth",
+       "at": 398.24,
+       "about": null,
+       "scope": "place",
+       "kind": "household",
+       "kind_group": "living",
+       "quantity": {
+        "value": 9,
+        "unit": "year",
+        "of": "age"
+       },
+       "text_source": "automatic captions"
+      },
+      {
+       "id": "k-56",
+       "text": "A resident raised her children in the Midwest and moved to Tucson at age 44, later growing to love it.",
+       "by": "unnamed speaker",
+       "at": 841.52,
+       "about": null,
+       "scope": "place",
+       "kind": "household",
+       "kind_group": "living",
+       "quantity": {
+        "value": 44,
+        "unit": "year",
+        "of": "age"
+       },
+       "text_source": "automatic captions"
+      }
+     ],
+     "build time": [
+      {
+       "id": "k-87",
+       "text": "The description says 28 households have spent 28 years building the community.",
+       "by": "Kirsten Dirksen",
+       "at": null,
+       "about": null,
+       "scope": "place",
+       "kind": "time",
+       "kind_group": "relied on",
+       "doubt": "The description’s 28-year account differs from the film’s 1993 starting point; the periods described may be different.",
+       "quantity": {
+        "value": 28,
+        "unit": "year",
+        "of": "build time"
+       }
+      }
+     ]
+    },
+    "claims_total": 104,
+    "claims_with_kind": 102,
+    "link": "?property=QHpo46tawBs"
+   }
+  ],
+  "instances": [
+   {
+    "id": "QHpo46tawBs/pedestrian-paths",
+    "film": "QHpo46tawBs",
+    "feature": "pedestrian-paths",
+    "title": "Car-free internal paths with parking at the edge",
+    "place_title": "Shared paths and planted gathering areas",
+    "part_of": null,
+    "phase": "current",
+    "category": "Community",
+    "terms": [],
+    "evidence_status": "visual_and_spoken",
+    "seen_or_said": "seen and said",
+    "description": "Parking at the edge makes the walk home a routine opportunity to meet neighbors; a founder also values the exercise it provides. The founders wanted the shared interior to be safe for children and families and to encourage contact as people came home. Beth says her daughter, who moved here at nine, could run between houses looking for friends without the family worrying about cars.",
+    "unknown": "The film does not define delivery, emergency or accessibility vehicle exceptions.",
+    "thumbnail": "review/QHpo46tawBs/sample-0054.jpg",
+    "moments": {
+     "frames": [
+      207.13,
+      1080.0,
+      1306.13
+     ],
+     "spoken": [
+      [
+       22.88,
+       38.4
+      ],
+      [
+       398.24,
+       421.16
+      ]
+     ]
+    },
+    "claims": [
+     {
+      "id": "k-01",
+      "text": "Parking away from the houses makes residents walk, providing exercise and opportunities to meet people.",
+      "by": "unnamed speaker",
+      "at": 25.28,
+      "about": "pedestrian-paths",
+      "scope": "feature",
+      "kind": "reason",
+      "kind_group": "why",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "k-03",
+      "text": "The founders wanted the interior safe for children and families, with people connecting as they walked into the community.",
+      "by": "unnamed speaker",
+      "at": 72.28,
+      "about": "pedestrian-paths",
+      "scope": "feature",
+      "kind": "reason",
+      "kind_group": "why",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "k-26",
+      "text": "Children can run between houses to find friends without residents worrying about cars.",
+      "by": "Beth",
+      "at": 406.12,
+      "about": "pedestrian-paths",
+      "scope": "feature",
+      "kind": "household",
+      "kind_group": "living",
+      "text_source": "automatic captions"
+     }
+    ],
+    "figures": [],
+    "kinded": {
+     "living": [
+      "k-26"
+     ],
+     "why": [
+      "k-01",
+      "k-03"
+     ]
+    },
+    "parts_counted": [],
+    "assignment": {
+     "fit": "strong",
+     "stance": "follows",
+     "basis": [
+      {
+       "claim": {
+        "id": "k-26",
+        "text": "Children can run between houses to find friends without residents worrying about cars.",
+        "by": "Beth",
+        "at": 406.12,
+        "about": "pedestrian-paths",
+        "scope": "feature",
+        "kind": "household",
+        "kind_group": "living",
+        "text_source": "automatic captions"
+       }
+      }
+     ],
+     "why": "Children run between houses to find friends without cars in the way.",
+     "source": "gold-mapping"
+    }
+   }
+  ]
+ },
+ "checks": []
+}

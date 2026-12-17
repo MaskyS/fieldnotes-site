@@ -1,0 +1,1249 @@
+{
+ "id": "apl-191",
+ "kind": "pattern",
+ "title": "The Shape of Indoor Space",
+ "pattern": {
+  "id": "apl-191",
+  "number": 191,
+  "name": "The Shape of Indoor Space",
+  "band": "buildings",
+  "section": "Shaping the Rooms",
+  "confidence": "high",
+  "page": 883,
+  "problem": "The perfectly crystalline squares and rectangles of ultra-modern architecture make no special sense in human or in structural terms. They only express the rigid desires and fantasies which people have when they get too preoccupied with systems and the means of their production.",
+  "solution": "With occasional exceptions, make each indoor space or each position of a space, a rough rectangle, with roughly straight walls, near right angles in the corners, and a roughly symmetrical vault over each room.",
+  "url": "https://patternlanguage.cc/Patterns/The-Shape-of-Indoor-Space-(191)",
+  "attribution": "Christopher Alexander, Sara Ishikawa, Murray Silverstein et al., A Pattern Language: Towns, Buildings, Construction (Oxford University Press, 1977); text via patternlanguage.cc, under its LICENSE",
+  "licence": "non-commercial, attribution",
+  "gloss": null,
+  "cite": "Christopher Alexander, Sara Ishikawa, Murray Silverstein et al., A Pattern Language: Towns, Buildings, Construction (Oxford University Press, 1977)",
+  "via": "https://patternlanguage.cc",
+  "licence_url": "https://patternlanguage.cc/LICENSE",
+  "orientation": false
+ },
+ "neighbours": {
+  "above": [
+   {
+    "id": "apl-163",
+    "number": 163,
+    "name": "Outdoor Room",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Outdoor-Room-(163)",
+    "said_by": [
+     "apl-163"
+    ],
+    "text": [
+     "Like any other room, for its construction start with The Shape of Indoor Space (191) and Structure Follows Social Spaces (205) ..."
+    ],
+    "places": [
+     {
+      "film": "LZ6u1AXCefQ",
+      "title": "Jason & Sunni’s cordwood home",
+      "features": [
+       "screened-porch"
+      ]
+     },
+     {
+      "film": "QHpo46tawBs",
+      "title": "Milagro Cohousing, Tucson",
+      "features": [
+       "porch-lattice"
+      ]
+     },
+     {
+      "film": "hiSjH9bk6bI",
+      "title": "Sara and Jérémie’s Panjab houseboat",
+      "features": [
+       "outdoor-living"
+      ]
+     },
+     {
+      "film": "RNbPNnAx9xE",
+      "title": "Steve Mallinger’s timber pavilion home",
+      "features": [
+       "outdoor-entertaining"
+      ]
+     },
+     {
+      "film": "OQbOrk0_3x4",
+      "title": "Matt and Cristina’s rainforest home",
+      "features": [
+       "outdoor-cooking"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-139",
+    "number": 139,
+    "name": "Farmhouse Kitchen",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Farmhouse-Kitchen-(139)",
+    "said_by": [
+     "apl-139"
+    ],
+    "text": [
+     "And for the room shape and construction, start with The Shape of Indoor Space (191) ..."
+    ],
+    "places": [
+     {
+      "film": "QHpo46tawBs",
+      "title": "Milagro Cohousing, Tucson",
+      "features": [
+       "founders-open-living"
+      ]
+     },
+     {
+      "film": "hiSjH9bk6bI",
+      "title": "Sara and Jérémie’s Panjab houseboat",
+      "features": [
+       "kitchen-hospitality"
+      ]
+     },
+     {
+      "film": "4fEeh-8OFT8",
+      "title": "An artist couple’s narrow Tokyo home",
+      "features": [
+       "living-kitchen"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-141",
+    "number": 141,
+    "name": "A Room of One's Own",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/A-Room-of-One's-Own-(141)",
+    "said_by": [
+     "apl-141"
+    ],
+    "text": [
+     "And for the detailed shape of the room, see Light on Two Sides of Every Room (159) and The Shape of Indoor Space (191) ..."
+    ],
+    "places": [
+     {
+      "film": "4fEeh-8OFT8",
+      "title": "An artist couple’s narrow Tokyo home",
+      "features": [
+       "study-library"
+      ]
+     },
+     {
+      "film": "P1HCZA-BW9I",
+      "title": "A family’s Eaglemont brick home",
+      "features": [
+       "family-brief"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-133",
+    "number": 133,
+    "name": "Staircase as a Stage",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Staircase-as-a-Stage-(133)",
+    "said_by": [
+     "apl-133"
+    ],
+    "text": [
+     "Get the final shape of the staircase room and the beginnings of its construction from The Shape of Indoor Space (191) ..."
+    ],
+    "places": [
+     {
+      "film": "koKg8Hgz-mE",
+      "title": "Michel and Gaelle’s split-level Paris apartment",
+      "features": [
+       "circulation"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-143",
+    "number": 143,
+    "name": "Bed Cluster",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Bed-Cluster-(143)",
+    "said_by": [
+     "apl-143"
+    ],
+    "text": [
+     "And for the shape of this space in more detail and its construction, start with The Shape of Indoor Space (191) ..."
+    ],
+    "places": [
+     {
+      "film": "LZ6u1AXCefQ",
+      "title": "Jason & Sunni’s cordwood home",
+      "features": [
+       "grandchildren-room"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-144",
+    "number": 144,
+    "name": "Bathing Room",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Bathing-Room-(144)",
+    "said_by": [
+     "apl-144"
+    ],
+    "text": [
+     "and for the detailed shape of the room and its construction, start with The Shape of Indoor Space (191) ..."
+    ],
+    "places": [
+     {
+      "film": "4fEeh-8OFT8",
+      "title": "An artist couple’s narrow Tokyo home",
+      "features": [
+       "bathroom-suite"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-153",
+    "number": 153,
+    "name": "Rooms to Rent",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Rooms-to-Rent-(153)",
+    "said_by": [
+     "apl-153"
+    ],
+    "text": [
+     "And give the rooms themselves Light on Two Sides of Every Room (159) and The Shape of Indoor Space (191) ..."
+    ],
+    "places": [
+     {
+      "film": "hiSjH9bk6bI",
+      "title": "Sara and Jérémie’s Panjab houseboat",
+      "features": [
+       "independent-studio"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-157",
+    "number": 157,
+    "name": "Home Workshop",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Home-Workshop-(157)",
+    "said_by": [
+     "apl-157"
+    ],
+    "text": [
+     "perhaps a place to work in the sun on warm days - Sunny Place (161) For the shape of the workshop and its construction, start with The Shape of Indoor Space (191) ..."
+    ],
+    "places": [
+     {
+      "film": "4fEeh-8OFT8",
+      "title": "An artist couple’s narrow Tokyo home",
+      "features": [
+       "artist-practice"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-167",
+    "number": 167,
+    "name": "Six-Foot Balcony",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Six-Foot-Balcony-(167)",
+    "said_by": [
+     "apl-167"
+    ],
+    "text": [
+     "Treat it as an Outdoor Room (163), and get the details of its shape and its construction from The Shape of Indoor Space (191) ..."
+    ],
+    "places": [
+     {
+      "film": "30ghnDOFbNQ",
+      "title": "Marie and Charles’s greenhouse-enclosed summer house",
+      "features": [
+       "sheltered-balcony"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-188",
+    "number": 188,
+    "name": "Bed Alcove",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Bed-Alcove-(188)",
+    "said_by": [
+     "apl-188"
+    ],
+    "text": [
+     "And finally, give each alcove, no matter how small, the characteristics of any indoor space - The Shape of Indoor Space (191) ..."
+    ],
+    "places": [
+     {
+      "film": "hiSjH9bk6bI",
+      "title": "Sara and Jérémie’s Panjab houseboat",
+      "features": [
+       "studio-sleeping"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-189",
+    "number": 189,
+    "name": "Dressing Rooms",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Dressing-Rooms-(189)",
+    "said_by": [
+     "apl-189"
+    ],
+    "text": [
+     "and for the detailed shape of the room, see The Shape of Indoor Space (191)."
+    ],
+    "places": [
+     {
+      "film": "hiSjH9bk6bI",
+      "title": "Sara and Jérémie’s Panjab houseboat",
+      "features": [
+       "dressing-storage"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-190",
+    "number": 190,
+    "name": "Ceiling Height Variety",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Ceiling-Height-Variety-(190)",
+    "said_by": [
+     "apl-190",
+     "apl-191"
+    ],
+    "text": [
+     "Get the shape of individual rooms under any given ceiling height from The Shape of Indoor Space (191) and Structure Follows Social Spaces (205);",
+     "from Ceiling Height Variety (190) you have an overall conception of each floor in the building as a cascade of heights, typically highest in the middle where the largest rooms are, lower toward the edge where the small rooms are, and varying with floor also, so that the lower floors will tend to have a higher average ceiling height than upper floors."
+    ],
+    "places": [
+     {
+      "film": "RNbPNnAx9xE",
+      "title": "Steve Mallinger’s timber pavilion home",
+      "features": [
+       "batten-corridor"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-87",
+    "number": 87,
+    "name": "Individually Owned Shops",
+    "band": "towns",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Individually-Owned-Shops-(87)",
+    "said_by": [
+     "apl-87"
+    ],
+    "text": [
+     "and build the inside of the shop with all the goods as open and available as possible - The Shape of Indoor Space (191), Thick Walls (197), Open Shelves (200)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-89",
+    "number": 89,
+    "name": "Corner Grocery",
+    "band": "towns",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Corner-Grocery-(89)",
+    "said_by": [
+     "apl-89"
+    ],
+    "text": [
+     "Treat the inside of the shop as a room, lined with goods - The Shape of Indoor Space (191), Thick Walls (197), Open Shelves (200);"
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-129",
+    "number": 129,
+    "name": "Common Areas at the Heart",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Common-Areas-at-the-Heart-(129)",
+    "said_by": [
+     "apl-129"
+    ],
+    "text": [
+     "For the shape of the common area in fine detail, see Light on Two Sides of Every Room (159) and The Shape of Indoor Space (191)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-130",
+    "number": 130,
+    "name": "Entrance Room",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Entrance-Room-(130)",
+    "said_by": [
+     "apl-130"
+    ],
+    "text": [
+     "And finally, for the overall shape of the entrance room and its construction, begin with The Shape of Indoor Space (191)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-132",
+    "number": 132,
+    "name": "Short Passages",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Short-Passages-(132)",
+    "said_by": [
+     "apl-132"
+    ],
+    "text": [
+     "And finally, for the shape of the passages, in detail, start with The Shape of Indoor Space (191) ..."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-136",
+    "number": 136,
+    "name": "Couple's Realm",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Couple's-Realm-(136)",
+    "said_by": [
+     "apl-136"
+    ],
+    "text": [
+     "For the shape of this room in fine detail and its construction, see The Shape of Indoor Space (191)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-142",
+    "number": 142,
+    "name": "Sequence of Sitting Spaces",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Sequence-of-Sitting-Spaces-(142)",
+    "said_by": [
+     "apl-142"
+    ],
+    "text": [
+     "Build the enclosure round each space, according to its position in the scale of sitting spaces - The Shape of Indoor Space (191);"
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-149",
+    "number": 149,
+    "name": "Reception Welcomes You",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Reception-Welcomes-You-(149)",
+    "said_by": [
+     "apl-149"
+    ],
+    "text": [
+     "And for the shape of the reception space start with The Shape of Indoor Space (191) ..."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-150",
+    "number": 150,
+    "name": "A Place to Wait",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/A-Place-to-Wait-(150)",
+    "said_by": [
+     "apl-150"
+    ],
+    "text": [
+     "To the extent that this waiting space is a room, or a group of rooms, it gets its detailed shape from Light on Two Sides of Every Room (159) and The Shape of Indoor Space (191)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-151",
+    "number": 151,
+    "name": "Small Meeting Rooms",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Small-Meeting-Rooms-(151)",
+    "said_by": [
+     "apl-151"
+    ],
+    "text": [
+     "For the shape of the room in detail, start with The Shape of Indoor Space (191) ..."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-152",
+    "number": 152,
+    "name": "Half-Private Office",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Half-Private-Office-(152)",
+    "said_by": [
+     "apl-152"
+    ],
+    "text": [
+     "Shape each office in detail, according to The Shape of Indoor Space (191) give it windows on at least two sides - Light on Two Sides of Every Room (159);"
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-154",
+    "number": 154,
+    "name": "Teenager's Cottage",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Teenager's-Cottage-(154)",
+    "said_by": [
+     "apl-154"
+    ],
+    "text": [
+     "And for the shape of the cottage and its construction, start with The Shape of Indoor Space (191) and Structure Follows Social Spaces (205) ..."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-155",
+    "number": 155,
+    "name": "Old Age Cottage",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Old-Age-Cottage-(155)",
+    "said_by": [
+     "apl-155"
+    ],
+    "text": [
+     "And for the shape of the cottage start with The Shape of Indoor Space (191) and Structure Follows Social Spaces (205) ..."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-179",
+    "number": 179,
+    "name": "Alcoves",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Alcoves-(179)",
+    "said_by": [
+     "apl-179"
+    ],
+    "text": [
+     "For details on the shape of the alcove, see The Shape of Indoor Space (191)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-183",
+    "number": 183,
+    "name": "Workspace Enclosure",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Workspace-Enclosure-(183)",
+    "said_by": [
+     "apl-183"
+    ],
+    "text": [
+     "For details on the shape of the workspace, see The Shape of Indoor Space (191) ..."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-185",
+    "number": 185,
+    "name": "Sitting Circle",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Sitting-Circle-(185)",
+    "said_by": [
+     "apl-185"
+    ],
+    "text": [
+     "Use a fire, and columns, and half-open walls to form the shape of the circle - The Fire (181), The Shape of Indoor Space (191), Half-Open Wall (193);"
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-187",
+    "number": 187,
+    "name": "Marriage Bed",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Marriage-Bed-(187)",
+    "said_by": [
+     "apl-187"
+    ],
+    "text": [
+     "For the detailed shape of the space around the bed, see The Shape of Indoor Space (191) ..."
+    ],
+    "places": [],
+    "both_here": []
+   }
+  ],
+  "below": [
+   {
+    "id": "apl-192",
+    "number": 192,
+    "name": "Windows Overlooking Life",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Windows-Overlooking-Life-(192)",
+    "said_by": [
+     "apl-192"
+    ],
+    "text": [
+     "this pattern helps to complete the earlier patterns which give each room its shape: Light on Two Sides of Every Room (159), Ceiling Height Variety (190), and The Shape of Indoor Space (191)."
+    ],
+    "places": [
+     {
+      "film": "QHpo46tawBs",
+      "title": "Milagro Cohousing, Tucson",
+      "features": [
+       "beth-kitchen-windows"
+      ]
+     },
+     {
+      "film": "h5L6TZdy_y0",
+      "title": "Dave Orton’s transforming Transit campervan",
+      "features": [
+       "galley"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-193",
+    "number": 193,
+    "name": "Half-Open Wall",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Half-Open-Wall-(193)",
+    "said_by": [
+     "apl-191",
+     "apl-193"
+    ],
+    "text": [
+     "and where it is appropriate, make them Half-Open Wall (193).",
+     "The Shape of Indoor Space (191) defines the shapes of rooms and minor rooms."
+    ],
+    "places": [
+     {
+      "film": "OQbOrk0_3x4",
+      "title": "Matt and Cristina’s rainforest home",
+      "features": [
+       "art-partition"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-106",
+    "number": 106,
+    "name": "Positive Outdoor Space",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Positive-Outdoor-Space-(106)",
+    "said_by": [
+     "apl-191"
+    ],
+    "text": [
+     "Where occasional curved walls like bay windows do jut out into the outside, place them to help create Positive Outdoor Space (106)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-197",
+    "number": 197,
+    "name": "Thick Walls",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Thick-Walls-(197)",
+    "said_by": [
+     "apl-191",
+     "apl-197"
+    ],
+    "text": [
+     "Make the walls of each room generous and deep - Thick Walls (197), Closets Between Rooms (198);",
+     "In either case, use the pattern so that it helps to create the proper shapes for rooms - The Shape of Indoor Space (191), the ceiling heights - Alcoves (179), Window Place (180), and Ceiling Height Variety (190), and, on the outside of the rooms, the nooks and crannies of the Building Edge (160)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-198",
+    "number": 198,
+    "name": "Closets Between Rooms",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Closets-Between-Rooms-(198)",
+    "said_by": [
+     "apl-191"
+    ],
+    "text": [
+     "Make the walls of each room generous and deep - Thick Walls (197), Closets Between Rooms (198);"
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-205",
+    "number": 205,
+    "name": "Structure Follows Social Spaces",
+    "band": "construction",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Structure-Follows-Social-Spaces-(205)",
+    "said_by": [
+     "apl-191"
+    ],
+    "text": [
+     "For the patterns on the load-bearing structure, engineering, and construction, begin with Structure Follows Social Spaces (205)"
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-210",
+    "number": 210,
+    "name": "Floor and Ceiling Layout",
+    "band": "construction",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Floor-and-Ceiling-Layout-(210)",
+    "said_by": [
+     "apl-191"
+    ],
+    "text": [
+     "and the shape of the ceiling can be given exactly by the ceiling vault - Floor and Ceiling Layout (210), Floor-Ceiling Vaults (219)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-212",
+    "number": 212,
+    "name": "Columns at the Corners",
+    "band": "construction",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Columns-at-the-Corners-(212)",
+    "said_by": [
+     "apl-191"
+    ],
+    "text": [
+     "You can define the room with columns, one at each corner - Columns at the Corners (212);"
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-218",
+    "number": 218,
+    "name": "Wall Membranes",
+    "band": "construction",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Wall-Membranes-(218)",
+    "said_by": [
+     "apl-191"
+    ],
+    "text": [
+     "Avoid curved walls except where they are strictly necessary - Wall Membranes (218)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-219",
+    "number": 219,
+    "name": "Floor-Ceiling Vaults",
+    "band": "construction",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Floor-Ceiling-Vaults-(219)",
+    "said_by": [
+     "apl-191"
+    ],
+    "text": [
+     "and the shape of the ceiling can be given exactly by the ceiling vault - Floor and Ceiling Layout (210), Floor-Ceiling Vaults (219)."
+    ],
+    "places": [],
+    "both_here": []
+   }
+  ]
+ },
+ "terms": null,
+ "term_group": null,
+ "aliases_from_vocabulary": [],
+ "computed": {
+  "built": "2026-12-17T13:49:59",
+  "instance_hash": "735074f02b134b93",
+  "counts": {
+   "instances": 1,
+   "places": 1,
+   "climate_classes": 1,
+   "climates": [
+    "Cfb"
+   ],
+   "places_without_climate": 0,
+   "cost_stated_for_instance": 1,
+   "running_cost_stated": 0,
+   "place_build_cost_stated": 0,
+   "claims": 18,
+   "claims_with_kind": 0,
+   "instances_with_no_claim": 0,
+   "seen_and_said": 1,
+   "seen_only": 0,
+   "said_only": 0,
+   "not_current": 0,
+   "follows": 0,
+   "departs": 1
+  },
+  "places": [
+   {
+    "film": "OQbOrk0_3x4",
+    "title": "Matt and Cristina’s rainforest home",
+    "where": "Hawaii, Island of Hawaiʻi, Puna, United States",
+    "country": "United States",
+    "film_year": "2023",
+    "channel": "Kirsten Dirksen",
+    "derived": {
+     "climate": {
+      "koppen": "Cfb",
+      "name": "temperate oceanic"
+     },
+     "rain_mm": 2840,
+     "zone": "12a",
+     "elevation_m": 696,
+     "from": "Fern Forest, Hawaiʻi County, Hawaii, United States",
+     "note": "Derived from the location the film discloses, not stated by the film."
+    },
+    "figures": {
+     "land price": [
+      {
+       "id": "nearby-price",
+       "text": "Nearby lots cost roughly $177,000",
+       "by": "unnamed speaker",
+       "at": 161.8,
+       "about": null,
+       "scope": "place",
+       "doubt": "The automatic caption reads “177,000”; this may be a garbled price, and the speaker is not identified.",
+       "quantity": {
+        "value": 177000,
+        "unit": "USD",
+        "of": "land price",
+        "approx": true
+       },
+       "text_source": "automatic captions"
+      }
+     ],
+     "other": [
+      {
+       "id": "nearby-area",
+       "text": "The quoted nearby lots measure three acres",
+       "by": "unnamed speaker",
+       "at": 163.2,
+       "about": null,
+       "scope": "place",
+       "doubt": "The captions do not identify the speaker of this local-price comparison.",
+       "quantity": {
+        "value": 3,
+        "unit": "acre",
+        "of": "other"
+       },
+       "text_source": "automatic captions"
+      }
+     ]
+    },
+    "claims_total": 64,
+    "claims_with_kind": 0,
+    "link": "?property=OQbOrk0_3x4"
+   }
+  ],
+  "instances": [
+   {
+    "id": "OQbOrk0_3x4/polygonal-house",
+    "film": "OQbOrk0_3x4",
+    "feature": "polygonal-house",
+    "title": "Self-built polygonal timber house",
+    "place_title": "Matt and Cristina’s house",
+    "part_of": null,
+    "phase": "current",
+    "category": "Structure",
+    "terms": [
+     "self-built",
+     "timber",
+     "stud framing"
+    ],
+    "evidence_status": "visual_and_spoken",
+    "seen_or_said": "seen and said",
+    "description": "Matt and Cristina built a raised timber house with a polygonal plan, choosing angled walls because Matt wanted the interior to feel different from a rectangular box. The open roof and largely connected living spaces carry that idea indoors. Kirsten's account puts construction at around $40,000, perhaps slightly less; Matt describes the house as unpermitted and uninsured, in a community where he feels people generally leave one another to build as they wish.",
+    "unknown": "An early question calls it a pentagon; no dimensioned plan, floor area or approved engineering design is shown.",
+    "thumbnail": "review/OQbOrk0_3x4/sample-0052.jpg",
+    "moments": {
+     "frames": [
+      175.0,
+      371.0,
+      1073.0
+     ],
+     "spoken": [
+      [
+       166.92,
+       186.88
+      ],
+      [
+       849.04,
+       856.84
+      ]
+     ]
+    },
+    "claims": [
+     {
+      "id": "not-a-box",
+      "text": "The house shape avoids living in a box",
+      "by": "Matt Holton",
+      "at": 179,
+      "about": "polygonal-house",
+      "scope": "feature",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "fallen-posts",
+      "text": "The porch posts came from already-fallen local trees",
+      "by": "Matt Holton",
+      "at": 191.56,
+      "about": "ohia-posts",
+      "scope": "part",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "counter-offcuts",
+      "text": "Counter offcuts became wall shelves",
+      "by": "Matt Holton",
+      "at": 404.96,
+      "about": "acacia-shelves",
+      "scope": "part",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "window-wind",
+      "text": "Windows were positioned for trade-wind circulation",
+      "by": "Matt Holton",
+      "at": 495,
+      "about": "forest-windows",
+      "scope": "part",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "no-heater",
+      "text": "They use down comforters and flannel instead of heating",
+      "by": "Cristina Pineda",
+      "at": 515.959,
+      "about": "winter-bedding",
+      "scope": "part",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "close-windows",
+      "text": "Closing windows early helps retain winter warmth",
+      "by": "Cristina Pineda",
+      "at": 526.12,
+      "about": "forest-windows",
+      "scope": "part",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "stained-new-floor",
+      "text": "The worn floor appearance comes from staining",
+      "by": "Matt Holton",
+      "at": 542.959,
+      "about": "stained-floor",
+      "scope": "part",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "loft-abandoned",
+      "text": "They abandoned the upper-platform idea to keep the roof open",
+      "by": "Cristina Pineda",
+      "at": 604.12,
+      "about": "open-roof",
+      "scope": "part",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "art-wall-reason",
+      "text": "They kept a dividing wall to display their art",
+      "by": "Matt Holton",
+      "at": 629.399,
+      "about": "art-partition",
+      "scope": "part",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "door-made",
+      "text": "Cristina made and stained the sliding door",
+      "by": "Cristina Pineda",
+      "at": 667.76,
+      "about": "sliding-door",
+      "scope": "part",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "no-slab",
+      "text": "They used levelled rock and compacted gravel beneath piers",
+      "by": "Matt Holton",
+      "at": 827.639,
+      "about": "pier-foundation",
+      "scope": "part",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "hurricane-ties-used",
+      "text": "Hurricane ties supplement nails throughout the timber structure",
+      "by": "Matt Holton",
+      "at": 882.88,
+      "about": "hurricane-ties",
+      "scope": "part",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "unpermitted-home",
+      "text": "Their house is unpermitted",
+      "by": "Matt Holton",
+      "at": 934.12,
+      "about": "polygonal-house",
+      "scope": "feature",
+      "topic": "law",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "uninsured",
+      "text": "Their house is uninsured",
+      "by": "Matt Holton",
+      "at": 934.12,
+      "about": "polygonal-house",
+      "scope": "feature",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "informal-enforcement",
+      "text": "People locally give them little trouble about their building",
+      "by": "Matt Holton",
+      "at": 937.72,
+      "about": "polygonal-house",
+      "scope": "feature",
+      "topic": "law",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "house-cost",
+      "text": "The house cost around $40,000, perhaps slightly less",
+      "by": "unnamed speaker",
+      "at": 1051.76,
+      "about": "polygonal-house",
+      "scope": "feature",
+      "doubt": "The captions do not identify which resident gives this figure over archival footage.",
+      "quantity": {
+       "value": 40000,
+       "unit": "USD",
+       "of": "build cost",
+       "approx": true
+      },
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "no-fridge",
+      "text": "They do not have a fridge at filming",
+      "by": "Cristina Pineda",
+      "at": 1096.2,
+      "about": "unrefrigerated-pantry",
+      "scope": "part",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "ice-days",
+      "text": "Blocks of ice keep supplies for three or four days",
+      "by": "Cristina Pineda",
+      "at": 1107.559,
+      "about": "unrefrigerated-pantry",
+      "scope": "part",
+      "quantity": {
+       "value": 3.5,
+       "unit": "day",
+       "of": "other",
+       "approx": true
+      },
+      "text_source": "automatic captions"
+     }
+    ],
+    "figures": [
+     {
+      "id": "house-cost",
+      "text": "The house cost around $40,000, perhaps slightly less",
+      "by": "unnamed speaker",
+      "at": 1051.76,
+      "about": "polygonal-house",
+      "scope": "feature",
+      "doubt": "The captions do not identify which resident gives this figure over archival footage.",
+      "quantity": {
+       "value": 40000,
+       "unit": "USD",
+       "of": "build cost",
+       "approx": true
+      },
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "ice-days",
+      "text": "Blocks of ice keep supplies for three or four days",
+      "by": "Cristina Pineda",
+      "at": 1107.559,
+      "about": "unrefrigerated-pantry",
+      "scope": "part",
+      "quantity": {
+       "value": 3.5,
+       "unit": "day",
+       "of": "other",
+       "approx": true
+      },
+      "text_source": "automatic captions"
+     }
+    ],
+    "kinded": {},
+    "parts_counted": [
+     "porch-steps",
+     "pier-foundation",
+     "stud-frame-archive",
+     "open-roof",
+     "stained-floor",
+     "art-partition",
+     "forest-windows",
+     "winter-bedding",
+     "indoor-kitchen",
+     "toilet-addition",
+     "clothes-recess",
+     "hurricane-ties",
+     "sliding-door",
+     "acacia-shelves",
+     "unrefrigerated-pantry",
+     "small-fan",
+     "roof-vent-plan",
+     "roof-completion",
+     "ohia-posts"
+    ],
+    "assignment": {
+     "fit": "strong",
+     "stance": "departs",
+     "basis": [
+      {
+       "claim": {
+        "id": "not-a-box",
+        "text": "The house shape avoids living in a box",
+        "by": "Matt Holton",
+        "at": 179,
+        "about": "polygonal-house",
+        "scope": "feature",
+        "text_source": "automatic captions"
+       }
+      }
+     ],
+     "why": "The pattern favours plain, roughly rectangular rooms; Matt chose a polygonal plan on purpose so the house would not feel like a box.",
+     "source": "gold-mapping"
+    }
+   }
+  ]
+ },
+ "checks": []
+}

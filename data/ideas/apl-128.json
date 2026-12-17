@@ -1,0 +1,1577 @@
+{
+ "id": "apl-128",
+ "kind": "pattern",
+ "title": "Indoor Sunlight",
+ "pattern": {
+  "id": "apl-128",
+  "number": 128,
+  "name": "Indoor Sunlight",
+  "band": "buildings",
+  "section": "Light and Space",
+  "confidence": "medium",
+  "page": 614,
+  "problem": "If the right rooms are facing south, a house is bright and sunny and cheerful; if the wrong rooms are facing south, the house is dark and gloomy.",
+  "solution": "Place the most important rooms along the south edge of the building, and spread the building out along the east-west axis. Fine-tune the arrangement so that the proper rooms are exposed to the southeast and the southwest sun. For example: give the common area a full southern exposure, bedrooms southeast, porch southwest. For most climates, this means the shape of the building is elongated east-west.",
+  "url": "https://patternlanguage.cc/Patterns/Indoor-Sunlight-(128)",
+  "attribution": "Christopher Alexander, Sara Ishikawa, Murray Silverstein et al., A Pattern Language: Towns, Buildings, Construction (Oxford University Press, 1977); text via patternlanguage.cc, under its LICENSE",
+  "licence": "non-commercial, attribution",
+  "gloss": null,
+  "cite": "Christopher Alexander, Sara Ishikawa, Murray Silverstein et al., A Pattern Language: Towns, Buildings, Construction (Oxford University Press, 1977)",
+  "via": "https://patternlanguage.cc",
+  "licence_url": "https://patternlanguage.cc/LICENSE",
+  "orientation": true
+ },
+ "neighbours": {
+  "above": [
+   {
+    "id": "apl-127",
+    "number": 127,
+    "name": "Intimacy Gradient",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Intimacy-Gradient-(127)",
+    "said_by": [
+     "apl-128"
+    ],
+    "text": [
+     "From Intimacy Gradient (127), You have some idea of the overall distribution of public and private rooms within the building."
+    ],
+    "places": [
+     {
+      "film": "RNbPNnAx9xE",
+      "title": "Steve Mallinger’s timber pavilion home",
+      "features": [
+       "main-living-dining"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-105",
+    "number": 105,
+    "name": "South Facing Outdoors",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/South-Facing-Outdoors-(105)",
+    "said_by": [
+     "apl-105",
+     "apl-128"
+    ],
+    "text": [
+     "Keep the most important rooms to the south of these wings - Indoor Sunlight (128) and keep storage, parking, etc, to the north - North Face (162).",
+     "according to South Facing Outdoors (105), the building is placed in such a way as to allow the sun to shine directly into it, across its gardens."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-162",
+    "number": 162,
+    "name": "North Face",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/North-Face-(162)",
+    "said_by": [
+     "apl-162"
+    ],
+    "text": [
+     "If it is at all practical, use a white or yellow wall to the north of the building to reflect sunlight into the north-facing rooms - Indoor Sunlight (128), Light on Two Sides of Every Room (159), Garden Wall (173) ..."
+    ],
+    "places": [],
+    "both_here": []
+   }
+  ],
+  "below": [
+   {
+    "id": "apl-163",
+    "number": 163,
+    "name": "Outdoor Room",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Outdoor-Room-(163)",
+    "said_by": [
+     "apl-128"
+    ],
+    "text": [
+     "When you can, open up these indoor sunny rooms to the outdoors, and build a sunny place and outdoor rooms directly outside - Sunny Place (161), Outdoor Room (163), Windows Which Open Wide (236)."
+    ],
+    "places": [
+     {
+      "film": "LZ6u1AXCefQ",
+      "title": "Jason & Sunni’s cordwood home",
+      "features": [
+       "screened-porch"
+      ]
+     },
+     {
+      "film": "QHpo46tawBs",
+      "title": "Milagro Cohousing, Tucson",
+      "features": [
+       "porch-lattice"
+      ]
+     },
+     {
+      "film": "hiSjH9bk6bI",
+      "title": "Sara and Jérémie’s Panjab houseboat",
+      "features": [
+       "outdoor-living"
+      ]
+     },
+     {
+      "film": "RNbPNnAx9xE",
+      "title": "Steve Mallinger’s timber pavilion home",
+      "features": [
+       "outdoor-entertaining"
+      ]
+     },
+     {
+      "film": "OQbOrk0_3x4",
+      "title": "Matt and Cristina’s rainforest home",
+      "features": [
+       "outdoor-cooking"
+      ]
+     }
+    ],
+    "both_here": [
+     {
+      "film": "QHpo46tawBs",
+      "title": "Milagro Cohousing, Tucson"
+     }
+    ]
+   },
+   {
+    "id": "apl-236",
+    "number": 236,
+    "name": "Windows Which Open Wide",
+    "band": "construction",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Windows-Which-Open-Wide-(236)",
+    "said_by": [
+     "apl-128"
+    ],
+    "text": [
+     "When you can, open up these indoor sunny rooms to the outdoors, and build a sunny place and outdoor rooms directly outside - Sunny Place (161), Outdoor Room (163), Windows Which Open Wide (236)."
+    ],
+    "places": [
+     {
+      "film": "2twuMtzLv10",
+      "title": "Margo’s self-built shed home",
+      "features": [
+       "tilt-turn-window"
+      ]
+     },
+     {
+      "film": "OQbOrk0_3x4",
+      "title": "Matt and Cristina’s rainforest home",
+      "features": [
+       "forest-windows"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-157",
+    "number": 157,
+    "name": "Home Workshop",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Home-Workshop-(157)",
+    "said_by": [
+     "apl-128"
+    ],
+    "text": [
+     "perhaps do the same for any work bench or desk in a Home Workshop (157), Workspace Enclosure (183) ..."
+    ],
+    "places": [
+     {
+      "film": "4fEeh-8OFT8",
+      "title": "An artist couple’s narrow Tokyo home",
+      "features": [
+       "artist-practice"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-199",
+    "number": 199,
+    "name": "Sunny Counter",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Sunny-Counter-(199)",
+    "said_by": [
+     "apl-128",
+     "apl-199"
+    ],
+    "text": [
+     "Where there is a kitchen, try to put its work counter toward the sun - Sunny Counter (199);",
+     "Indoor Sunlight (128) makes sure of sunshine in the kitchen."
+    ],
+    "places": [
+     {
+      "film": "koKg8Hgz-mE",
+      "title": "Michel and Gaelle’s split-level Paris apartment",
+      "features": [
+       "chef-kitchen"
+      ]
+     }
+    ],
+    "both_here": [
+     {
+      "film": "koKg8Hgz-mE",
+      "title": "Michel and Gaelle’s split-level Paris apartment"
+     }
+    ]
+   },
+   {
+    "id": "apl-129",
+    "number": 129,
+    "name": "Common Areas at the Heart",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Common-Areas-at-the-Heart-(129)",
+    "said_by": [
+     "apl-129"
+    ],
+    "text": [
+     "Place them on the sunlit side to reinforce the pattern of Indoor Sunlight (128);"
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-138",
+    "number": 138,
+    "name": "Sleeping to the East",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Sleeping-to-the-East-(138)",
+    "said_by": [
+     "apl-128",
+     "apl-138"
+    ],
+    "text": [
+     "Give the bedrooms eastern exposure - Sleeping to the East (138), and put storage and garages to the north - North Face (162).",
+     "This pattern settles the position of the bedrooms by placing them to face the east, and thereby complements the effect of Indoor Sunlight (128), which places the more public rooms toward the south."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-161",
+    "number": 161,
+    "name": "Sunny Place",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Sunny-Place-(161)",
+    "said_by": [
+     "apl-128"
+    ],
+    "text": [
+     "When you can, open up these indoor sunny rooms to the outdoors, and build a sunny place and outdoor rooms directly outside - Sunny Place (161), Outdoor Room (163), Windows Which Open Wide (236)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-162",
+    "number": 162,
+    "name": "North Face",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/North-Face-(162)",
+    "said_by": [
+     "apl-128",
+     "apl-162"
+    ],
+    "text": [
+     "Give the bedrooms eastern exposure - Sleeping to the East (138), and put storage and garages to the north - North Face (162).",
+     "It is necessary to take care of this north-facing place to supplement the work of Indoor Sunlight (128) and Sunny Place (161)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-183",
+    "number": 183,
+    "name": "Workspace Enclosure",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Workspace-Enclosure-(183)",
+    "said_by": [
+     "apl-128"
+    ],
+    "text": [
+     "perhaps do the same for any work bench or desk in a Home Workshop (157), Workspace Enclosure (183) ..."
+    ],
+    "places": [],
+    "both_here": []
+   }
+  ]
+ },
+ "terms": null,
+ "term_group": null,
+ "aliases_from_vocabulary": [],
+ "computed": {
+  "built": "2026-12-17T13:49:59",
+  "instance_hash": "15bb3041942e5816",
+  "counts": {
+   "instances": 6,
+   "places": 5,
+   "climate_classes": 4,
+   "climates": [
+    "BWh",
+    "Cfb",
+    "Dfa",
+    "Dfb"
+   ],
+   "places_without_climate": 0,
+   "cost_stated_for_instance": 0,
+   "running_cost_stated": 0,
+   "place_build_cost_stated": 1,
+   "claims": 13,
+   "claims_with_kind": 10,
+   "instances_with_no_claim": 1,
+   "seen_and_said": 6,
+   "seen_only": 0,
+   "said_only": 0,
+   "not_current": 0,
+   "follows": 6,
+   "departs": 0
+  },
+  "places": [
+   {
+    "film": "swrez2ZA0cc",
+    "title": "Morris homestead",
+    "where": "Ozarks, Missouri, United States",
+    "country": "United States",
+    "film_year": "2026",
+    "channel": "Kirsten Dirksen",
+    "derived": {
+     "climate": {
+      "koppen": "Dfa",
+      "name": "hot-summer humid continental"
+     },
+     "rain_mm": 1005,
+     "zone": "6b",
+     "elevation_m": null,
+     "from": "Missouri, United States",
+     "note": "Derived from the location the film discloses, not stated by the film."
+    },
+    "figures": {
+     "land area": [
+      {
+       "id": "claim-1",
+       "text": "360-acre homestead built over 20 years",
+       "by": "Kirsten Dirksen",
+       "at": null,
+       "about": null,
+       "scope": "place",
+       "quantity": {
+        "value": 360,
+        "unit": "acre",
+        "of": "land area"
+       }
+      }
+     ]
+    },
+    "claims_total": 6,
+    "claims_with_kind": 0,
+    "link": "?property=swrez2ZA0cc"
+   },
+   {
+    "film": "aucsiGWbEyU",
+    "title": "Mathieu Munsch's earth-and-straw house",
+    "where": "Vosges region, northeastern France",
+    "country": "France",
+    "film_year": "2026",
+    "channel": "Kirsten Dirksen",
+    "derived": {
+     "climate": {
+      "koppen": "Cfb",
+      "name": "temperate oceanic"
+     },
+     "rain_mm": 1058,
+     "zone": "7b",
+     "elevation_m": null,
+     "from": "Vosges, Grand Est, Metropolitan France, France",
+     "note": "Derived from the location the film discloses, not stated by the film."
+    },
+    "figures": {
+     "floor area": [
+      {
+       "id": "claim-2",
+       "text": "50 m² (538 ft²) main house, kept small on purpose",
+       "by": "Mathieu Munsch",
+       "at": 89,
+       "about": null,
+       "scope": "place",
+       "quantity": {
+        "value": 50,
+        "unit": "m2",
+        "of": "floor area"
+       },
+       "text_source": "automatic captions"
+      }
+     ],
+     "build cost": [
+      {
+       "id": "claim-3",
+       "text": "About €15,000 to build the house",
+       "by": "Mathieu Munsch",
+       "at": 83,
+       "about": null,
+       "scope": "place",
+       "quantity": {
+        "value": 15000,
+        "unit": "EUR",
+        "of": "build cost",
+        "approx": true
+       },
+       "text_source": "automatic captions"
+      }
+     ],
+     "running cost": [
+      {
+       "id": "claim-9",
+       "text": "No real living expenses; about €200 a month for going out with friends",
+       "by": "Mathieu Munsch",
+       "at": 2120.84,
+       "about": null,
+       "scope": "place",
+       "quantity": {
+        "value": 200,
+        "unit": "EUR",
+        "of": "running cost",
+        "per": "month",
+        "approx": true
+       },
+       "text_source": "automatic captions"
+      }
+     ],
+     "land price": [
+      {
+       "id": "claim-12",
+       "text": "€35,000 for a south-facing 4,000 m² plot",
+       "by": "Mathieu Munsch",
+       "at": 779.2,
+       "about": null,
+       "scope": "place",
+       "quantity": {
+        "value": 35000,
+        "unit": "EUR",
+        "of": "land price"
+       },
+       "text_source": "automatic captions"
+      }
+     ]
+    },
+    "claims_total": 21,
+    "claims_with_kind": 0,
+    "link": "?property=aucsiGWbEyU"
+   },
+   {
+    "film": "QHpo46tawBs",
+    "title": "Milagro Cohousing, Tucson",
+    "where": "Arizona, United States",
+    "country": "United States",
+    "film_year": "2026",
+    "channel": "Kirsten Dirksen",
+    "derived": {
+     "climate": {
+      "koppen": "BWh",
+      "name": "hot desert"
+     },
+     "rain_mm": 318,
+     "zone": "9b",
+     "elevation_m": 722,
+     "from": "Tucson, Pima County, Arizona, United States",
+     "note": "Derived from the location the film discloses, not stated by the film."
+    },
+    "figures": {
+     "count": [
+      {
+       "id": "k-06",
+       "text": "The founders initially considered putting their two houses on a shared piece of land.",
+       "by": "unnamed speaker",
+       "at": 115.96,
+       "about": null,
+       "scope": "place",
+       "kind": "alternative",
+       "kind_group": "why",
+       "quantity": {
+        "value": 2,
+        "unit": "home",
+        "of": "count"
+       },
+       "text_source": "automatic captions"
+      }
+     ],
+     "age": [
+      {
+       "id": "k-11",
+       "text": "A resident reports living here for 23 years.",
+       "by": "unnamed speaker",
+       "at": 177.88,
+       "about": null,
+       "scope": "place",
+       "kind": "time",
+       "kind_group": "relied on",
+       "quantity": {
+        "value": 23,
+        "unit": "year",
+        "of": "age"
+       },
+       "text_source": "automatic captions"
+      },
+      {
+       "id": "k-12",
+       "text": "A resident moved from Wisconsin, having drawn communities as a child and fallen in love with the Sonoran Desert at age five.",
+       "by": "unnamed speaker",
+       "at": 177.88,
+       "about": null,
+       "scope": "place",
+       "kind": "household",
+       "kind_group": "living",
+       "quantity": {
+        "value": 5,
+        "unit": "year",
+        "of": "age"
+       },
+       "text_source": "automatic captions"
+      },
+      {
+       "id": "k-25",
+       "text": "Beth’s family moved here when her daughter was nine years old.",
+       "by": "Beth",
+       "at": 398.24,
+       "about": null,
+       "scope": "place",
+       "kind": "household",
+       "kind_group": "living",
+       "quantity": {
+        "value": 9,
+        "unit": "year",
+        "of": "age"
+       },
+       "text_source": "automatic captions"
+      },
+      {
+       "id": "k-56",
+       "text": "A resident raised her children in the Midwest and moved to Tucson at age 44, later growing to love it.",
+       "by": "unnamed speaker",
+       "at": 841.52,
+       "about": null,
+       "scope": "place",
+       "kind": "household",
+       "kind_group": "living",
+       "quantity": {
+        "value": 44,
+        "unit": "year",
+        "of": "age"
+       },
+       "text_source": "automatic captions"
+      }
+     ],
+     "build time": [
+      {
+       "id": "k-87",
+       "text": "The description says 28 households have spent 28 years building the community.",
+       "by": "Kirsten Dirksen",
+       "at": null,
+       "about": null,
+       "scope": "place",
+       "kind": "time",
+       "kind_group": "relied on",
+       "doubt": "The description’s 28-year account differs from the film’s 1993 starting point; the periods described may be different.",
+       "quantity": {
+        "value": 28,
+        "unit": "year",
+        "of": "build time"
+       }
+      }
+     ]
+    },
+    "claims_total": 104,
+    "claims_with_kind": 102,
+    "link": "?property=QHpo46tawBs"
+   },
+   {
+    "film": "efI77fzBgvg",
+    "title": "Greater World’s Earthship community",
+    "where": "New Mexico, United States",
+    "country": "United States",
+    "film_year": "2014",
+    "channel": "Kirsten Dirksen",
+    "derived": {
+     "climate": {
+      "koppen": "Dfb",
+      "name": "warm-summer humid continental"
+     },
+     "rain_mm": 371,
+     "zone": "6a",
+     "elevation_m": 2125,
+     "from": "Taos, Taos County, New Mexico, 87571, United States",
+     "note": "Derived from the location the film discloses, not stated by the film."
+    },
+    "figures": {
+     "unit cost": [
+      {
+       "id": "global-price",
+       "text": "Globals cost about $225 per square foot.",
+       "by": "Tom Duke",
+       "at": 951.319,
+       "about": null,
+       "scope": "place",
+       "kind": "fact",
+       "kind_group": "what",
+       "quantity": {
+        "value": 225,
+        "unit": "USD",
+        "of": "unit cost",
+        "per": "ft2",
+        "approx": true
+       },
+       "text_source": "automatic captions"
+      },
+      {
+       "id": "water-delivery-spending",
+       "text": "$200 for a water delivery; about once a year, when it gets really dry, we need a delivery",
+       "by": "Tom Duke",
+       "at": 1670.04,
+       "about": null,
+       "scope": "place",
+       "kind": "upkeep",
+       "kind_group": "living",
+       "quantity": {
+        "value": 200,
+        "unit": "USD",
+        "of": "unit cost",
+        "per": "delivery"
+       },
+       "text_source": "automatic captions"
+      },
+      {
+       "id": "k-113",
+       "text": "Globals cost about $225 per square foot, comparable to a normal house, but save money each year of occupancy.",
+       "by": "Tom Duke",
+       "at": 955.68,
+       "about": null,
+       "scope": "place",
+       "kind": "upkeep",
+       "kind_group": "living",
+       "doubt": "Speaker turns are unmarked; Tom is inferred to give the comparison and savings claim after the question about being cheaper.",
+       "quantity": {
+        "value": 225,
+        "unit": "USD",
+        "of": "unit cost",
+        "per": "ft2",
+        "approx": true
+       },
+       "text_source": "automatic captions"
+      }
+     ],
+     "running cost": [
+      {
+       "id": "propane-spending",
+       "text": "$100 for the propane for my cooking stove",
+       "by": "Tom Duke",
+       "at": 1667.12,
+       "about": null,
+       "scope": "place",
+       "kind": "upkeep",
+       "kind_group": "living",
+       "doubt": "The question is cut; the segment opens with \"$300\" and no period is spoken for the $100 or the total.",
+       "quantity": {
+        "value": 100,
+        "unit": "USD",
+        "of": "running cost"
+       },
+       "text_source": "automatic captions"
+      },
+      {
+       "id": "k-74",
+       "text": "Tom pays $300 a year in utilities.",
+       "by": "Tom Duke",
+       "at": 1656.32,
+       "about": null,
+       "scope": "place",
+       "kind": "upkeep",
+       "kind_group": "living",
+       "quantity": {
+        "value": 300,
+        "unit": "USD",
+        "of": "running cost",
+        "per": "year"
+       },
+       "text_source": "automatic captions"
+      },
+      {
+       "id": "k-75",
+       "text": "Annual utilities comprise $100 for cooking propane and $200 for a water delivery needed about once a year when conditions become very dry.",
+       "by": "Tom Duke",
+       "at": 1667.12,
+       "about": null,
+       "scope": "place",
+       "kind": "upkeep",
+       "kind_group": "living",
+       "quantity": {
+        "value": 100,
+        "unit": "USD",
+        "of": "running cost",
+        "per": "year"
+       },
+       "text_source": "automatic captions"
+      }
+     ],
+     "other": [
+      {
+       "id": "k-19",
+       "text": "The Global design grew out of 40 years of Mike Reynolds’s architectural research.",
+       "by": "Tom Duke",
+       "at": 531.16,
+       "about": null,
+       "scope": "place",
+       "kind": "skill",
+       "kind_group": "relied on",
+       "quantity": {
+        "value": 40,
+        "unit": "year",
+        "of": "other"
+       },
+       "text_source": "automatic captions"
+      },
+      {
+       "id": "k-84",
+       "text": "Twenty years earlier, people could put $1,000 down on land here and start building the same day.",
+       "by": "Tom Duke",
+       "at": 1801.48,
+       "about": null,
+       "scope": "place",
+       "kind": "land",
+       "kind_group": "relied on",
+       "quantity": {
+        "value": 1000,
+        "unit": "USD",
+        "of": "other"
+       },
+       "text_source": "automatic captions"
+      },
+      {
+       "id": "k-94",
+       "text": "Earlier houses sometimes fell to 65 degrees, against the expected year-round 70 degrees.",
+       "by": "Tom Duke",
+       "at": 1997.76,
+       "about": null,
+       "scope": "place",
+       "kind": "climate",
+       "kind_group": "living",
+       "doubt": "Fahrenheit is inferred; the speaker says degrees without naming the scale.",
+       "quantity": {
+        "value": 65,
+        "unit": "F",
+        "of": "other"
+       },
+       "text_source": "automatic captions"
+      },
+      {
+       "id": "k-110",
+       "text": "The community is 20 minutes outside Taos on the high desert mesa, yet its technology draws visitors from around the world.",
+       "by": "Tom Duke",
+       "at": 2389.92,
+       "about": null,
+       "scope": "place",
+       "kind": "household",
+       "kind_group": "living",
+       "quantity": {
+        "value": 20,
+        "unit": "minute",
+        "of": "other"
+       },
+       "text_source": "automatic captions"
+      }
+     ],
+     "rainfall": [
+      {
+       "id": "k-41",
+       "text": "Tom finds living on eight inches of annual rain difficult, though some manage it; he believes 12 inches would support any American.",
+       "by": "Tom Duke",
+       "at": 932.639,
+       "about": null,
+       "scope": "place",
+       "kind": "climate",
+       "kind_group": "living",
+       "doubt": "Tom earlier estimates annual rainfall at nine inches.",
+       "quantity": {
+        "value": 8,
+        "unit": "in",
+        "of": "rainfall",
+        "per": "year"
+       },
+       "text_source": "automatic captions"
+      }
+     ],
+     "count": [
+      {
+       "id": "k-44",
+       "text": "Tom came from Los Angeles when the community had only about 25 houses and initially felt he needed to be in survival mode.",
+       "by": "Tom Duke",
+       "at": 1031.6,
+       "about": null,
+       "scope": "place",
+       "kind": "household",
+       "kind_group": "living",
+       "quantity": {
+        "value": 25,
+        "unit": "home",
+        "of": "count",
+        "approx": true
+       },
+       "text_source": "automatic captions"
+      },
+      {
+       "id": "k-82",
+       "text": "On their land in another Earthship community, Tom is building with his two sons to teach them the construction techniques.",
+       "by": "Tom Duke",
+       "at": 1762.96,
+       "about": null,
+       "scope": "place",
+       "kind": "skill",
+       "kind_group": "relied on",
+       "quantity": {
+        "value": 2,
+        "unit": "person",
+        "of": "count"
+       },
+       "text_source": "automatic captions"
+      },
+      {
+       "id": "k-112",
+       "text": "When their first son was born, they built their two-bedroom dream house on the property.",
+       "by": "Kirsten Dirksen",
+       "at": null,
+       "about": null,
+       "scope": "place",
+       "kind": "household",
+       "kind_group": "living",
+       "quantity": {
+        "value": 2,
+        "unit": "room",
+        "of": "count"
+       }
+      }
+     ],
+     "age": [
+      {
+       "id": "k-111",
+       "text": "Sixteen years earlier, after over a decade playing professional volleyball, Tom bought land here with his wife and began building a storage-shed-sized Earthship.",
+       "by": "Kirsten Dirksen",
+       "at": null,
+       "about": null,
+       "scope": "place",
+       "kind": "land",
+       "kind_group": "relied on",
+       "quantity": {
+        "value": 16,
+        "unit": "year",
+        "of": "age"
+       }
+      }
+     ]
+    },
+    "claims_total": 172,
+    "claims_with_kind": 172,
+    "link": "?property=efI77fzBgvg"
+   },
+   {
+    "film": "koKg8Hgz-mE",
+    "title": "Michel and Gaelle’s split-level Paris apartment",
+    "where": "Montparnasse, France",
+    "country": "France",
+    "film_year": "2016",
+    "channel": "Kirsten Dirksen",
+    "derived": {
+     "climate": {
+      "koppen": "Cfb",
+      "name": "temperate oceanic"
+     },
+     "rain_mm": 632,
+     "zone": "8b",
+     "elevation_m": 59,
+     "from": "Montparnasse, Paris, Ile-de-France, Metropolitan France, 75006, France",
+     "note": "Derived from the location the film discloses, not stated by the film."
+    },
+    "figures": {},
+    "claims_total": 78,
+    "claims_with_kind": 78,
+    "link": "?property=koKg8Hgz-mE"
+   }
+  ],
+  "instances": [
+   {
+    "id": "swrez2ZA0cc/earth-home",
+    "film": "swrez2ZA0cc",
+    "feature": "earth-home",
+    "title": "Original earth-sheltered home",
+    "place_title": "House & immediate grounds",
+    "part_of": null,
+    "phase": "current",
+    "category": "Structure",
+    "terms": [
+     "earth-sheltered"
+    ],
+    "evidence_status": "visual_and_spoken",
+    "seen_or_said": "seen and said",
+    "description": "The lower masonry home preceded the chalet. Josh says it is dug into the hill with earth on three sides and an open south side.",
+    "unknown": "Historical construction views and present-day views are kept separate.",
+    "thumbnail": "review/sample-0057.jpg",
+    "moments": {
+     "frames": [
+      194.53,
+      230.56,
+      346.98
+     ],
+     "spoken": [
+      [
+       192,
+       249
+      ]
+     ]
+    },
+    "claims": [
+     {
+      "id": "f-01",
+      "text": "The original home’s south side is open so low winter sun can warm its masonry.",
+      "by": "Josh Morris",
+      "at": 416.639,
+      "about": "earth-home",
+      "scope": "feature"
+     },
+     {
+      "id": "f-02",
+      "text": "The original home faces due south so winter sunlight reaches the back wall and warms the insulated slab.",
+      "by": "Josh Morris",
+      "at": 439.84,
+      "about": "earth-home",
+      "scope": "feature"
+     }
+    ],
+    "figures": [],
+    "kinded": {},
+    "parts_counted": [
+     "chalet",
+     "double-shell"
+    ],
+    "assignment": {
+     "fit": "strong",
+     "stance": "follows",
+     "basis": [
+      {
+       "claim": {
+        "id": "f-01",
+        "text": "The original home’s south side is open so low winter sun can warm its masonry.",
+        "by": "Josh Morris",
+        "at": 416.639,
+        "about": "earth-home",
+        "scope": "feature"
+       }
+      }
+     ],
+     "why": "The dug-in home is open only to the south so low winter sun reaches the back wall of the rooms.",
+     "source": "gold-mapping"
+    }
+   },
+   {
+    "id": "swrez2ZA0cc/south-glazing",
+    "film": "swrez2ZA0cc",
+    "feature": "south-glazing",
+    "title": "South-facing glazing",
+    "place_title": "Upstairs living & kitchen",
+    "part_of": null,
+    "phase": "current",
+    "category": "Climate",
+    "terms": [
+     "glazing"
+    ],
+    "evidence_status": "visual_and_spoken",
+    "seen_or_said": "seen and said",
+    "description": "Josh says the upstairs windows face south, following the original house. Large divided-light glazed openings are visible between brick piers.",
+    "unknown": "Dimensions and performance have not been independently measured.",
+    "thumbnail": "review/sample-0308.jpg",
+    "moments": {
+     "frames": [
+      1116.01,
+      1124.79
+     ],
+     "spoken": [
+      [
+       1114,
+       1124
+      ]
+     ]
+    },
+    "claims": [
+     {
+      "id": "f-03",
+      "text": "All the upstairs windows are south facing, like those in the original house downstairs.",
+      "by": "Josh Morris",
+      "at": 1111.2,
+      "about": "south-glazing",
+      "scope": "feature"
+     }
+    ],
+    "figures": [],
+    "kinded": {},
+    "parts_counted": [],
+    "assignment": {
+     "fit": "strong",
+     "stance": "follows",
+     "basis": [
+      {
+       "claim": {
+        "id": "f-03",
+        "text": "All the upstairs windows are south facing, like those in the original house downstairs.",
+        "by": "Josh Morris",
+        "at": 1111.2,
+        "about": "south-glazing",
+        "scope": "feature"
+       }
+      }
+     ],
+     "why": "The upstairs living windows all face south, as in the original house, so the rooms take the sun.",
+     "source": "gold-mapping"
+    }
+   },
+   {
+    "id": "aucsiGWbEyU/solar-shading",
+    "film": "aucsiGWbEyU",
+    "feature": "solar-shading",
+    "title": "Roof overhang sized for summer shade and deep winter sun",
+    "place_title": "Main earth-and-straw house",
+    "part_of": {
+     "id": "timber-straw-house",
+     "title": "Rounded timber-frame house with straw-bale infill"
+    },
+    "phase": "current",
+    "category": "Climate",
+    "terms": [
+     "overhang",
+     "shading",
+     "passive solar"
+    ],
+    "evidence_status": "visual_and_spoken",
+    "seen_or_said": "seen and said",
+    "description": "Mathieu sized the roof overhang for the house's location to shade the interior from high summer sun while allowing low winter sun to penetrate deeply. He says that in December and January sunlight reaches the back wall and contributes to heating the house. The overhang also shelters the earth plaster from rain, though Mathieu says strong winds can still drive water onto the walls, which then dry out.",
+    "unknown": "No overhang dimensions, solar study or summer interior comparison is shown; the seasonal performance remains his explanation.",
+    "thumbnail": "review/aucsiGWbEyU/sample-0627.jpg",
+    "moments": {
+     "frames": [
+      192.0,
+      2084.87,
+      2381.87
+     ],
+     "spoken": [
+      [
+       2077.56,
+       2094.2
+      ],
+      [
+       2359.96,
+       2380.8
+      ]
+     ]
+    },
+    "claims": [],
+    "figures": [],
+    "kinded": {},
+    "parts_counted": [],
+    "assignment": {
+     "fit": "strong",
+     "stance": "follows",
+     "basis": [
+      {
+       "at": 2360,
+       "end": 2381,
+       "words": "The size of the awning, they're calculated based on the location of the house. So in the summer, you don't get any sun inside. In June, you you find it here. In like July, you find it here. August here, and then further and like right now in like December, January, it lights all the way up to the back wall. So that contributes to like heating the house up."
+      }
+     ],
+     "why": "The overhang is sized so summer sun stays out and December sun reaches the back wall of the room.",
+     "source": "gold-mapping"
+    }
+   },
+   {
+    "id": "QHpo46tawBs/beth-passive-solar",
+    "film": "QHpo46tawBs",
+    "feature": "beth-passive-solar",
+    "title": "Passive-solar porches and winter daylight claim",
+    "place_title": "Beth’s home",
+    "part_of": {
+     "id": "beth-compact-home",
+     "title": "Beth’s approximately 1,500-square-foot home"
+    },
+    "phase": "current",
+    "category": "Climate",
+    "terms": [
+     "passive solar",
+     "porch"
+    ],
+    "evidence_status": "visual_and_spoken",
+    "seen_or_said": "seen and said",
+    "description": "Beth describes the homes as designed for passive solar use, with deeper porches on the north-facing side and more natural light entering from the south in winter. In her home, this seasonal daylight works alongside the thick adobe walls and concrete floor.",
+    "unknown": "The film supplies no orientation survey, sun study or seasonal performance measurements.",
+    "thumbnail": "review/QHpo46tawBs/sample-0136.jpg",
+    "moments": {
+     "frames": [
+      480.0,
+      490.73,
+      492.0
+     ],
+     "spoken": [
+      [
+       479.2,
+       490.72
+      ]
+     ]
+    },
+    "claims": [
+     {
+      "id": "k-32",
+      "text": "Beth describes passive solar design with deeper north-facing porches and more winter light on the south-facing side.",
+      "by": "Beth",
+      "at": 479.2,
+      "about": "beth-passive-solar",
+      "scope": "feature",
+      "kind": "climate",
+      "kind_group": "living",
+      "text_source": "automatic captions"
+     }
+    ],
+    "figures": [],
+    "kinded": {
+     "living": [
+      "k-32"
+     ]
+    },
+    "parts_counted": [],
+    "assignment": {
+     "fit": "strong",
+     "stance": "follows",
+     "basis": [
+      {
+       "claim": {
+        "id": "k-32",
+        "text": "Beth describes passive solar design with deeper north-facing porches and more winter light on the south-facing side.",
+        "by": "Beth",
+        "at": 479.2,
+        "about": "beth-passive-solar",
+        "scope": "feature",
+        "kind": "climate",
+        "kind_group": "living",
+        "text_source": "automatic captions"
+       }
+      }
+     ],
+     "why": "Winter sun comes in on the south side to light and warm the main rooms.",
+     "source": "gold-mapping"
+    }
+   },
+   {
+    "id": "efI77fzBgvg/duke-solar-glazing",
+    "film": "efI77fzBgvg",
+    "feature": "duke-solar-glazing",
+    "title": "Sloped glazing without a separate greenhouse corridor",
+    "place_title": "Duke living and kitchen space",
+    "part_of": null,
+    "phase": "current",
+    "category": "Climate",
+    "terms": [
+     "glazing",
+     "passive solar"
+    ],
+    "evidence_status": "visual_and_spoken",
+    "seen_or_said": "seen and said",
+    "description": "The sloping glass is angled to meet the winter sun perpendicularly and admit heat deep into the house, according to Tom Duke. His 16-year-old design combines greenhouse and living space, so he says it becomes warmer in summer than newer Globals, where Mike Reynolds separated those spaces to improve comfort. Tom still considers the older design effective and puts the household’s annual utility spending at about $300: $100 for cooking propane and $200 for a water delivery usually needed once a year during dry conditions.",
+    "unknown": "Orientation, glass specifications and measured seasonal temperatures are not supplied.",
+    "thumbnail": "review/efI77fzBgvg/sample-0221.jpg",
+    "moments": {
+     "frames": [
+      1295.99,
+      1306.49,
+      1313.35
+     ],
+     "spoken": [
+      [
+       1267,
+       1316.9
+      ]
+     ]
+    },
+    "claims": [
+     {
+      "id": "k-57",
+      "text": "The sloped glass is designed to face the winter sun perpendicularly.",
+      "by": "Tom Duke",
+      "at": 1267,
+      "about": "duke-solar-glazing",
+      "scope": "feature",
+      "kind": "reason",
+      "kind_group": "why",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "k-58",
+      "text": "Their house gets warmer than newer Globals because it lacks an isolated greenhouse.",
+      "by": "Tom Duke",
+      "at": 1285.279,
+      "about": "duke-solar-glazing",
+      "scope": "feature",
+      "kind": "climate",
+      "kind_group": "living",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "k-59",
+      "text": "Their 16-year-old design shares living space with the greenhouse; Mike found separating them improved the living-space temperature.",
+      "by": "Tom Duke",
+      "at": 1296.44,
+      "about": "duke-solar-glazing",
+      "scope": "feature",
+      "kind": "climate",
+      "kind_group": "living",
+      "quantity": {
+       "value": 16,
+       "unit": "year",
+       "of": "age"
+      },
+      "text_source": "automatic captions"
+     }
+    ],
+    "figures": [
+     {
+      "id": "k-59",
+      "text": "Their 16-year-old design shares living space with the greenhouse; Mike found separating them improved the living-space temperature.",
+      "by": "Tom Duke",
+      "at": 1296.44,
+      "about": "duke-solar-glazing",
+      "scope": "feature",
+      "kind": "climate",
+      "kind_group": "living",
+      "quantity": {
+       "value": 16,
+       "unit": "year",
+       "of": "age"
+      },
+      "text_source": "automatic captions"
+     }
+    ],
+    "kinded": {
+     "living": [
+      "k-58",
+      "k-59"
+     ],
+     "why": [
+      "k-57"
+     ]
+    },
+    "parts_counted": [
+     "duke-cloth-shades"
+    ],
+    "assignment": {
+     "fit": "strong",
+     "stance": "follows",
+     "basis": [
+      {
+       "at": 1267,
+       "end": 1287,
+       "words": "pouring in here well our design is a design that gets warm in the summer a little bit but because we have the slop glass windows these are designed to be perpendicular to the winter sun in the summer the sun's instead of out here and shooting into the house it's just shooting right down so we do get some sun in the greenhouse and so it does get a little warmer than the new global do the new"
+      }
+     ],
+     "why": "The sloped glass is set square to the low winter sun, which pours into the living space.",
+     "source": "gold-mapping"
+    }
+   },
+   {
+    "id": "koKg8Hgz-mE/daylight",
+    "film": "koKg8Hgz-mE",
+    "feature": "daylight",
+    "title": "One window shared across living levels",
+    "place_title": "Converted concierge apartment and cellar",
+    "part_of": null,
+    "phase": "current",
+    "category": "Climate",
+    "terms": [
+     "window"
+    ],
+    "evidence_status": "visual_and_spoken",
+    "seen_or_said": "seen and said",
+    "description": "Jérôme Vinçon arranged the living room, lower kitchen and upper shower to share the apartment’s only window. The tall opening and offset floor let daylight travel downward into the kitchen rather than end at the living-room floor. Jérôme considers the natural light good enough for cooking almost 5 meters [16.4 feet] from the facade, with the cook facing the window and view.",
+    "unknown": "Orientation, glazing performance and measured illuminance are not provided.",
+    "thumbnail": "review/koKg8Hgz-mE/sample-0115.jpg",
+    "moments": {
+     "frames": [
+      105.5,
+      161.5,
+      319.5
+     ],
+     "spoken": [
+      [
+       98.08,
+       162.24
+      ],
+      [
+       264.92,
+       317.4
+      ]
+     ]
+    },
+    "claims": [
+     {
+      "id": "one-window",
+      "text": "The apartment has only one window.",
+      "by": "Jérôme Vinçon",
+      "at": 98.079,
+      "about": "window",
+      "scope": "part",
+      "kind": "fact",
+      "kind_group": "what",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "k-04",
+      "text": "Jérôme wanted the apartment’s only window to bring natural light into both the kitchen and shower.",
+      "by": "Jérôme Vinçon",
+      "at": 111.24,
+      "about": "daylight",
+      "scope": "feature",
+      "kind": "reason",
+      "kind_group": "why",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "k-05",
+      "text": "The kitchen is below the living space because this gives a beautiful view toward the window.",
+      "by": "Jérôme Vinçon",
+      "at": 145.84,
+      "about": "floor-setback",
+      "scope": "part",
+      "kind": "reason",
+      "kind_group": "why",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "k-09",
+      "text": "Because the tall window let daylight penetrate deeply, Jérôme offset the floor to let the light continue downward.",
+      "by": "Jérôme Vinçon",
+      "at": 268.36,
+      "about": "floor-setback",
+      "scope": "part",
+      "kind": "reason",
+      "kind_group": "why",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "k-10",
+      "text": "The kitchen still receives good natural light almost 5 meters from the facade.",
+      "by": "Jérôme Vinçon",
+      "at": 311.919,
+      "about": "daylight",
+      "scope": "feature",
+      "kind": "lesson",
+      "kind_group": "living",
+      "quantity": {
+       "value": 5,
+       "unit": "m",
+       "of": "length",
+       "approx": true
+      },
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "kitchen-setback-distance",
+      "text": "Kitchen work area is almost 5 meters [16.4 feet] inboard.",
+      "by": "Jérôme Vinçon",
+      "at": 317.4,
+      "about": "daylight",
+      "scope": "feature",
+      "kind": "fact",
+      "kind_group": "what",
+      "quantity": {
+       "value": 5,
+       "unit": "m",
+       "of": "length"
+      },
+      "text_source": "automatic captions"
+     }
+    ],
+    "figures": [
+     {
+      "id": "k-10",
+      "text": "The kitchen still receives good natural light almost 5 meters from the facade.",
+      "by": "Jérôme Vinçon",
+      "at": 311.919,
+      "about": "daylight",
+      "scope": "feature",
+      "kind": "lesson",
+      "kind_group": "living",
+      "quantity": {
+       "value": 5,
+       "unit": "m",
+       "of": "length",
+       "approx": true
+      },
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "kitchen-setback-distance",
+      "text": "Kitchen work area is almost 5 meters [16.4 feet] inboard.",
+      "by": "Jérôme Vinçon",
+      "at": 317.4,
+      "about": "daylight",
+      "scope": "feature",
+      "kind": "fact",
+      "kind_group": "what",
+      "quantity": {
+       "value": 5,
+       "unit": "m",
+       "of": "length"
+      },
+      "text_source": "automatic captions"
+     }
+    ],
+    "kinded": {
+     "living": [
+      "k-10"
+     ],
+     "what": [
+      "one-window",
+      "kitchen-setback-distance"
+     ],
+     "why": [
+      "k-04",
+      "k-05",
+      "k-09"
+     ]
+    },
+    "parts_counted": [
+     "window",
+     "floor-setback"
+    ],
+    "assignment": {
+     "fit": "strong",
+     "stance": "follows",
+     "basis": [
+      {
+       "at": 98,
+       "end": 162,
+       "words": "Here, the constraint is that there was only one window, this window, the only window in the apartment, and I wanted this window to take full advantage of the apartment's functions. My first intention was to bring natural light into the kitchen and the shower, so in fact, I'm doubling that. This is the first space associated with the window, and this is in the second position. And here, I wanted to double the functions that was going to receive natural light, namely the shower and the kitchen, and it's ultimately by separating things, it's in the space between that we discover things. Here, then, is the living space where we can relax, read, and the kitchen space, which is below, because when we're downstairs we have a beautiful view, a beautiful perspective of the window. And when we're also in the shower room, I wanted the shower room to be a lit space, so we have natural light in the"
+      }
+     ],
+     "why": "The arrangement is driven by getting the one window's daylight deep into the flat where people cook and wash.",
+     "source": "gold-mapping"
+    }
+   }
+  ]
+ },
+ "synthesis": {
+  "written_by": "codex",
+  "instance_hash": "b4667624e963ea92",
+  "sentences": [
+   {
+    "text": "The house tours describe arranging windows and shelter to admit winter sun, while the apartment tour describes sharing a single window’s daylight between cooking and washing.",
+    "cites": [
+     "swrez2ZA0cc/earth-home",
+     "swrez2ZA0cc/south-glazing",
+     "aucsiGWbEyU/solar-shading",
+     "QHpo46tawBs/beth-passive-solar",
+     "efI77fzBgvg/duke-solar-glazing",
+     "koKg8Hgz-mE/daylight"
+    ]
+   },
+   {
+    "text": "Summer behavior differs: Mathieu says his overhang excludes summer sun, while Tom says his home gets warmer than newer designs because its greenhouse shares the living space.",
+    "cites": [
+     "aucsiGWbEyU/solar-shading",
+     "efI77fzBgvg/duke-solar-glazing"
+    ]
+   }
+  ],
+  "stale": true,
+  "published": true,
+  "rejected": [],
+  "changed_rows": [
+   "QHpo46tawBs/beth-passive-solar",
+   "aucsiGWbEyU/solar-shading",
+   "efI77fzBgvg/duke-solar-glazing",
+   "koKg8Hgz-mE/daylight"
+  ]
+ },
+ "aliases": [
+  {
+   "surface": "Stepped floor edge admitting kitchen daylight",
+   "candidates": [
+    "koKg8Hgz-mE/floor-setback"
+   ],
+   "reason": "Jérôme explains that shifting the floor edge lets light continue down to the cooking area.",
+   "status": "proposed",
+   "titles": {
+    "koKg8Hgz-mE/floor-setback": "Stepped floor edge admitting kitchen daylight, Michel and Gaelle’s split-level Paris apartment"
+   }
+  },
+  {
+   "surface": "Solar warmth with seasonal temperature variation",
+   "candidates": [
+    "30ghnDOFbNQ/solar-climate"
+   ],
+   "reason": "Sunlight enters the glass enclosure and reaches the house and roof terrace.",
+   "status": "proposed",
+   "titles": {
+    "30ghnDOFbNQ/solar-climate": "Solar warmth with seasonal temperature variation, Marie and Charles’s greenhouse-enclosed summer house"
+   }
+  }
+ ],
+ "lineage": [
+  {
+   "tradition": "original part of the house downstairs",
+   "applies_to": [
+    "swrez2ZA0cc/south-glazing"
+   ],
+   "evidence": {
+    "film": "swrez2ZA0cc",
+    "at": 1111.2,
+    "quote": "And just like the original part of the house downstairs, we have all the windows south facing."
+   },
+   "status": "proposed"
+  }
+ ],
+ "gloss": {
+  "text": "Rooms are arranged so a window brings natural light into the kitchen and shower.",
+  "evidence": {
+   "film": "koKg8Hgz-mE",
+   "at": 111.24,
+   "quote": "My first intention was to bring natural light into the kitchen and the shower"
+  },
+  "status": "proposed"
+ },
+ "checks": [
+  {
+   "rule": "stale",
+   "where": "synthesis",
+   "message": "written from instance set b4667624e963ea92, current is 15bb3041942e5816"
+  }
+ ]
+}

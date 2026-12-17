@@ -1,0 +1,993 @@
+{
+ "id": "apl-184",
+ "kind": "pattern",
+ "title": "Cooking Layout",
+ "pattern": {
+  "id": "apl-184",
+  "number": 184,
+  "name": "Cooking Layout",
+  "band": "buildings",
+  "section": "Minor Rooms",
+  "confidence": "medium",
+  "page": 853,
+  "problem": "Cooking is uncomfortable if the kitchen counter is too short and also if it is too long.",
+  "solution": "To strike the balance between the kitchen which is too small, and the kitchen which is too spread out, place the stove, sink, and food storage and counter in such a way that: 1. No two of the four are more than 10 feet apart. 2. The total length of counter—excluding sink, stove, and refrigerator—is at least 12 feet. 3. No one section of the counter is less than 4 feet long.  There is no need for the counter to be continuous or entirely “built-in” as it is in many modern kitchens—it can even consist of free-standing tables or counter tops. Only the three functional relationships described above are critical.",
+  "url": "https://patternlanguage.cc/Patterns/Cooking-Layout-(184)",
+  "attribution": "Christopher Alexander, Sara Ishikawa, Murray Silverstein et al., A Pattern Language: Towns, Buildings, Construction (Oxford University Press, 1977); text via patternlanguage.cc, under its LICENSE",
+  "licence": "non-commercial, attribution",
+  "gloss": null,
+  "cite": "Christopher Alexander, Sara Ishikawa, Murray Silverstein et al., A Pattern Language: Towns, Buildings, Construction (Oxford University Press, 1977)",
+  "via": "https://patternlanguage.cc",
+  "licence_url": "https://patternlanguage.cc/LICENSE",
+  "orientation": false
+ },
+ "neighbours": {
+  "above": [
+   {
+    "id": "apl-139",
+    "number": 139,
+    "name": "Farmhouse Kitchen",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Farmhouse-Kitchen-(139)",
+    "said_by": [
+     "apl-139",
+     "apl-184"
+    ],
+    "text": [
+     "When you place the kitchen counters later, make them really long and generous and toward the south to get the light - Cooking Layout (184), Sunny Counter (199);",
+     "within the Farmhouse Kitchen (139), or any other kind of kitchen, it is essential that the cooking area be fashioned as a workshop for the preparation of food, and not as some kind of magazine kitchen with built-in counters and decorator colors."
+    ],
+    "places": [
+     {
+      "film": "QHpo46tawBs",
+      "title": "Milagro Cohousing, Tucson",
+      "features": [
+       "founders-open-living"
+      ]
+     },
+     {
+      "film": "hiSjH9bk6bI",
+      "title": "Sara and Jérémie’s Panjab houseboat",
+      "features": [
+       "kitchen-hospitality"
+      ]
+     },
+     {
+      "film": "4fEeh-8OFT8",
+      "title": "An artist couple’s narrow Tokyo home",
+      "features": [
+       "living-kitchen"
+      ]
+     }
+    ],
+    "both_here": []
+   }
+  ],
+  "below": [
+   {
+    "id": "apl-199",
+    "number": 199,
+    "name": "Sunny Counter",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Sunny-Counter-(199)",
+    "said_by": [
+     "apl-184",
+     "apl-199"
+    ],
+    "text": [
+     "Place the most important part of the working surface in the sunlight - Sunny Counter (199);",
+     "Farmhouse Kitchen (139) and Cooking Layout (184) give the overall design of the kitchen, and its workspace."
+    ],
+    "places": [
+     {
+      "film": "koKg8Hgz-mE",
+      "title": "Michel and Gaelle’s split-level Paris apartment",
+      "features": [
+       "chef-kitchen"
+      ]
+     }
+    ],
+    "both_here": [
+     {
+      "film": "koKg8Hgz-mE",
+      "title": "Michel and Gaelle’s split-level Paris apartment"
+     }
+    ]
+   },
+   {
+    "id": "apl-197",
+    "number": 197,
+    "name": "Thick Walls",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Thick-Walls-(197)",
+    "said_by": [
+     "apl-184"
+    ],
+    "text": [
+     "put all the kitchen tools and plates and saucepans and nonperishable food around the walls, one deep, so all of it is visible, and all of it directly open to reach - Thick Walls (197), Open Shelves (200) ..."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-200",
+    "number": 200,
+    "name": "Open Shelves",
+    "band": "buildings",
+    "generic": true,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Open-Shelves-(200)",
+    "said_by": [
+     "apl-184"
+    ],
+    "text": [
+     "put all the kitchen tools and plates and saucepans and nonperishable food around the walls, one deep, so all of it is visible, and all of it directly open to reach - Thick Walls (197), Open Shelves (200) ..."
+    ],
+    "places": [],
+    "both_here": []
+   }
+  ]
+ },
+ "terms": null,
+ "term_group": null,
+ "aliases_from_vocabulary": [],
+ "computed": {
+  "built": "2026-12-17T13:49:59",
+  "instance_hash": "923f98168568f900",
+  "counts": {
+   "instances": 3,
+   "places": 3,
+   "climate_classes": 2,
+   "climates": [
+    "Cfb",
+    "Dfa"
+   ],
+   "places_without_climate": 0,
+   "cost_stated_for_instance": 0,
+   "running_cost_stated": 0,
+   "place_build_cost_stated": 1,
+   "claims": 23,
+   "claims_with_kind": 20,
+   "instances_with_no_claim": 0,
+   "seen_and_said": 3,
+   "seen_only": 0,
+   "said_only": 0,
+   "not_current": 0,
+   "follows": 1,
+   "departs": 2
+  },
+  "places": [
+   {
+    "film": "LZ6u1AXCefQ",
+    "title": "Jason & Sunni’s cordwood home",
+    "where": "Ozarks, Missouri, United States",
+    "country": "United States",
+    "film_year": "2026",
+    "channel": "Kirsten Dirksen",
+    "derived": {
+     "climate": {
+      "koppen": "Dfa",
+      "name": "hot-summer humid continental"
+     },
+     "rain_mm": 1005,
+     "zone": "6b",
+     "elevation_m": null,
+     "from": "Missouri, United States",
+     "note": "Derived from the location the film discloses, not stated by the film."
+    },
+    "figures": {
+     "land area": [
+      {
+       "id": "claim-1",
+       "text": "29 acres of land",
+       "by": "Kirsten Dirksen",
+       "at": null,
+       "about": null,
+       "scope": "place",
+       "kind": "fact",
+       "kind_group": "what",
+       "quantity": {
+        "value": 29,
+        "unit": "acre",
+        "of": "land area"
+       }
+      },
+      {
+       "id": "k-05",
+       "text": "Jason says one sufficiently motivated person can build a house from 29 acres of woods.",
+       "by": "Jason Fine",
+       "at": 100.56,
+       "about": null,
+       "scope": "place",
+       "kind": "advice",
+       "kind_group": "for others",
+       "quantity": {
+        "value": 29,
+        "unit": "acre",
+        "of": "land area"
+       },
+       "text_source": "automatic captions"
+      }
+     ],
+     "build cost": [
+      {
+       "id": "claim-2",
+       "text": "about $50,000 build cost",
+       "by": "Kirsten Dirksen",
+       "at": null,
+       "about": null,
+       "scope": "place",
+       "kind": "money",
+       "kind_group": "relied on",
+       "quantity": {
+        "value": 50000,
+        "unit": "USD",
+        "of": "build cost",
+        "approx": true
+       }
+      },
+      {
+       "id": "k-101",
+       "text": "Jason says they spent less than $50,000 on the rest of the build.",
+       "by": "Kirsten Dirksen",
+       "at": null,
+       "about": null,
+       "scope": "place",
+       "kind": "money",
+       "kind_group": "relied on",
+       "quantity": {
+        "value": 50000,
+        "unit": "USD",
+        "of": "build cost"
+       }
+      }
+     ],
+     "build time": [
+      {
+       "id": "claim-3",
+       "text": "three years milling lumber from the land, then three more years building",
+       "by": "Kirsten Dirksen",
+       "at": null,
+       "about": null,
+       "scope": "place",
+       "kind": "time",
+       "kind_group": "relied on",
+       "quantity": {
+        "value": 6,
+        "unit": "year",
+        "of": "build time",
+        "approx": true
+       }
+      }
+     ],
+     "other": [
+      {
+       "id": "k-19",
+       "text": "Jason says he has done none of those leisure activities for three years.",
+       "by": "Jason Fine",
+       "at": 285.04,
+       "about": null,
+       "scope": "place",
+       "kind": "household",
+       "kind_group": "living",
+       "quantity": {
+        "value": 3,
+        "unit": "year",
+        "of": "other"
+       },
+       "text_source": "automatic captions"
+      },
+      {
+       "id": "k-71",
+       "text": "Sunni drives about 35 minutes to work.",
+       "by": "Sunni",
+       "at": 935.92,
+       "about": null,
+       "scope": "place",
+       "kind": "household",
+       "kind_group": "living",
+       "quantity": {
+        "value": 35,
+        "unit": "minute",
+        "of": "other",
+        "approx": true
+       },
+       "text_source": "automatic captions"
+      }
+     ],
+     "age": [
+      {
+       "id": "k-20",
+       "text": "Sunni did not expect the project to take a decade; they have lived there for ten years.",
+       "by": "Sunni",
+       "at": 290.639,
+       "about": null,
+       "scope": "place",
+       "kind": "time",
+       "kind_group": "relied on",
+       "doubt": "The speaker is inferred from the conversation because the captions do not clearly identify the voice.",
+       "quantity": {
+        "value": 10,
+        "unit": "year",
+        "of": "age"
+       },
+       "text_source": "automatic captions"
+      },
+      {
+       "id": "k-94",
+       "text": "He left boiler work because retirement ages kept rising toward 67½ or 70, and he could not imagine doing that work at 70.",
+       "by": "Jason Fine",
+       "at": 1195.44,
+       "about": null,
+       "scope": "place",
+       "kind": "household",
+       "kind_group": "living",
+       "quantity": {
+        "value": 67.5,
+        "unit": "year",
+        "of": "age",
+        "approx": true
+       },
+       "text_source": "automatic captions"
+      },
+      {
+       "id": "k-97",
+       "text": "Jason left his union boilermaker job at 50 and cashed out his retirement to buy 29 acres of cheap Ozark land.",
+       "by": "Kirsten Dirksen",
+       "at": null,
+       "about": null,
+       "scope": "place",
+       "kind": "money",
+       "kind_group": "relied on",
+       "quantity": {
+        "value": 50,
+        "unit": "year",
+        "of": "age"
+       }
+      }
+     ]
+    },
+    "claims_total": 105,
+    "claims_with_kind": 105,
+    "link": "?property=LZ6u1AXCefQ"
+   },
+   {
+    "film": "koKg8Hgz-mE",
+    "title": "Michel and Gaelle’s split-level Paris apartment",
+    "where": "Montparnasse, France",
+    "country": "France",
+    "film_year": "2016",
+    "channel": "Kirsten Dirksen",
+    "derived": {
+     "climate": {
+      "koppen": "Cfb",
+      "name": "temperate oceanic"
+     },
+     "rain_mm": 632,
+     "zone": "8b",
+     "elevation_m": 59,
+     "from": "Montparnasse, Paris, Ile-de-France, Metropolitan France, 75006, France",
+     "note": "Derived from the location the film discloses, not stated by the film."
+    },
+    "figures": {},
+    "claims_total": 78,
+    "claims_with_kind": 78,
+    "link": "?property=koKg8Hgz-mE"
+   },
+   {
+    "film": "OQbOrk0_3x4",
+    "title": "Matt and Cristina’s rainforest home",
+    "where": "Hawaii, Island of Hawaiʻi, Puna, United States",
+    "country": "United States",
+    "film_year": "2023",
+    "channel": "Kirsten Dirksen",
+    "derived": {
+     "climate": {
+      "koppen": "Cfb",
+      "name": "temperate oceanic"
+     },
+     "rain_mm": 2840,
+     "zone": "12a",
+     "elevation_m": 696,
+     "from": "Fern Forest, Hawaiʻi County, Hawaii, United States",
+     "note": "Derived from the location the film discloses, not stated by the film."
+    },
+    "figures": {
+     "land price": [
+      {
+       "id": "nearby-price",
+       "text": "Nearby lots cost roughly $177,000",
+       "by": "unnamed speaker",
+       "at": 161.8,
+       "about": null,
+       "scope": "place",
+       "doubt": "The automatic caption reads “177,000”; this may be a garbled price, and the speaker is not identified.",
+       "quantity": {
+        "value": 177000,
+        "unit": "USD",
+        "of": "land price",
+        "approx": true
+       },
+       "text_source": "automatic captions"
+      }
+     ],
+     "other": [
+      {
+       "id": "nearby-area",
+       "text": "The quoted nearby lots measure three acres",
+       "by": "unnamed speaker",
+       "at": 163.2,
+       "about": null,
+       "scope": "place",
+       "doubt": "The captions do not identify the speaker of this local-price comparison.",
+       "quantity": {
+        "value": 3,
+        "unit": "acre",
+        "of": "other"
+       },
+       "text_source": "automatic captions"
+      }
+     ]
+    },
+    "claims_total": 64,
+    "claims_with_kind": 0,
+    "link": "?property=OQbOrk0_3x4"
+   }
+  ],
+  "instances": [
+   {
+    "id": "LZ6u1AXCefQ/cabin-kitchen",
+    "film": "LZ6u1AXCefQ",
+    "feature": "cabin-kitchen",
+    "title": "Compact kitchen and preparation space",
+    "place_title": "Occupied cabin and screened porch",
+    "part_of": null,
+    "phase": "current",
+    "category": "Cabin",
+    "terms": [
+     "kitchen"
+    ],
+    "evidence_status": "visual_and_spoken",
+    "seen_or_said": "seen and said",
+    "description": "The cabin kitchen provides a sink and stove but very little space for preparation or washing up. Sunni finds doing dishes a pain and says the lack of counter space has gradually put her off cooking.",
+    "unknown": "The kitchen plumbing and water source are not shown; where the sink drains and whether there is hot water are not said.",
+    "thumbnail": "review/LZ6u1AXCefQ/sample-0053.jpg",
+    "moments": {
+     "frames": [
+      157.92,
+      165.93
+     ],
+     "spoken": [
+      [
+       151,
+       173
+      ]
+     ]
+    },
+    "claims": [
+     {
+      "id": "k-07",
+      "text": "The cramped cabin kitchen makes washing dishes difficult, and the lack of counter space discourages cooking.",
+      "by": "Sunni",
+      "at": 151.52,
+      "about": "cabin-kitchen",
+      "scope": "feature",
+      "kind": "lesson",
+      "kind_group": "living",
+      "doubt": "The speaker is inferred from the conversation because the captions do not clearly identify the voice.",
+      "text_source": "automatic captions"
+     }
+    ],
+    "figures": [],
+    "kinded": {
+     "living": [
+      "k-07"
+     ]
+    },
+    "parts_counted": [],
+    "assignment": {
+     "fit": "strong",
+     "stance": "departs",
+     "basis": [
+      {
+       "claim": {
+        "id": "k-07",
+        "text": "The cramped cabin kitchen makes washing dishes difficult, and the lack of counter space discourages cooking.",
+        "by": "Sunni",
+        "at": 151.52,
+        "about": "cabin-kitchen",
+        "scope": "feature",
+        "kind": "lesson",
+        "kind_group": "living",
+        "doubt": "The speaker is inferred from the conversation because the captions do not clearly identify the voice.",
+        "text_source": "automatic captions"
+       }
+      }
+     ],
+     "why": "The cabin kitchen has almost no counter, and the owners say the lack of room to prepare food discourages cooking.",
+     "source": "gold-mapping"
+    }
+   },
+   {
+    "id": "koKg8Hgz-mE/chef-kitchen",
+    "film": "koKg8Hgz-mE",
+    "feature": "chef-kitchen",
+    "title": "Bespoke kitchenette for a professional chef",
+    "place_title": "Lower kitchen level",
+    "part_of": null,
+    "phase": "current",
+    "category": "Food",
+    "terms": [
+     "kitchen",
+     "steel",
+     "timber"
+    ],
+    "evidence_status": "visual_and_spoken",
+    "seen_or_said": "seen and said",
+    "description": "The 32-square-foot [2.97-square-meter] kitchenette was designed around both the apartment’s dimensions and Michel Craca’s needs as a professional chef. Jérôme Vinçon combined a deep restaurant-style sink, extraction, appliance sockets and fitted storage with a cupboard door that adds preparation space when lowered. Michel wanted to cook good food despite the limited space; Jérôme recounts that Michel made lièvre à la royale here, a demanding hare dish.",
+    "unknown": "Cooking performance, daily workflow, ventilation rate and electrical capacity are not tested.",
+    "thumbnail": "review/koKg8Hgz-mE/sample-0216.jpg",
+    "moments": {
+     "frames": [
+      323.0,
+      408.0,
+      598.5
+     ],
+     "spoken": [
+      [
+       321.92,
+       343.0
+      ],
+      [
+       555.0,
+       610.75
+      ]
+     ]
+    },
+    "claims": [
+     {
+      "id": "original-orientation",
+      "text": "The original kitchen had its back to the light.",
+      "by": "Jérôme Vinçon",
+      "at": 307.0,
+      "about": "old-kitchen-orientation",
+      "scope": "part",
+      "kind": "fact",
+      "kind_group": "what",
+      "doubt": "The film subtitle says the kitchen had its back to the light, while the machine translation obscures that direction.",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "chef",
+      "text": "Michel is a professional chef.",
+      "by": "Jérôme Vinçon",
+      "at": 321.919,
+      "about": "chef-kitchen",
+      "scope": "feature",
+      "kind": "household",
+      "kind_group": "living",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "k-11",
+      "text": "Michel wanted to cook good food in the small kitchen, so it includes professional features.",
+      "by": "Jérôme Vinçon",
+      "at": 331.96,
+      "about": "chef-kitchen",
+      "scope": "feature",
+      "kind": "reason",
+      "kind_group": "why",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "socket-use",
+      "text": "Food processors can plug into the worktop sockets.",
+      "by": "Jérôme Vinçon",
+      "at": 338.44,
+      "about": "worktop-sockets",
+      "scope": "part",
+      "kind": "reason",
+      "kind_group": "why",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "hood-extraction",
+      "text": "The hood extracts air instead of recirculating it.",
+      "by": "Jérôme Vinçon",
+      "at": 367.919,
+      "about": "extractor",
+      "scope": "part",
+      "kind": "method",
+      "kind_group": "how",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "k-13",
+      "text": "Jérôme wanted the sink to be a beautiful object because it is visible from the living room.",
+      "by": "Jérôme Vinçon",
+      "at": 410.0,
+      "about": "steel-worktop",
+      "scope": "part",
+      "kind": "reason",
+      "kind_group": "why",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "k-14",
+      "text": "Because preparation space was limited, Jérôme and Michel devised a cupboard door that folds into an additional work surface.",
+      "by": "Jérôme Vinçon",
+      "at": 419.68,
+      "about": "fold-down-worktop",
+      "scope": "part",
+      "kind": "reason",
+      "kind_group": "why",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "k-15",
+      "text": "Jérôme is unsure whether the accessory rail system they found was American or French.",
+      "by": "Jérôme Vinçon",
+      "at": 443.84,
+      "about": "rail-storage",
+      "scope": "part",
+      "kind": "sourcing",
+      "kind_group": "relied on",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "rail-origin",
+      "text": "The accessory rail system may be American.",
+      "by": "Jérôme Vinçon",
+      "at": 446.639,
+      "about": "rail-storage",
+      "scope": "part",
+      "kind": "sourcing",
+      "kind_group": "relied on",
+      "doubt": "The speaker expresses uncertainty about origin and the machine transcript additionally offers French; no origin is resolved.",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "k-16",
+      "text": "They stored plates vertically instead of horizontally and had slots cut to fit them because storage space was limited.",
+      "by": "Jérôme Vinçon",
+      "at": 460.639,
+      "about": "plate-slots",
+      "scope": "part",
+      "kind": "alternative",
+      "kind_group": "why",
+      "doubt": "The caption calls the cut shelf or slots “the drain”.",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "cupboard-depth",
+      "text": "Kitchen cupboard depth is 20 centimeters [7.87 inches].",
+      "by": "Jérôme Vinçon",
+      "at": 481.44,
+      "about": "dedicated-shelves",
+      "scope": "part",
+      "kind": "fact",
+      "kind_group": "what",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "microwave-depth",
+      "text": "Microwave depth is 20 centimeters [7.87 inches].",
+      "by": "Jérôme Vinçon",
+      "at": 489.28,
+      "about": "microwave",
+      "scope": "part",
+      "kind": "fact",
+      "kind_group": "what",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "k-17",
+      "text": "A flat, 20 cm deep microwave was the apartment’s most complicated item to find.",
+      "by": "Jérôme Vinçon",
+      "at": 493.68,
+      "about": "microwave",
+      "scope": "part",
+      "kind": "lesson",
+      "kind_group": "living",
+      "quantity": {
+       "value": 20,
+       "unit": "cm",
+       "of": "length"
+      },
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "microwave-components",
+      "text": "Microwave components sit above and beside, rather than behind.",
+      "by": "Jérôme Vinçon",
+      "at": 505.639,
+      "about": "microwave",
+      "scope": "part",
+      "kind": "method",
+      "kind_group": "how",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "k-18",
+      "text": "The microwave search took so long because its back had to be flat, without extra thickness for ventilation.",
+      "by": "Jérôme Vinçon",
+      "at": 512.279,
+      "about": "microwave",
+      "scope": "part",
+      "kind": "reason",
+      "kind_group": "why",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "k-19",
+      "text": "Each shelf is dedicated to a particular item, including spaces for sliding in wine bottles.",
+      "by": "Jérôme Vinçon",
+      "at": 524.6,
+      "about": "dedicated-shelves",
+      "scope": "part",
+      "kind": "method",
+      "kind_group": "how",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "k-21",
+      "text": "Instead of a standard kitchen, they designed one to the apartment’s dimensions and the needs of a chef.",
+      "by": "Jérôme Vinçon",
+      "at": 572.0,
+      "about": "chef-kitchen",
+      "scope": "feature",
+      "kind": "alternative",
+      "kind_group": "why",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "complex-dish",
+      "text": "Michel cooked lièvre à la royale in this kitchen.",
+      "by": "Jérôme Vinçon",
+      "at": 599.6,
+      "about": "chef-kitchen",
+      "scope": "feature",
+      "kind": "household",
+      "kind_group": "living",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "kitchen-area",
+      "text": "Kitchen occupies 32 square feet [2.97 square meters].",
+      "by": "Kirsten Dirksen",
+      "at": null,
+      "about": "chef-kitchen",
+      "scope": "feature",
+      "kind": "fact",
+      "kind_group": "what",
+      "quantity": {
+       "value": 32,
+       "unit": "ft2",
+       "of": "component area"
+      }
+     }
+    ],
+    "figures": [
+     {
+      "id": "k-17",
+      "text": "A flat, 20 cm deep microwave was the apartment’s most complicated item to find.",
+      "by": "Jérôme Vinçon",
+      "at": 493.68,
+      "about": "microwave",
+      "scope": "part",
+      "kind": "lesson",
+      "kind_group": "living",
+      "quantity": {
+       "value": 20,
+       "unit": "cm",
+       "of": "length"
+      },
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "kitchen-area",
+      "text": "Kitchen occupies 32 square feet [2.97 square meters].",
+      "by": "Kirsten Dirksen",
+      "at": null,
+      "about": "chef-kitchen",
+      "scope": "feature",
+      "kind": "fact",
+      "kind_group": "what",
+      "quantity": {
+       "value": 32,
+       "unit": "ft2",
+       "of": "component area"
+      }
+     }
+    ],
+    "kinded": {
+     "how": [
+      "hood-extraction",
+      "microwave-components",
+      "k-19"
+     ],
+     "living": [
+      "chef",
+      "k-17",
+      "complex-dish"
+     ],
+     "relied on": [
+      "k-15",
+      "rail-origin"
+     ],
+     "what": [
+      "original-orientation",
+      "cupboard-depth",
+      "microwave-depth",
+      "kitchen-area"
+     ],
+     "why": [
+      "k-11",
+      "socket-use",
+      "k-13",
+      "k-14",
+      "k-16",
+      "k-18",
+      "k-21"
+     ]
+    },
+    "parts_counted": [
+     "old-kitchen-orientation",
+     "steel-worktop",
+     "black-hob",
+     "inset-pans",
+     "worktop-sockets",
+     "extractor",
+     "bin",
+     "fold-down-worktop",
+     "rail-storage",
+     "plate-slots",
+     "microwave",
+     "dedicated-shelves",
+     "cold-storage",
+     "coffee-station"
+    ],
+    "assignment": {
+     "fit": "strong",
+     "stance": "follows",
+     "basis": [
+      {
+       "claim": {
+        "id": "chef",
+        "text": "Michel is a professional chef.",
+        "by": "Jérôme Vinçon",
+        "at": 321.919,
+        "about": "chef-kitchen",
+        "scope": "feature",
+        "kind": "household",
+        "kind_group": "living",
+        "text_source": "automatic captions"
+       }
+      }
+     ],
+     "why": "A 3 m2 kitchen laid out around a professional cook's sequence of sink, worktop and hob.",
+     "source": "gold-mapping"
+    }
+   },
+   {
+    "id": "OQbOrk0_3x4/indoor-kitchen",
+    "film": "OQbOrk0_3x4",
+    "feature": "indoor-kitchen",
+    "title": "Natural-post timber kitchen counter",
+    "place_title": "Living and indoor kitchen area",
+    "part_of": {
+     "id": "polygonal-house",
+     "title": "Self-built polygonal timber house"
+    },
+    "phase": "current",
+    "category": "Food",
+    "terms": [
+     "kitchen",
+     "timber",
+     "roundwood",
+     "sink",
+     "salvage"
+    ],
+    "evidence_status": "visual_and_spoken",
+    "seen_or_said": "seen and said",
+    "description": "Matt built the indoor sink counter with an acacia top and supports made from fallen ʻōhiʻa, bringing the same natural timber character used on the porch into the kitchen. He considered an indoor burner but preferred to keep the exposed wood and open counter space, so cooking takes place outside while washing and storage remain indoors.",
+    "unknown": "Wood finishes, sink drainage and food-safe treatment are not specified.",
+    "thumbnail": "review/OQbOrk0_3x4/sample-0130.jpg",
+    "moments": {
+     "frames": [
+      398.0,
+      400.0,
+      461.5
+     ],
+     "spoken": [
+      [
+       391.24,
+       410.4
+      ],
+      [
+       450.64,
+       472.72
+      ]
+     ]
+    },
+    "claims": [
+     {
+      "id": "counter-offcuts",
+      "text": "Counter offcuts became wall shelves",
+      "by": "Matt Holton",
+      "at": 404.96,
+      "about": "acacia-shelves",
+      "scope": "part",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "no-fridge",
+      "text": "They do not have a fridge at filming",
+      "by": "Cristina Pineda",
+      "at": 1096.2,
+      "about": "unrefrigerated-pantry",
+      "scope": "part",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "ice-days",
+      "text": "Blocks of ice keep supplies for three or four days",
+      "by": "Cristina Pineda",
+      "at": 1107.559,
+      "about": "unrefrigerated-pantry",
+      "scope": "part",
+      "quantity": {
+       "value": 3.5,
+       "unit": "day",
+       "of": "other",
+       "approx": true
+      },
+      "text_source": "automatic captions"
+     }
+    ],
+    "figures": [
+     {
+      "id": "ice-days",
+      "text": "Blocks of ice keep supplies for three or four days",
+      "by": "Cristina Pineda",
+      "at": 1107.559,
+      "about": "unrefrigerated-pantry",
+      "scope": "part",
+      "quantity": {
+       "value": 3.5,
+       "unit": "day",
+       "of": "other",
+       "approx": true
+      },
+      "text_source": "automatic captions"
+     }
+    ],
+    "kinded": {},
+    "parts_counted": [
+     "acacia-shelves",
+     "unrefrigerated-pantry"
+    ],
+    "assignment": {
+     "fit": "strong",
+     "stance": "departs",
+     "basis": [
+      {
+       "at": 449,
+       "end": 475,
+       "words": "so how did you decide what you wanted inside and what you wanted outside so you have a sink inside but you could have put a burner here yeah we're thinking of burner but I like the the wood exposed in like just open space and so you see outside you have the burner yeah can say what's for dinner but every day you're outside no matter if it's raining or if it gets cold or yes some coffee in the morning and then some what are the extreme searing temperature yeah get in the 40s High 40s and you're still"
+      }
+     ],
+     "why": "They chose not to put a burner at the indoor counter, keeping open wood and space there and cooking outside every day.",
+     "source": "gold-mapping"
+    }
+   }
+  ]
+ },
+ "checks": []
+}

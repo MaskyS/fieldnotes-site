@@ -1,0 +1,761 @@
+{
+ "id": "apl-180",
+ "kind": "pattern",
+ "title": "Window Place",
+ "pattern": {
+  "id": "apl-180",
+  "number": 180,
+  "name": "Window Place",
+  "band": "buildings",
+  "section": "Minor Rooms",
+  "confidence": "high",
+  "page": 833,
+  "problem": "Everybody loves window seats, bay windows, and big windows with low sills and comfortable chairs drawn up to them.",
+  "solution": "In every room where you spend any length of time during the day, make at least one window into a \"window place\".",
+  "url": "https://patternlanguage.cc/Patterns/Window-Place-(180)",
+  "attribution": "Christopher Alexander, Sara Ishikawa, Murray Silverstein et al., A Pattern Language: Towns, Buildings, Construction (Oxford University Press, 1977); text via patternlanguage.cc, under its LICENSE",
+  "licence": "non-commercial, attribution",
+  "gloss": null,
+  "cite": "Christopher Alexander, Sara Ishikawa, Murray Silverstein et al., A Pattern Language: Towns, Buildings, Construction (Oxford University Press, 1977)",
+  "via": "https://patternlanguage.cc",
+  "licence_url": "https://patternlanguage.cc/LICENSE",
+  "orientation": false
+ },
+ "neighbours": {
+  "above": [
+   {
+    "id": "apl-181",
+    "number": 181,
+    "name": "The Fire",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/The-Fire-(181)",
+    "said_by": [
+     "apl-181"
+    ],
+    "text": [
+     "perhaps these chairs include a Window Place (180)."
+    ],
+    "places": [
+     {
+      "film": "LZ6u1AXCefQ",
+      "title": "Jason & Sunni’s cordwood home",
+      "features": [
+       "small-woodstove"
+      ]
+     },
+     {
+      "film": "aucsiGWbEyU",
+      "title": "Mathieu Munsch's earth-and-straw house",
+      "features": [
+       "wood-cookstove"
+      ]
+     },
+     {
+      "film": "30ghnDOFbNQ",
+      "title": "Marie and Charles’s greenhouse-enclosed summer house",
+      "features": [
+       "fireplace"
+      ]
+     },
+     {
+      "film": "RNbPNnAx9xE",
+      "title": "Steve Mallinger’s timber pavilion home",
+      "features": [
+       "wood-stove"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-175",
+    "number": 175,
+    "name": "Greenhouse",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Greenhouse-(175)",
+    "said_by": [
+     "apl-175"
+    ],
+    "text": [
+     "perhaps give it a special seat, where it is possible to sit comfortably - Garden Seat (176), Window Place (180) ..."
+    ],
+    "places": [
+     {
+      "film": "aucsiGWbEyU",
+      "title": "Mathieu Munsch's earth-and-straw house",
+      "features": [
+       "sunken-greenhouse"
+      ]
+     },
+     {
+      "film": "efI77fzBgvg",
+      "title": "Greater World’s Earthship community",
+      "features": [
+       "simple-greenhouse-zone",
+       "global-greenhouse-partition",
+       "food-inner-planting"
+      ]
+     },
+     {
+      "film": "30ghnDOFbNQ",
+      "title": "Marie and Charles’s greenhouse-enclosed summer house",
+      "features": [
+       "greenhouse",
+       "greenhouse-crops"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-78",
+    "number": 78,
+    "name": "House for One Person",
+    "band": "towns",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/House-for-One-Person-(78)",
+    "said_by": [
+     "apl-78"
+    ],
+    "text": [
+     "make the main room essentially a kind of farmhouse kitchen - Farmhouse Kitchen (139), with alcoves opening off it for sitting, working, bathing, sleeping, dressing - Bathing Room (144), Window Place (180), Workspace Enclosure (183), Bed Alcove (188), Dressing Rooms (189);"
+    ],
+    "places": [
+     {
+      "film": "2twuMtzLv10",
+      "title": "Margo’s self-built shed home",
+      "features": [
+       "shed-house"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-134",
+    "number": 134,
+    "name": "Zen View",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Zen-View-(134)",
+    "said_by": [
+     "apl-134",
+     "apl-180"
+    ],
+    "text": [
+     "Put in the windows to complete the indirectness of the view - Natural Doors and Windows (221) place them to help the Tapestry of Light and Dark (135) and build a seat from which a person can enjoy the view - Window Place (180).",
+     "this pattern helps complete the arrangement of the windows given by Entrance Room (130), Zen View (134), Light on Two Sides of Every Room (159), Street Windows (164)."
+    ],
+    "places": [
+     {
+      "film": "P1HCZA-BW9I",
+      "title": "A family’s Eaglemont brick home",
+      "features": [
+       "views"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-135",
+    "number": 135,
+    "name": "Tapestry of Light and Dark",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Tapestry-of-Light-and-Dark-(135)",
+    "said_by": [
+     "apl-135"
+    ],
+    "text": [
+     "Where the light to walk toward is natural light, build seats and alcoves in those windows which attract the movement - Window Place (180)."
+    ],
+    "places": [
+     {
+      "film": "koKg8Hgz-mE",
+      "title": "Michel and Gaelle’s split-level Paris apartment",
+      "features": [
+       "floor-setback"
+      ]
+     }
+    ],
+    "both_here": [
+     {
+      "film": "koKg8Hgz-mE",
+      "title": "Michel and Gaelle’s split-level Paris apartment"
+     }
+    ]
+   },
+   {
+    "id": "apl-101",
+    "number": 101,
+    "name": "Building Thoroughfare",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Building-Thoroughfare-(101)",
+    "said_by": [
+     "apl-101"
+    ],
+    "text": [
+     "Place entrances, reception points, and seats to form the pockets of activity under the lower ceilings at the edges Family of Entrances (102), Activity Pockets (124), Reception Welcomes You (149), Window Place (180), Ceiling Height Variety (190), and give these places strong natural light - Tapestry of Light and Dark (135)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-130",
+    "number": 130,
+    "name": "Entrance Room",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Entrance-Room-(130)",
+    "said_by": [
+     "apl-180"
+    ],
+    "text": [
+     "this pattern helps complete the arrangement of the windows given by Entrance Room (130), Zen View (134), Light on Two Sides of Every Room (159), Street Windows (164)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-132",
+    "number": 132,
+    "name": "Short Passages",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Short-Passages-(132)",
+    "said_by": [
+     "apl-132"
+    ],
+    "text": [
+     "Put in windows, bookshelves, and furnishings to make them as much like actual rooms as possible, with alcoves, seats along the edge - Light on Two Sides of Every Room (159), Alcoves (179), Window Place (180), Thick Walls (197), Closets Between Rooms (198);"
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-138",
+    "number": 138,
+    "name": "Sleeping to the East",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Sleeping-to-the-East-(138)",
+    "said_by": [
+     "apl-138"
+    ],
+    "text": [
+     "If there is room, make this window function as a Window Place (180)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-142",
+    "number": 142,
+    "name": "Sequence of Sitting Spaces",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Sequence-of-Sitting-Spaces-(142)",
+    "said_by": [
+     "apl-142"
+    ],
+    "text": [
+     "and make each one, wherever it is, comfortable and lazy by placing chairs correctly with respect to fires and windows - Zen View (134), Window Place (180), The Fire (181), Sitting Circle (185), Seat Spots (241) ..."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-149",
+    "number": 149,
+    "name": "Reception Welcomes You",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Reception-Welcomes-You-(149)",
+    "said_by": [
+     "apl-149"
+    ],
+    "text": [
+     "perhaps put in an alcove or a window seat for people who are waiting - A Place to Wait (150), Alcoves (179), Window Place (180)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-150",
+    "number": 150,
+    "name": "A Place to Wait",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/A-Place-to-Wait-(150)",
+    "said_by": [
+     "apl-150"
+    ],
+    "text": [
+     "The active part might have a window on the street - Street Windows (164), Window Place (180), a cafe - Street Cafe (88), games, positive engagements with the people passing by - Opening to the Street (165)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-159",
+    "number": 159,
+    "name": "Light on Two Sides of Every Room",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Light-on-Two-Sides-of-Every-Room-(159)",
+    "said_by": [
+     "apl-159",
+     "apl-180"
+    ],
+    "text": [
+     "and make one of the windows in the room a special one, so that a place gathers itself around it - Window Place (180).",
+     "this pattern helps complete the arrangement of the windows given by Entrance Room (130), Zen View (134), Light on Two Sides of Every Room (159), Street Windows (164)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-164",
+    "number": 164,
+    "name": "Street Windows",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Street-Windows-(164)",
+    "said_by": [
+     "apl-164",
+     "apl-180"
+    ],
+    "text": [
+     "On the inside, give each of these windows a substantial place, so that a person feels encouraged to sit there or stand and watch the street - Window Place (180);",
+     "this pattern helps complete the arrangement of the windows given by Entrance Room (130), Zen View (134), Light on Two Sides of Every Room (159), Street Windows (164)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-179",
+    "number": 179,
+    "name": "Alcoves",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Alcoves-(179)",
+    "said_by": [
+     "apl-179"
+    ],
+    "text": [
+     "when the alcove is on an outside wall, make it into a window place, with a nice window, low sill, and a built-in seat - Window Place (180), Built-in Seats (202);"
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-185",
+    "number": 185,
+    "name": "Sitting Circle",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Sitting-Circle-(185)",
+    "said_by": [
+     "apl-185"
+    ],
+    "text": [
+     "Make a Pools of Light (252) to mark the sitting circle, and perhaps a Window Place (180) ..."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-197",
+    "number": 197,
+    "name": "Thick Walls",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Thick-Walls-(197)",
+    "said_by": [
+     "apl-197"
+    ],
+    "text": [
+     "Get the detailed position of the various things within the wall from the patterns which define them: Window Place (180), Closets Between Rooms (198), Sunny Counter (199), Waist-High Shelf (201), Built-in Seats (202), Child Caves (203), Secret Place (204) ..."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-231",
+    "number": 231,
+    "name": "Dormer Windows",
+    "band": "construction",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Dormer-Windows-(231)",
+    "said_by": [
+     "apl-231"
+    ],
+    "text": [
+     "Frame them like Alcoves (179) and Window Place (180) with Gradual Stiffening (208), Columns at the Corners (212), Box Columns (216), Perimeter Beams (217), Wall Membranes (218), Floor-Ceiling Vaults (219), Roof Vaults (220) and Frames as Thickened Edges (225)."
+    ],
+    "places": [],
+    "both_here": []
+   }
+  ],
+  "below": [
+   {
+    "id": "apl-202",
+    "number": 202,
+    "name": "Built-in Seats",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Built-in-Seats-(202)",
+    "said_by": [
+     "apl-180",
+     "apl-202"
+    ],
+    "text": [
+     "put in the exact positions of frames, and mullions, and seats after the window place is framed, according to the view outside - Built-in Seats (202), Natural Doors and Windows (221).",
+     "throughout the building - Sequence of Sitting Spaces (142) - there are alcoves, entrances, corners, and windows where it is natural to make built-in seats - Entrance Room (130), Alcoves (179), Window Place (180)."
+    ],
+    "places": [
+     {
+      "film": "aucsiGWbEyU",
+      "title": "Mathieu Munsch's earth-and-straw house",
+      "features": [
+       "tatami-platform"
+      ]
+     },
+     {
+      "film": "2twuMtzLv10",
+      "title": "Margo’s self-built shed home",
+      "features": [
+       "dinette"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-236",
+    "number": 236,
+    "name": "Windows Which Open Wide",
+    "band": "construction",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Windows-Which-Open-Wide-(236)",
+    "said_by": [
+     "apl-236"
+    ],
+    "text": [
+     "this pattern helps to complete Window Place (180), Windows Overlooking Life (192), and Natural Doors and Windows (221)."
+    ],
+    "places": [
+     {
+      "film": "2twuMtzLv10",
+      "title": "Margo’s self-built shed home",
+      "features": [
+       "tilt-turn-window"
+      ]
+     },
+     {
+      "film": "OQbOrk0_3x4",
+      "title": "Matt and Cristina’s rainforest home",
+      "features": [
+       "forest-windows"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-179",
+    "number": 179,
+    "name": "Alcoves",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Alcoves-(179)",
+    "said_by": [
+     "apl-180"
+    ],
+    "text": [
+     "Make it low and self-contained if there is room for that - Alcoves (179) keep the sill low - Low Sill (222);"
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-197",
+    "number": 197,
+    "name": "Thick Walls",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Thick-Walls-(197)",
+    "said_by": [
+     "apl-197"
+    ],
+    "text": [
+     "In either case, use the pattern so that it helps to create the proper shapes for rooms - The Shape of Indoor Space (191), the ceiling heights - Alcoves (179), Window Place (180), and Ceiling Height Variety (190), and, on the outside of the rooms, the nooks and crannies of the Building Edge (160)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-211",
+    "number": 211,
+    "name": "Thickening the Outer Walls",
+    "band": "construction",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Thickening-the-Outer-Walls-(211)",
+    "said_by": [
+     "apl-211"
+    ],
+    "text": [
+     "It also happens, that in a sensibly made building every floor is surrounded, at various places, by small alcoves, window seats, niches, and counters which form \"thick walls\" around the outside edge of rooms - Window Place (180), Thick Walls (197), Sunny Counter (199), Built-in Seats (202), Child Caves (203), Secret Place (204)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-221",
+    "number": 221,
+    "name": "Natural Doors and Windows",
+    "band": "construction",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Natural-Doors-and-Windows-(221)",
+    "said_by": [
+     "apl-180",
+     "apl-221"
+    ],
+    "text": [
+     "put in the exact positions of frames, and mullions, and seats after the window place is framed, according to the view outside - Built-in Seats (202), Natural Doors and Windows (221).",
+     "You know roughly where you want doors and windows from Zen View (134), Street Windows (164), Window Place (180), Windows Overlooking Life (192), Corner Doors (196)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-222",
+    "number": 222,
+    "name": "Low Sill",
+    "band": "construction",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Low-Sill-(222)",
+    "said_by": [
+     "apl-180",
+     "apl-222"
+    ],
+    "text": [
+     "Make it low and self-contained if there is room for that - Alcoves (179) keep the sill low - Low Sill (222);",
+     "this pattern helps to complete Natural Doors and Windows (221), and the special love for the view, and for the earth outside, which Zen View (134), Window Place (180) and Windows Overlooking Life (192) all need."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-223",
+    "number": 223,
+    "name": "Deep Reveals",
+    "band": "construction",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Deep-Reveals-(223)",
+    "said_by": [
+     "apl-180"
+    ],
+    "text": [
+     "And set the window deep into the wall to soften light around the edges - Deep Reveals (223)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-231",
+    "number": 231,
+    "name": "Dormer Windows",
+    "band": "construction",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Dormer-Windows-(231)",
+    "said_by": [
+     "apl-180",
+     "apl-231"
+    ],
+    "text": [
+     "Under a sloping roof, use Dormer Windows (231) to make this pattern ...",
+     "This pattern is a special kind of Window Place (180), which completes the Roof Vaults (220), in these situations."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-244",
+    "number": 244,
+    "name": "Canvas Roofs",
+    "band": "construction",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Canvas-Roofs-(244)",
+    "said_by": [
+     "apl-244"
+    ],
+    "text": [
+     "around every building there are Roof Garden (118), Arcades (119), Private Terrace on the Street (140), Outdoor Room (163), Gallery Surround (166), Trellised Walk (174), and Window Place (180), even Small Parking Lots (103), which all become more subtle and more beautiful with canvas roofs and awnings."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-249",
+    "number": 249,
+    "name": "Ornament",
+    "band": "construction",
+    "generic": true,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Ornament-(249)",
+    "said_by": [
+     "apl-249"
+    ],
+    "text": [
+     "boundaries and edges and transitions are defined - Main Entrance (110), Building Edge (160), Connection to the Earth (168), Garden Wall (173), Window Place (180), Corner Doors (196), Frames as Thickened Edges (225), Column Place (226), Column Connections (227), Roof Caps (232), Soft Inside Walls (235), Sitting Wall (243), and so on - it is time to put in the finishing touches, to fill the gaps, to mark the boundaries, by making ornament."
+    ],
+    "places": [],
+    "both_here": []
+   }
+  ]
+ },
+ "terms": null,
+ "term_group": null,
+ "aliases_from_vocabulary": [],
+ "computed": {
+  "built": "2026-12-17T13:49:59",
+  "instance_hash": "736c1dc77ce8b445",
+  "counts": {
+   "instances": 1,
+   "places": 1,
+   "climate_classes": 1,
+   "climates": [
+    "Cfb"
+   ],
+   "places_without_climate": 0,
+   "cost_stated_for_instance": 0,
+   "running_cost_stated": 0,
+   "place_build_cost_stated": 0,
+   "claims": 0,
+   "claims_with_kind": 0,
+   "instances_with_no_claim": 1,
+   "seen_and_said": 1,
+   "seen_only": 0,
+   "said_only": 0,
+   "not_current": 0,
+   "follows": 1,
+   "departs": 0
+  },
+  "places": [
+   {
+    "film": "koKg8Hgz-mE",
+    "title": "Michel and Gaelle’s split-level Paris apartment",
+    "where": "Montparnasse, France",
+    "country": "France",
+    "film_year": "2016",
+    "channel": "Kirsten Dirksen",
+    "derived": {
+     "climate": {
+      "koppen": "Cfb",
+      "name": "temperate oceanic"
+     },
+     "rain_mm": 632,
+     "zone": "8b",
+     "elevation_m": 59,
+     "from": "Montparnasse, Paris, Ile-de-France, Metropolitan France, 75006, France",
+     "note": "Derived from the location the film discloses, not stated by the film."
+    },
+    "figures": {},
+    "claims_total": 78,
+    "claims_with_kind": 78,
+    "link": "?property=koKg8Hgz-mE"
+   }
+  ],
+  "instances": [
+   {
+    "id": "koKg8Hgz-mE/living-landing",
+    "film": "koKg8Hgz-mE",
+    "feature": "living-landing",
+    "title": "Living platform beside the tall window",
+    "place_title": "Window-side living platform",
+    "part_of": {
+     "id": "apartment",
+     "title": "Michel and Gaelle’s split-level apartment"
+    },
+    "phase": "current",
+    "category": "Life",
+    "terms": [
+     "timber",
+     "floor"
+    ],
+    "evidence_status": "visual_and_spoken",
+    "seen_or_said": "seen and said",
+    "description": "The landing beside the sole window doubles as the apartment’s sitting and reading room. Jérôme Vinçon placed this space directly by the light while keeping it open to the kitchen below and the bathroom above.",
+    "unknown": "No separate dining arrangement or sofa-to-bed conversion is demonstrated.",
+    "thumbnail": "review/koKg8Hgz-mE/sample-0007.jpg",
+    "moments": {
+     "frames": [
+      25.5,
+      888.0,
+      953.0
+     ],
+     "spoken": [
+      [
+       138.56,
+       155.0
+      ]
+     ]
+    },
+    "claims": [],
+    "figures": [],
+    "kinded": {},
+    "parts_counted": [
+     "sofa-tables",
+     "living-media"
+    ],
+    "assignment": {
+     "fit": "strong",
+     "stance": "follows",
+     "basis": [
+      {
+       "at": 139,
+       "end": 155,
+       "words": "things. Here, then, is the living space where we can relax, read, and the kitchen space, which is below, because when we're downstairs we have a beautiful view, a beautiful perspective of the window. And when we're"
+      }
+     ],
+     "why": "The sitting platform sits against the tall window as the place to relax and read.",
+     "source": "gold-mapping"
+    }
+   }
+  ]
+ },
+ "checks": []
+}

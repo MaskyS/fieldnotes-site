@@ -1,0 +1,464 @@
+{
+ "id": "apl-167",
+ "kind": "pattern",
+ "title": "Six-Foot Balcony",
+ "pattern": {
+  "id": "apl-167",
+  "number": 167,
+  "name": "Six-Foot Balcony",
+  "band": "buildings",
+  "section": "Liminal Space",
+  "confidence": "high",
+  "page": 781,
+  "problem": "Balconies and porches which are less than six feet deep are hardly ever used.",
+  "solution": "Whenever you build a balcony, a porch, a gallery, or a terrace always make it at least six feet deep. If possible, recess at least a part of it into the building so that it is not cantilevered out and separated from the building by a simple line, and enclose it partially.",
+  "url": "https://patternlanguage.cc/Patterns/Six-Foot-Balcony-(167)",
+  "attribution": "Christopher Alexander, Sara Ishikawa, Murray Silverstein et al., A Pattern Language: Towns, Buildings, Construction (Oxford University Press, 1977); text via patternlanguage.cc, under its LICENSE",
+  "licence": "non-commercial, attribution",
+  "gloss": null,
+  "cite": "Christopher Alexander, Sara Ishikawa, Murray Silverstein et al., A Pattern Language: Towns, Buildings, Construction (Oxford University Press, 1977)",
+  "via": "https://patternlanguage.cc",
+  "licence_url": "https://patternlanguage.cc/LICENSE",
+  "orientation": false
+ },
+ "neighbours": {
+  "above": [
+   {
+    "id": "apl-118",
+    "number": 118,
+    "name": "Roof Garden",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Roof-Garden-(118)",
+    "said_by": [
+     "apl-118"
+    ],
+    "text": [
+     "Some roof gardens may be like balconies or galleries or terraces - Private Terrace on the Street (140), Gallery Surround (166), Six-Foot Balcony (167)."
+    ],
+    "places": [
+     {
+      "film": "30ghnDOFbNQ",
+      "title": "Marie and Charles’s greenhouse-enclosed summer house",
+      "features": [
+       "roof-terrace"
+      ]
+     }
+    ],
+    "both_here": [
+     {
+      "film": "30ghnDOFbNQ",
+      "title": "Marie and Charles’s greenhouse-enclosed summer house"
+     }
+    ]
+   },
+   {
+    "id": "apl-100",
+    "number": 100,
+    "name": "Pedestrian Street",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Pedestrian-Street-(100)",
+    "said_by": [
+     "apl-100"
+    ],
+    "text": [
+     "give people indoor and outdoor spaces which look on the street - Private Terrace on the Street (140), Street Windows (164), Opening to the Street (165), Gallery Surround (166), Six-Foot Balcony (167);"
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-115",
+    "number": 115,
+    "name": "Courtyards Which Live",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Courtyards-Which-Live-(115)",
+    "said_by": [
+     "apl-115"
+    ],
+    "text": [
+     "Build the porch according to the patterns for Arcades (119), Gallery Surround (166), and Six-Foot Balcony (167) ;"
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-119",
+    "number": 119,
+    "name": "Arcades",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Arcades-(119)",
+    "said_by": [
+     "apl-167"
+    ],
+    "text": [
+     "in various places Arcades (119) and Gallery Surround (166) have helped you to imagine some kind of a balcony, veranda, terrace, porch, arcade along the building edge or halfway into it."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-160",
+    "number": 160,
+    "name": "Building Edge",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Building-Edge-(160)",
+    "said_by": [
+     "apl-160"
+    ],
+    "text": [
+     "Do it with arcades, galleries, porches, and terraces Arcades (119), Outdoor Room (163) , Gallery Surround (166), Six-Foot Balcony (167), Connection to the Earth (168);"
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-161",
+    "number": 161,
+    "name": "Sunny Place",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Sunny-Place-(161)",
+    "said_by": [
+     "apl-161"
+    ],
+    "text": [
+     "always at least six feet deep, no less - Six-Foot Balcony (167);"
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-166",
+    "number": 166,
+    "name": "Gallery Surround",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Gallery-Surround-(166)",
+    "said_by": [
+     "apl-166",
+     "apl-167"
+    ],
+    "text": [
+     "make the spaces deep enough to be really useful - Six-Foot Balcony (167) - with columns heavy enough to provide at least partial enclosure - Half-Open Wall (193), Column Place (226) ...",
+     "in various places Arcades (119) and Gallery Surround (166) have helped you to imagine some kind of a balcony, veranda, terrace, porch, arcade along the building edge or halfway into it."
+    ],
+    "places": [],
+    "both_here": []
+   }
+  ],
+  "below": [
+   {
+    "id": "apl-163",
+    "number": 163,
+    "name": "Outdoor Room",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Outdoor-Room-(163)",
+    "said_by": [
+     "apl-167"
+    ],
+    "text": [
+     "Treat it as an Outdoor Room (163), and get the details of its shape and its construction from The Shape of Indoor Space (191) ..."
+    ],
+    "places": [
+     {
+      "film": "LZ6u1AXCefQ",
+      "title": "Jason & Sunni’s cordwood home",
+      "features": [
+       "screened-porch"
+      ]
+     },
+     {
+      "film": "QHpo46tawBs",
+      "title": "Milagro Cohousing, Tucson",
+      "features": [
+       "porch-lattice"
+      ]
+     },
+     {
+      "film": "hiSjH9bk6bI",
+      "title": "Sara and Jérémie’s Panjab houseboat",
+      "features": [
+       "outdoor-living"
+      ]
+     },
+     {
+      "film": "RNbPNnAx9xE",
+      "title": "Steve Mallinger’s timber pavilion home",
+      "features": [
+       "outdoor-entertaining"
+      ]
+     },
+     {
+      "film": "OQbOrk0_3x4",
+      "title": "Matt and Cristina’s rainforest home",
+      "features": [
+       "outdoor-cooking"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-168",
+    "number": 168,
+    "name": "Connection to the Earth",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Connection-to-the-Earth-(168)",
+    "said_by": [
+     "apl-168"
+    ],
+    "text": [
+     "this pattern helps to create the Building Edge (160) and its Arcades (119), Private Terrace on the Street (140), the Gallery Surround (166), and Six-Foot Balcony (167), by specifying the way the floor of the building reaches out into the land and gardens round about it."
+    ],
+    "places": [
+     {
+      "film": "4fEeh-8OFT8",
+      "title": "An artist couple’s narrow Tokyo home",
+      "features": [
+       "bathroom-suite",
+       "low-bedroom"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-193",
+    "number": 193,
+    "name": "Half-Open Wall",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Half-Open-Wall-(193)",
+    "said_by": [
+     "apl-167",
+     "apl-193"
+    ],
+    "text": [
+     "Enclose the balcony with a low wall - Sitting Wall (243), heavy columns - Column Place (226), and half-open walls or screens - Half-Open Wall (193).",
+     "Wherever there are Half-Private Office (152), Six-Foot Balcony (167), Alcoves (179), Sitting Circle (185), Bed Alcove (188), Building Thoroughfare (101), Arcades (119), or The Flow Through Rooms (131), the spaces must be given a subtle balance of enclosure and openness by partly opening up the walls or keeping them half-open."
+    ],
+    "places": [
+     {
+      "film": "OQbOrk0_3x4",
+      "title": "Matt and Cristina’s rainforest home",
+      "features": [
+       "art-partition"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-161",
+    "number": 161,
+    "name": "Sunny Place",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Sunny-Place-(161)",
+    "said_by": [
+     "apl-167"
+    ],
+    "text": [
+     "Keep it open toward the south - Sunny Place (161)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-191",
+    "number": 191,
+    "name": "The Shape of Indoor Space",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/The-Shape-of-Indoor-Space-(191)",
+    "said_by": [
+     "apl-167"
+    ],
+    "text": [
+     "Treat it as an Outdoor Room (163), and get the details of its shape and its construction from The Shape of Indoor Space (191) ..."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-226",
+    "number": 226,
+    "name": "Column Place",
+    "band": "construction",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Column-Place-(226)",
+    "said_by": [
+     "apl-167",
+     "apl-226"
+    ],
+    "text": [
+     "Enclose the balcony with a low wall - Sitting Wall (243), heavy columns - Column Place (226), and half-open walls or screens - Half-Open Wall (193).",
+     "These are, especially, the columns which help to form arcades, galleries, porches, walkways, and outdoor rooms - Public Outdoor Room (69), Arcades (119), Outdoor Room (163), Gallery Surround (166), Six-Foot Balcony (167), Trellised Walk (174)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-227",
+    "number": 227,
+    "name": "Column Connections",
+    "band": "construction",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Column-Connections-(227)",
+    "said_by": [
+     "apl-227"
+    ],
+    "text": [
+     "According to the principles of continuity which govern the basic structure - Efficient Structure (206), the connections need stiffening to lead the forces smoothly from the beams into the columns, especially when the columns are free standing as they are in an arcade or balcony - Arcades (119), Gallery Surround (166), Six-Foot Balcony (167), Column Place (226)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-243",
+    "number": 243,
+    "name": "Sitting Wall",
+    "band": "construction",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Sitting-Wall-(243)",
+    "said_by": [
+     "apl-167"
+    ],
+    "text": [
+     "Enclose the balcony with a low wall - Sitting Wall (243), heavy columns - Column Place (226), and half-open walls or screens - Half-Open Wall (193)."
+    ],
+    "places": [],
+    "both_here": []
+   }
+  ]
+ },
+ "terms": null,
+ "term_group": null,
+ "aliases_from_vocabulary": [],
+ "computed": {
+  "built": "2026-12-17T13:49:59",
+  "instance_hash": "e02ac2925b3f05f6",
+  "counts": {
+   "instances": 1,
+   "places": 1,
+   "climate_classes": 1,
+   "climates": [
+    "Dfb"
+   ],
+   "places_without_climate": 0,
+   "cost_stated_for_instance": 0,
+   "running_cost_stated": 0,
+   "place_build_cost_stated": 0,
+   "claims": 0,
+   "claims_with_kind": 0,
+   "instances_with_no_claim": 1,
+   "seen_and_said": 1,
+   "seen_only": 0,
+   "said_only": 0,
+   "not_current": 0,
+   "follows": 1,
+   "departs": 0
+  },
+  "places": [
+   {
+    "film": "30ghnDOFbNQ",
+    "title": "Marie and Charles’s greenhouse-enclosed summer house",
+    "where": "Stockholm archipelago, Sweden",
+    "country": "Sweden",
+    "film_year": "2015",
+    "channel": "Kirsten Dirksen",
+    "derived": {
+     "climate": {
+      "koppen": "Dfb",
+      "name": "warm-summer humid continental"
+     },
+     "rain_mm": 590,
+     "zone": "7b",
+     "elevation_m": 23,
+     "from": "Stockholm, Stockholm Municipality, Stockholm County, 111 29, Sweden",
+     "note": "Derived from the location the film discloses, not stated by the film."
+    },
+    "figures": {},
+    "claims_total": 60,
+    "claims_with_kind": 0,
+    "link": "?property=30ghnDOFbNQ"
+   }
+  ],
+  "instances": [
+   {
+    "id": "30ghnDOFbNQ/sheltered-balcony",
+    "film": "30ghnDOFbNQ",
+    "feature": "sheltered-balcony",
+    "title": "Bedroom balcony protected by greenhouse",
+    "place_title": "Sheltered bedroom balcony",
+    "part_of": null,
+    "phase": "current",
+    "category": "Life",
+    "terms": [
+     "timber",
+     "balcony"
+    ],
+    "evidence_status": "visual_and_spoken",
+    "seen_or_said": "seen and said",
+    "description": "The bedroom opens onto a timber balcony within the greenhouse, where Marie sits among plants beside the fig tree for morning coffee, especially at weekends. She prefers its dry shelter to the exposed apartment balconies she previously used, where rain could drip on her as soon as she stepped outside.",
+    "unknown": "The film does not establish a separate heating system or winter comfort level for this balcony.",
+    "thumbnail": "review/30ghnDOFbNQ/sample-0107.jpg",
+    "moments": {
+     "frames": [
+      123.0,
+      437.5,
+      439.0
+     ],
+     "spoken": [
+      [
+       419.72,
+       454.11
+      ]
+     ]
+    },
+    "claims": [],
+    "figures": [],
+    "kinded": {},
+    "parts_counted": [
+     "paddling-pool"
+    ],
+    "assignment": {
+     "fit": "strong",
+     "stance": "follows",
+     "basis": [
+      {
+       "at": 420,
+       "end": 454,
+       "words": "like it very much here in the morning when I wake up and it's like a balcony here I like this spot very much especially in the weekends I go out here and I mean I have the Fig here and some plants and I can sit here and have my morning coffee if I like before I used to live in apartments and I had the balconies and so on but they were also Outdoors so when I stepped out if it was raining I got rain dripping in my hair and but here I I don't get that it's all nice and sunny and and"
+      }
+     ],
+     "why": "A balcony deep enough for a table and chairs, used every morning for coffee even when it rains.",
+     "source": "gold-mapping"
+    }
+   }
+  ]
+ },
+ "checks": []
+}

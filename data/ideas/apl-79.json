@@ -1,0 +1,1304 @@
+{
+ "id": "apl-79",
+ "kind": "pattern",
+ "title": "Your Own Home",
+ "pattern": {
+  "id": "apl-79",
+  "number": 79,
+  "name": "Your Own Home",
+  "band": "towns",
+  "section": "Social Institutions - Families",
+  "confidence": "high",
+  "page": 392,
+  "problem": "People cannot be genuinely comfortable and healthy in a house which is not theirs. All forms of rental—whether from private landlords or public housing agencies—work against the natural processes which allow people to form stable, self-healing communities.",
+  "solution": "Do everything possible to make the traditional forms of rental impossible, indeed, illegal. Give every household its own home, with space enough for a garden. Keep the emphasis in the definition of ownership on control, not on financial ownership. Indeed, where it is possible to construct forms of ownership which give people control over their houses and gardens, but make financial speculation impossible, choose these forms above all others. In all cases give people the legal power, and the physical opportunity to modify and repair their own places. Pay attention to this rule especially, in the case of high density apartments: build the apartments in such a way that every individual apartment has a garden, or a terrace where vegetables will grow, and that even in this situation, each family can build, and change, and add on to their house as they wish.",
+  "url": "https://patternlanguage.cc/Patterns/Your-Own-Home-(79)",
+  "attribution": "Christopher Alexander, Sara Ishikawa, Murray Silverstein et al., A Pattern Language: Towns, Buildings, Construction (Oxford University Press, 1977); text via patternlanguage.cc, under its LICENSE",
+  "licence": "non-commercial, attribution",
+  "gloss": null,
+  "cite": "Christopher Alexander, Sara Ishikawa, Murray Silverstein et al., A Pattern Language: Towns, Buildings, Construction (Oxford University Press, 1977)",
+  "via": "https://patternlanguage.cc",
+  "licence_url": "https://patternlanguage.cc/LICENSE",
+  "orientation": false
+ },
+ "neighbours": {
+  "above": [
+   {
+    "id": "apl-37",
+    "number": 37,
+    "name": "House Cluster",
+    "band": "towns",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/House-Cluster-(37)",
+    "said_by": [
+     "apl-37"
+    ],
+    "text": [
+     "keep parking in Small Parking Lots (103),and make the houses in the cluster suit the households which will live there - The Family (75), House for a Small Family (76), House for a Couple (77), House for One Person (78), Your Own Home (79)."
+    ],
+    "places": [
+     {
+      "film": "QHpo46tawBs",
+      "title": "Milagro Cohousing, Tucson",
+      "features": [
+       "clustered-households"
+      ]
+     }
+    ],
+    "both_here": [
+     {
+      "film": "QHpo46tawBs",
+      "title": "Milagro Cohousing, Tucson"
+     }
+    ]
+   },
+   {
+    "id": "apl-76",
+    "number": 76,
+    "name": "House for a Small Family",
+    "band": "towns",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/House-for-a-Small-Family-(76)",
+    "said_by": [
+     "apl-76",
+     "apl-79"
+    ],
+    "text": [
+     "Treat the house, like every house, as a distinct piece of territory - Your Own Home (79);",
+     "Whether this is so, or not, each individual household, must also have a territory of its own which it controls completely - House for a Small Family (76), House for a Couple (77), House for One Person (78);"
+    ],
+    "places": [
+     {
+      "film": "QHpo46tawBs",
+      "title": "Milagro Cohousing, Tucson",
+      "features": [
+       "beth-compact-home"
+      ]
+     }
+    ],
+    "both_here": [
+     {
+      "film": "QHpo46tawBs",
+      "title": "Milagro Cohousing, Tucson"
+     }
+    ]
+   },
+   {
+    "id": "apl-78",
+    "number": 78,
+    "name": "House for One Person",
+    "band": "towns",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/House-for-One-Person-(78)",
+    "said_by": [
+     "apl-78",
+     "apl-79"
+    ],
+    "text": [
+     "And again, make the house an individual piece of territory, with its own garden, no matter how small - Your Own Home (79);",
+     "Whether this is so, or not, each individual household, must also have a territory of its own which it controls completely - House for a Small Family (76), House for a Couple (77), House for One Person (78);"
+    ],
+    "places": [
+     {
+      "film": "2twuMtzLv10",
+      "title": "Margo’s self-built shed home",
+      "features": [
+       "shed-house"
+      ]
+     }
+    ],
+    "both_here": [
+     {
+      "film": "2twuMtzLv10",
+      "title": "Margo’s self-built shed home"
+     }
+    ]
+   },
+   {
+    "id": "apl-26",
+    "number": 26,
+    "name": "Life Cycle",
+    "band": "towns",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Life-Cycle-(26)",
+    "said_by": [
+     "apl-26"
+    ],
+    "text": [
+     "Other specific patterns which especially support the seven ages of man and the ceremonies of transition are Household Mix (35), Old People Everywhere (40), Work Community (41), Local Town Hall (44), Children in the City (57), Birth Places (65), Grave Sites (70), The Family (75), Your Own Home (79), Master and Apprentices (83), Teenage Society (84), Shopfront Schools (85), Children's Home (86), Rooms to Rent (153), Teenager's Cottage (154), Old Age Cottage (155), Settled Work (156), Marriage Bed (187)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-38",
+    "number": 38,
+    "name": "Row Houses",
+    "band": "towns",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Row-Houses-(38)",
+    "said_by": [
+     "apl-79"
+    ],
+    "text": [
+     "this pattern, which simply sets down the need for such a territory, helps especially to form higher density house clusters like Row Houses (38), Housing Hill (39), which often do not have well-defined individual territories for the separate households."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-39",
+    "number": 39,
+    "name": "Housing Hill",
+    "band": "towns",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Housing-Hill-(39)",
+    "said_by": [
+     "apl-39",
+     "apl-79"
+    ],
+    "text": [
+     "Let people lay out their own houses individually, upon the terraces, just as if they were land - Your Own Home (79).",
+     "this pattern, which simply sets down the need for such a territory, helps especially to form higher density house clusters like Row Houses (38), Housing Hill (39), which often do not have well-defined individual territories for the separate households."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-47",
+    "number": 47,
+    "name": "Health Center",
+    "band": "towns",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Health-Center-(47)",
+    "said_by": [
+     "apl-47"
+    ],
+    "text": [
+     "Make sure that, in spite of its position in a public area, each still has enough private territory for people to fell at home in it -- Your Own Home (79)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-48",
+    "number": 48,
+    "name": "Housing In Between",
+    "band": "towns",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Housing-In-Between-(48)",
+    "said_by": [
+     "apl-48"
+    ],
+    "text": [
+     "Make sure that, in spite of its position in a public area, each house still has enough private territory for people to feel at home in it -- Your Own Home (79)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-75",
+    "number": 75,
+    "name": "The Family",
+    "band": "towns",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/The-Family-(75)",
+    "said_by": [
+     "apl-75",
+     "apl-79"
+    ],
+    "text": [
+     "Each individual household within the larger family must, at all costs, have a clearly defined territory of its own, which it controls - Your Own Home (79);",
+     "according to The Family (75), each individual household should be a part of a larger family group household."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-77",
+    "number": 77,
+    "name": "House for a Couple",
+    "band": "towns",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/House-for-a-Couple-(77)",
+    "said_by": [
+     "apl-77",
+     "apl-79"
+    ],
+    "text": [
+     "Again, treat the house as a distinct piece of territory, in some fashion owned by its users - Your Own Home (79).",
+     "Whether this is so, or not, each individual household, must also have a territory of its own which it controls completely - House for a Small Family (76), House for a Couple (77), House for One Person (78);"
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-86",
+    "number": 86,
+    "name": "Children's Home",
+    "band": "towns",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Children's-Home-(86)",
+    "said_by": [
+     "apl-86"
+    ],
+    "text": [
+     "make the teachers' house an integral part of the interior - Your Own Home (79);"
+    ],
+    "places": [],
+    "both_here": []
+   }
+  ],
+  "below": [
+   {
+    "id": "apl-157",
+    "number": 157,
+    "name": "Home Workshop",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Home-Workshop-(157)",
+    "said_by": [
+     "apl-157"
+    ],
+    "text": [
+     "at the center of each House Cluster (37) and in Your Own Home (79) there needs to be one room or outbuilding, which is freely attached and accessible from the outside."
+    ],
+    "places": [
+     {
+      "film": "4fEeh-8OFT8",
+      "title": "An artist couple’s narrow Tokyo home",
+      "features": [
+       "artist-practice"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-74",
+    "number": 74,
+    "name": "Animals",
+    "band": "towns",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Animals-(74)",
+    "said_by": [
+     "apl-74"
+    ],
+    "text": [
+     "even when there is public land and private land for individual buildings - Common Land (67), Your Own Home (79), there is no guarantee that animals can flourish there."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-95",
+    "number": 95,
+    "name": "Building Complex",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Building-Complex-(95)",
+    "said_by": [
+     "apl-79"
+    ],
+    "text": [
+     "For the shape of the house, begin with Building Complex (95)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-111",
+    "number": 111,
+    "name": "Half-Hidden Garden",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Half-Hidden-Garden-(111)",
+    "said_by": [
+     "apl-79",
+     "apl-111"
+    ],
+    "text": [
+     "All this is necessary to create the right relation between house and garden - Half-Hidden Garden (111) ...",
+     "this pattern helps to form the fundamental layout of House Cluster (37), Row Houses (38), Work Community (41), Your Own Home (79), and Building Complex (95), because it influences the relative position of the buildings and their gardens."
+    ],
+    "places": [],
+    "both_here": []
+   }
+  ]
+ },
+ "terms": null,
+ "term_group": null,
+ "aliases_from_vocabulary": [],
+ "computed": {
+  "built": "2026-12-17T13:49:59",
+  "instance_hash": "d50a4e6d8c18fdab",
+  "counts": {
+   "instances": 3,
+   "places": 3,
+   "climate_classes": 3,
+   "climates": [
+    "BWh",
+    "Cfa",
+    "Dfa"
+   ],
+   "places_without_climate": 0,
+   "cost_stated_for_instance": 1,
+   "running_cost_stated": 0,
+   "place_build_cost_stated": 1,
+   "claims": 15,
+   "claims_with_kind": 2,
+   "instances_with_no_claim": 0,
+   "seen_and_said": 2,
+   "seen_only": 0,
+   "said_only": 1,
+   "not_current": 1,
+   "follows": 3,
+   "departs": 0
+  },
+  "places": [
+   {
+    "film": "LZ6u1AXCefQ",
+    "title": "Jason & Sunni’s cordwood home",
+    "where": "Ozarks, Missouri, United States",
+    "country": "United States",
+    "film_year": "2026",
+    "channel": "Kirsten Dirksen",
+    "derived": {
+     "climate": {
+      "koppen": "Dfa",
+      "name": "hot-summer humid continental"
+     },
+     "rain_mm": 1005,
+     "zone": "6b",
+     "elevation_m": null,
+     "from": "Missouri, United States",
+     "note": "Derived from the location the film discloses, not stated by the film."
+    },
+    "figures": {
+     "land area": [
+      {
+       "id": "claim-1",
+       "text": "29 acres of land",
+       "by": "Kirsten Dirksen",
+       "at": null,
+       "about": null,
+       "scope": "place",
+       "kind": "fact",
+       "kind_group": "what",
+       "quantity": {
+        "value": 29,
+        "unit": "acre",
+        "of": "land area"
+       }
+      },
+      {
+       "id": "k-05",
+       "text": "Jason says one sufficiently motivated person can build a house from 29 acres of woods.",
+       "by": "Jason Fine",
+       "at": 100.56,
+       "about": null,
+       "scope": "place",
+       "kind": "advice",
+       "kind_group": "for others",
+       "quantity": {
+        "value": 29,
+        "unit": "acre",
+        "of": "land area"
+       },
+       "text_source": "automatic captions"
+      }
+     ],
+     "build cost": [
+      {
+       "id": "claim-2",
+       "text": "about $50,000 build cost",
+       "by": "Kirsten Dirksen",
+       "at": null,
+       "about": null,
+       "scope": "place",
+       "kind": "money",
+       "kind_group": "relied on",
+       "quantity": {
+        "value": 50000,
+        "unit": "USD",
+        "of": "build cost",
+        "approx": true
+       }
+      },
+      {
+       "id": "k-101",
+       "text": "Jason says they spent less than $50,000 on the rest of the build.",
+       "by": "Kirsten Dirksen",
+       "at": null,
+       "about": null,
+       "scope": "place",
+       "kind": "money",
+       "kind_group": "relied on",
+       "quantity": {
+        "value": 50000,
+        "unit": "USD",
+        "of": "build cost"
+       }
+      }
+     ],
+     "build time": [
+      {
+       "id": "claim-3",
+       "text": "three years milling lumber from the land, then three more years building",
+       "by": "Kirsten Dirksen",
+       "at": null,
+       "about": null,
+       "scope": "place",
+       "kind": "time",
+       "kind_group": "relied on",
+       "quantity": {
+        "value": 6,
+        "unit": "year",
+        "of": "build time",
+        "approx": true
+       }
+      }
+     ],
+     "other": [
+      {
+       "id": "k-19",
+       "text": "Jason says he has done none of those leisure activities for three years.",
+       "by": "Jason Fine",
+       "at": 285.04,
+       "about": null,
+       "scope": "place",
+       "kind": "household",
+       "kind_group": "living",
+       "quantity": {
+        "value": 3,
+        "unit": "year",
+        "of": "other"
+       },
+       "text_source": "automatic captions"
+      },
+      {
+       "id": "k-71",
+       "text": "Sunni drives about 35 minutes to work.",
+       "by": "Sunni",
+       "at": 935.92,
+       "about": null,
+       "scope": "place",
+       "kind": "household",
+       "kind_group": "living",
+       "quantity": {
+        "value": 35,
+        "unit": "minute",
+        "of": "other",
+        "approx": true
+       },
+       "text_source": "automatic captions"
+      }
+     ],
+     "age": [
+      {
+       "id": "k-20",
+       "text": "Sunni did not expect the project to take a decade; they have lived there for ten years.",
+       "by": "Sunni",
+       "at": 290.639,
+       "about": null,
+       "scope": "place",
+       "kind": "time",
+       "kind_group": "relied on",
+       "doubt": "The speaker is inferred from the conversation because the captions do not clearly identify the voice.",
+       "quantity": {
+        "value": 10,
+        "unit": "year",
+        "of": "age"
+       },
+       "text_source": "automatic captions"
+      },
+      {
+       "id": "k-94",
+       "text": "He left boiler work because retirement ages kept rising toward 67½ or 70, and he could not imagine doing that work at 70.",
+       "by": "Jason Fine",
+       "at": 1195.44,
+       "about": null,
+       "scope": "place",
+       "kind": "household",
+       "kind_group": "living",
+       "quantity": {
+        "value": 67.5,
+        "unit": "year",
+        "of": "age",
+        "approx": true
+       },
+       "text_source": "automatic captions"
+      },
+      {
+       "id": "k-97",
+       "text": "Jason left his union boilermaker job at 50 and cashed out his retirement to buy 29 acres of cheap Ozark land.",
+       "by": "Kirsten Dirksen",
+       "at": null,
+       "about": null,
+       "scope": "place",
+       "kind": "money",
+       "kind_group": "relied on",
+       "quantity": {
+        "value": 50,
+        "unit": "year",
+        "of": "age"
+       }
+      }
+     ]
+    },
+    "claims_total": 105,
+    "claims_with_kind": 105,
+    "link": "?property=LZ6u1AXCefQ"
+   },
+   {
+    "film": "QHpo46tawBs",
+    "title": "Milagro Cohousing, Tucson",
+    "where": "Arizona, United States",
+    "country": "United States",
+    "film_year": "2026",
+    "channel": "Kirsten Dirksen",
+    "derived": {
+     "climate": {
+      "koppen": "BWh",
+      "name": "hot desert"
+     },
+     "rain_mm": 318,
+     "zone": "9b",
+     "elevation_m": 722,
+     "from": "Tucson, Pima County, Arizona, United States",
+     "note": "Derived from the location the film discloses, not stated by the film."
+    },
+    "figures": {
+     "count": [
+      {
+       "id": "k-06",
+       "text": "The founders initially considered putting their two houses on a shared piece of land.",
+       "by": "unnamed speaker",
+       "at": 115.96,
+       "about": null,
+       "scope": "place",
+       "kind": "alternative",
+       "kind_group": "why",
+       "quantity": {
+        "value": 2,
+        "unit": "home",
+        "of": "count"
+       },
+       "text_source": "automatic captions"
+      }
+     ],
+     "age": [
+      {
+       "id": "k-11",
+       "text": "A resident reports living here for 23 years.",
+       "by": "unnamed speaker",
+       "at": 177.88,
+       "about": null,
+       "scope": "place",
+       "kind": "time",
+       "kind_group": "relied on",
+       "quantity": {
+        "value": 23,
+        "unit": "year",
+        "of": "age"
+       },
+       "text_source": "automatic captions"
+      },
+      {
+       "id": "k-12",
+       "text": "A resident moved from Wisconsin, having drawn communities as a child and fallen in love with the Sonoran Desert at age five.",
+       "by": "unnamed speaker",
+       "at": 177.88,
+       "about": null,
+       "scope": "place",
+       "kind": "household",
+       "kind_group": "living",
+       "quantity": {
+        "value": 5,
+        "unit": "year",
+        "of": "age"
+       },
+       "text_source": "automatic captions"
+      },
+      {
+       "id": "k-25",
+       "text": "Beth’s family moved here when her daughter was nine years old.",
+       "by": "Beth",
+       "at": 398.24,
+       "about": null,
+       "scope": "place",
+       "kind": "household",
+       "kind_group": "living",
+       "quantity": {
+        "value": 9,
+        "unit": "year",
+        "of": "age"
+       },
+       "text_source": "automatic captions"
+      },
+      {
+       "id": "k-56",
+       "text": "A resident raised her children in the Midwest and moved to Tucson at age 44, later growing to love it.",
+       "by": "unnamed speaker",
+       "at": 841.52,
+       "about": null,
+       "scope": "place",
+       "kind": "household",
+       "kind_group": "living",
+       "quantity": {
+        "value": 44,
+        "unit": "year",
+        "of": "age"
+       },
+       "text_source": "automatic captions"
+      }
+     ],
+     "build time": [
+      {
+       "id": "k-87",
+       "text": "The description says 28 households have spent 28 years building the community.",
+       "by": "Kirsten Dirksen",
+       "at": null,
+       "about": null,
+       "scope": "place",
+       "kind": "time",
+       "kind_group": "relied on",
+       "doubt": "The description’s 28-year account differs from the film’s 1993 starting point; the periods described may be different.",
+       "quantity": {
+        "value": 28,
+        "unit": "year",
+        "of": "build time"
+       }
+      }
+     ]
+    },
+    "claims_total": 104,
+    "claims_with_kind": 102,
+    "link": "?property=QHpo46tawBs"
+   },
+   {
+    "film": "2twuMtzLv10",
+    "title": "Margo’s self-built shed home",
+    "where": "Central Virginia, United States",
+    "country": "United States",
+    "film_year": "2026",
+    "channel": "Tiny Home Tours",
+    "derived": {
+     "climate": {
+      "koppen": "Cfa",
+      "name": "humid subtropical"
+     },
+     "rain_mm": 1112,
+     "zone": "8a",
+     "elevation_m": null,
+     "from": "Virginia, United States",
+     "note": "Derived from the location the film discloses, not stated by the film."
+    },
+    "figures": {},
+    "claims_total": 45,
+    "claims_with_kind": 0,
+    "link": "?property=2twuMtzLv10"
+   }
+  ],
+  "instances": [
+   {
+    "id": "LZ6u1AXCefQ/main-house",
+    "film": "LZ6u1AXCefQ",
+    "feature": "main-house",
+    "title": "Cordwood house under construction",
+    "place_title": "Cordwood house",
+    "part_of": null,
+    "phase": "in progress",
+    "category": "Home and light",
+    "terms": [
+     "cordwood",
+     "self-built"
+    ],
+    "evidence_status": "visual_and_spoken",
+    "seen_or_said": "seen and said",
+    "description": "Jason and Sunni are building a mortgage-free home with a timber frame, cedar cordwood walls and recycled glass, using wood from their own property. Jason puts spending on the rest of the house at under $50,000, with three years of building following three years preparing the timber. Sunni describes construction as Jason’s full-time occupation: he is often working when she leaves for her 35-minute commute and still there when she returns. They hope to move in during the coming winter, though plastering, doors and floor finishing remain in progress or planned.",
+    "unknown": "The footage does not provide a measured floor plan. It mixes the current state, earlier construction and proposed work.",
+    "thumbnail": "review/LZ6u1AXCefQ/sample-0017.jpg",
+    "moments": {
+     "frames": [
+      48.01,
+      300.0,
+      396.0,
+      851.35
+     ],
+     "spoken": [
+      [
+       290,
+       302
+      ],
+      [
+       930,
+       959
+      ]
+     ]
+    },
+    "claims": [
+     {
+      "id": "k-98",
+      "text": "They hope to move into the unfinished house this winter, after three years of building and three years preparing wood.",
+      "by": "Kirsten Dirksen",
+      "at": null,
+      "about": "main-house",
+      "scope": "feature",
+      "kind": "time",
+      "kind_group": "relied on",
+      "quantity": {
+       "value": 3,
+       "unit": "year",
+       "of": "build time"
+      }
+     }
+    ],
+    "figures": [
+     {
+      "id": "k-98",
+      "text": "They hope to move into the unfinished house this winter, after three years of building and three years preparing wood.",
+      "by": "Kirsten Dirksen",
+      "at": null,
+      "about": "main-house",
+      "scope": "feature",
+      "kind": "time",
+      "kind_group": "relied on",
+      "quantity": {
+       "value": 3,
+       "unit": "year",
+       "of": "build time"
+      }
+     }
+    ],
+    "kinded": {
+     "relied on": [
+      "k-98"
+     ]
+    },
+    "parts_counted": [],
+    "assignment": {
+     "fit": "strong",
+     "stance": "follows",
+     "basis": [
+      {
+       "claim": {
+        "id": "k-100",
+        "text": "Jason confirms that their self-built house is mortgage-free.",
+        "by": "Jason Fine",
+        "at": 47.12,
+        "about": null,
+        "scope": "place",
+        "kind": "money",
+        "kind_group": "relied on",
+        "doubt": "The speaker is inferred; this is a brief agreement with the filmmaker’s mortgage-free description.",
+        "text_source": "automatic captions"
+       }
+      }
+     ],
+     "why": "The couple own outright the house they built for themselves, with no mortgage.",
+     "source": "gold-mapping"
+    }
+   },
+   {
+    "id": "QHpo46tawBs/individual-home-ownership",
+    "film": "QHpo46tawBs",
+    "feature": "individual-home-ownership",
+    "title": "Individual home ownership with communal space",
+    "place_title": "Milagro Cohousing",
+    "part_of": {
+     "id": "clustered-households",
+     "title": "Clustered homes around shared pedestrian spaces"
+    },
+    "phase": "current",
+    "category": "Community",
+    "terms": [],
+    "evidence_status": "spoken_only",
+    "seen_or_said": "said, not shown",
+    "description": "Beth explains that residents own their individual houses while also having access to communal space. For her family, this combines a private home and yard with shared places to meet neighbors and reduces the need for a larger house.",
+    "unknown": "Deeds, association rules, fees, resale terms and decision-making procedures are not supplied.",
+    "thumbnail": "review/QHpo46tawBs/sample-0182.jpg",
+    "moments": {
+     "frames": [
+      614.7
+     ],
+     "spoken": [
+      [
+       613.44,
+       628.6
+      ]
+     ]
+    },
+    "claims": [
+     {
+      "id": "k-40",
+      "text": "Residents own their individual houses while also having communal space.",
+      "by": "Beth",
+      "at": 620.84,
+      "about": "individual-home-ownership",
+      "scope": "feature",
+      "kind": "land",
+      "kind_group": "relied on",
+      "text_source": "automatic captions"
+     }
+    ],
+    "figures": [],
+    "kinded": {
+     "relied on": [
+      "k-40"
+     ]
+    },
+    "parts_counted": [],
+    "assignment": {
+     "fit": "strong",
+     "stance": "follows",
+     "basis": [
+      {
+       "claim": {
+        "id": "k-40",
+        "text": "Residents own their individual houses while also having communal space.",
+        "by": "Beth",
+        "at": 620.84,
+        "about": "individual-home-ownership",
+        "scope": "feature",
+        "kind": "land",
+        "kind_group": "relied on",
+        "text_source": "automatic captions"
+       }
+      }
+     ],
+     "why": "Each household owns its own house while sharing communal space.",
+     "source": "gold-mapping"
+    }
+   },
+   {
+    "id": "2twuMtzLv10/shed-house",
+    "film": "2twuMtzLv10",
+    "feature": "shed-house",
+    "title": "Self-finished shed tiny house",
+    "place_title": "Margo’s converted shed home",
+    "part_of": null,
+    "phase": "current",
+    "category": "Structure",
+    "terms": [
+     "shed",
+     "tiny house",
+     "conversion",
+     "self-built"
+    ],
+    "evidence_status": "visual_and_spoken",
+    "seen_or_said": "seen and said",
+    "description": "Margo converted a 12 × 20-foot [3.66 × 6.10 m] shed shell into a home with about 240 square feet [22.3 m²] on the main level and a sleeping loft above the diner booth. She puts the total cost at around $47,000, give or take a couple of thousand dollars, crediting secondhand materials and her own building work for keeping it below $50,000. Margo says the house is completely paid off.",
+    "unknown": "No measured survey, foundation specification or legal status is supplied. The description’s 2023 move-in date does not reconcile clearly with her four-year occupancy statement.",
+    "thumbnail": "review/2twuMtzLv10/sample-0250.jpg",
+    "moments": {
+     "frames": [
+      511.5,
+      678.5,
+      1263.5
+     ],
+     "spoken": [
+      [
+       122.96,
+       129.8
+      ],
+      [
+       516.95,
+       554.84
+      ],
+      [
+       595.76,
+       616.6
+      ]
+     ]
+    },
+    "claims": [
+     {
+      "id": "intro-cost",
+      "text": "Tiny house built for less than $50,000.",
+      "by": "Margo",
+      "at": 125.16,
+      "about": "shed-house",
+      "scope": "feature",
+      "quantity": {
+       "value": 50000,
+       "unit": "USD",
+       "of": "build cost"
+      },
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "shell-size",
+      "text": "Shed shell measures 12 × 20 feet [3.66 × 6.10m].",
+      "by": "Margo",
+      "at": 516.95,
+      "about": "shed-house",
+      "scope": "feature",
+      "quantity": {
+       "value": 12,
+       "unit": "ft",
+       "of": "length"
+      },
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "main-area",
+      "text": "Main level is approximately 240 square feet [22.30 m²].",
+      "by": "Margo",
+      "at": 516.96,
+      "about": "shed-house",
+      "scope": "feature",
+      "quantity": {
+       "value": 240,
+       "unit": "ft2",
+       "of": "floor area",
+       "approx": true
+      },
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "shell-purchase",
+      "text": "Shell purchased in fall 2020.",
+      "by": "Margo",
+      "at": 541.68,
+      "about": "bare-shed-record",
+      "scope": "part",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "shell-cost",
+      "text": "Shed shell cost $8,800.",
+      "by": "Margo",
+      "at": 556,
+      "about": "bare-shed-record",
+      "scope": "part",
+      "quantity": {
+       "value": 8800,
+       "unit": "USD",
+       "of": "component cost"
+      },
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "shell-maker",
+      "text": "Shell was Amish-built.",
+      "by": "Margo",
+      "at": 556,
+      "about": "bare-shed-record",
+      "scope": "part",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "shell-lead-time",
+      "text": "Shell manufacture took about 16 weeks.",
+      "by": "Margo",
+      "at": 558.8,
+      "about": "bare-shed-record",
+      "scope": "part",
+      "quantity": {
+       "value": 16,
+       "unit": "week",
+       "of": "component time",
+       "approx": true
+      },
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "cost-estimate",
+      "text": "Build cost around $47,000, give or take a couple thousand.",
+      "by": "Margo",
+      "at": 595.76,
+      "about": "shed-house",
+      "scope": "feature",
+      "quantity": {
+       "value": 47000,
+       "unit": "USD",
+       "of": "build cost",
+       "approx": true
+      },
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "paid-off",
+      "text": "Tiny house is completely paid off.",
+      "by": "Margo",
+      "at": 661.76,
+      "about": "shed-house",
+      "scope": "feature",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "skylight-headroom",
+      "text": "Skylight adds about 9 inches [22.86 cm] of headroom.",
+      "by": "Margo",
+      "at": 1148.92,
+      "about": "skylight",
+      "scope": "part",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "occupancy-duration",
+      "text": "Margo has lived here for four years.",
+      "by": "Margo",
+      "at": 1191.68,
+      "about": "shed-house",
+      "scope": "feature",
+      "doubt": "The description says she moved in during 2023 and upload is June 2026, so the timeline is unresolved.",
+      "quantity": {
+       "value": 4,
+       "unit": "year",
+       "of": "age"
+      },
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "cost-description",
+      "text": "Build cost under $47,000.",
+      "by": "Tiny Home Tours",
+      "at": null,
+      "about": "shed-house",
+      "scope": "feature",
+      "doubt": "The same description also says approximately $47,000; Margo gives an approximate total with several-thousand-dollar uncertainty.",
+      "quantity": {
+       "value": 47000,
+       "unit": "USD",
+       "of": "build cost"
+      }
+     },
+     {
+      "id": "move-in",
+      "text": "Home completed and occupied in 2023.",
+      "by": "Tiny Home Tours",
+      "at": null,
+      "about": "shed-house",
+      "scope": "feature",
+      "doubt": "Margo describes four years living there, while upload is June 2026; the filming date and this timeline are unresolved."
+     }
+    ],
+    "figures": [
+     {
+      "id": "intro-cost",
+      "text": "Tiny house built for less than $50,000.",
+      "by": "Margo",
+      "at": 125.16,
+      "about": "shed-house",
+      "scope": "feature",
+      "quantity": {
+       "value": 50000,
+       "unit": "USD",
+       "of": "build cost"
+      },
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "shell-size",
+      "text": "Shed shell measures 12 × 20 feet [3.66 × 6.10m].",
+      "by": "Margo",
+      "at": 516.95,
+      "about": "shed-house",
+      "scope": "feature",
+      "quantity": {
+       "value": 12,
+       "unit": "ft",
+       "of": "length"
+      },
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "main-area",
+      "text": "Main level is approximately 240 square feet [22.30 m²].",
+      "by": "Margo",
+      "at": 516.96,
+      "about": "shed-house",
+      "scope": "feature",
+      "quantity": {
+       "value": 240,
+       "unit": "ft2",
+       "of": "floor area",
+       "approx": true
+      },
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "shell-cost",
+      "text": "Shed shell cost $8,800.",
+      "by": "Margo",
+      "at": 556,
+      "about": "bare-shed-record",
+      "scope": "part",
+      "quantity": {
+       "value": 8800,
+       "unit": "USD",
+       "of": "component cost"
+      },
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "shell-lead-time",
+      "text": "Shell manufacture took about 16 weeks.",
+      "by": "Margo",
+      "at": 558.8,
+      "about": "bare-shed-record",
+      "scope": "part",
+      "quantity": {
+       "value": 16,
+       "unit": "week",
+       "of": "component time",
+       "approx": true
+      },
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "cost-estimate",
+      "text": "Build cost around $47,000, give or take a couple thousand.",
+      "by": "Margo",
+      "at": 595.76,
+      "about": "shed-house",
+      "scope": "feature",
+      "quantity": {
+       "value": 47000,
+       "unit": "USD",
+       "of": "build cost",
+       "approx": true
+      },
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "occupancy-duration",
+      "text": "Margo has lived here for four years.",
+      "by": "Margo",
+      "at": 1191.68,
+      "about": "shed-house",
+      "scope": "feature",
+      "doubt": "The description says she moved in during 2023 and upload is June 2026, so the timeline is unresolved.",
+      "quantity": {
+       "value": 4,
+       "unit": "year",
+       "of": "age"
+      },
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "cost-description",
+      "text": "Build cost under $47,000.",
+      "by": "Tiny Home Tours",
+      "at": null,
+      "about": "shed-house",
+      "scope": "feature",
+      "doubt": "The same description also says approximately $47,000; Margo gives an approximate total with several-thousand-dollar uncertainty.",
+      "quantity": {
+       "value": 47000,
+       "unit": "USD",
+       "of": "build cost"
+      }
+     }
+    ],
+    "kinded": {},
+    "parts_counted": [
+     "bare-shed-record",
+     "facade-skirting",
+     "entry-deck",
+     "interior-finish",
+     "borrowed-light",
+     "tilt-turn-window",
+     "skylight",
+     "archive-insulation",
+     "roof-chains"
+    ],
+    "assignment": {
+     "fit": "strong",
+     "stance": "follows",
+     "basis": [
+      {
+       "claim": {
+        "id": "paid-off",
+        "text": "Tiny house is completely paid off.",
+        "by": "Margo",
+        "at": 661.76,
+        "about": "shed-house",
+        "scope": "feature",
+        "text_source": "automatic captions"
+       }
+      }
+     ],
+     "why": "She converted the shed so she could own her home outright, and it is paid off.",
+     "source": "gold-mapping"
+    }
+   }
+  ]
+ },
+ "synthesis": {
+  "written_by": "codex",
+  "instance_hash": "0ba4f21a31e3347b",
+  "sentences": [
+   {
+    "text": "The cases combine household ownership with either self-building or, in Beth’s account of cohousing, communal space shared among residents.",
+    "cites": [
+     "LZ6u1AXCefQ/main-house",
+     "QHpo46tawBs/individual-home-ownership",
+     "2twuMtzLv10/shed-house"
+    ]
+   },
+   {
+    "text": "The self-built homes differ in form and completion: Jason confirms that the unfinished cordwood house is mortgage-free, while Margo’s occupied shed conversion is, she says, completely paid off.",
+    "cites": [
+     "LZ6u1AXCefQ/main-house",
+     "2twuMtzLv10/shed-house"
+    ]
+   }
+  ],
+  "stale": true,
+  "published": true,
+  "rejected": [],
+  "changed_rows": [
+   "2twuMtzLv10/shed-house",
+   "LZ6u1AXCefQ/main-house",
+   "QHpo46tawBs/individual-home-ownership"
+  ]
+ },
+ "aliases": [
+  {
+   "surface": "Learning to build and paying as they went",
+   "candidates": [
+    "OQbOrk0_3x4/owner-build"
+   ],
+   "reason": "Cristina describes saving for each delivery of timber and paying as they went, completing the project without a mortgage or bank loan.",
+   "status": "proposed",
+   "titles": {
+    "OQbOrk0_3x4/owner-build": "Learning to build and paying as they went, Matt and Cristina’s rainforest home"
+   }
+  }
+ ],
+ "lineage": [],
+ "gloss": {
+  "text": "Owning your own home can go together with having communal space.",
+  "evidence": {
+   "film": "QHpo46tawBs",
+   "at": 624.68,
+   "quote": "you own your own house, but then you also have kind of that communal space."
+  },
+  "status": "proposed"
+ },
+ "checks": [
+  {
+   "rule": "stale",
+   "where": "synthesis",
+   "message": "written from instance set 0ba4f21a31e3347b, current is d50a4e6d8c18fdab"
+  }
+ ]
+}

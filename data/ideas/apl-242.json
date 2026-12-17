@@ -1,0 +1,464 @@
+{
+ "id": "apl-242",
+ "kind": "pattern",
+ "title": "Front Door Bench",
+ "pattern": {
+  "id": "apl-242",
+  "number": 242,
+  "name": "Front Door Bench",
+  "band": "construction",
+  "section": "Outdoor Details",
+  "confidence": "medium",
+  "page": 1121,
+  "problem": "People like to watch the street.",
+  "solution": "Build a special bench outside the front door where people from inside can sit comfortably for hours on end and watch the world go by. Place the bench to define a half-private domain in front of the house. A low wall, planting, a tree, can help to create the same domain.",
+  "url": "https://patternlanguage.cc/Patterns/Front-Door-Bench-(242)",
+  "attribution": "Christopher Alexander, Sara Ishikawa, Murray Silverstein et al., A Pattern Language: Towns, Buildings, Construction (Oxford University Press, 1977); text via patternlanguage.cc, under its LICENSE",
+  "licence": "non-commercial, attribution",
+  "gloss": null,
+  "cite": "Christopher Alexander, Sara Ishikawa, Murray Silverstein et al., A Pattern Language: Towns, Buildings, Construction (Oxford University Press, 1977)",
+  "via": "https://patternlanguage.cc",
+  "licence_url": "https://patternlanguage.cc/LICENSE",
+  "orientation": false
+ },
+ "neighbours": {
+  "above": [
+   {
+    "id": "apl-168",
+    "number": 168,
+    "name": "Connection to the Earth",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Connection-to-the-Earth-(168)",
+    "said_by": [
+     "apl-242"
+    ],
+    "text": [
+     "Seat Spots (241), acting within several larger patterns, creates an atmosphere around the edge of the building which invites lingering - Arcades (119), Building Edge (160), Sunny Place (161), Connection to the Earth (168);"
+    ],
+    "places": [
+     {
+      "film": "4fEeh-8OFT8",
+      "title": "An artist couple’s narrow Tokyo home",
+      "features": [
+       "bathroom-suite",
+       "low-bedroom"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-119",
+    "number": 119,
+    "name": "Arcades",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Arcades-(119)",
+    "said_by": [
+     "apl-242"
+    ],
+    "text": [
+     "Seat Spots (241), acting within several larger patterns, creates an atmosphere around the edge of the building which invites lingering - Arcades (119), Building Edge (160), Sunny Place (161), Connection to the Earth (168);"
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-122",
+    "number": 122,
+    "name": "Building Fronts",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Building-Fronts-(122)",
+    "said_by": [
+     "apl-122"
+    ],
+    "text": [
+     "and give the building many openings onto the street - Stair Seats (125), Open Stairs (158), Street Windows (164), Opening to the Street (165), Front Door Bench (242) ..."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-130",
+    "number": 130,
+    "name": "Entrance Room",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Entrance-Room-(130)",
+    "said_by": [
+     "apl-130",
+     "apl-242"
+    ],
+    "text": [
+     "and include a bench or seat, where people can watch the world go by or wait for someone - Front Door Bench (242).",
+     "it is most marked and most important near the entrance - Entrance Room (130)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-155",
+    "number": 155,
+    "name": "Old Age Cottage",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Old-Age-Cottage-(155)",
+    "said_by": [
+     "apl-155",
+     "apl-242"
+    ],
+    "text": [
+     "Perhaps the most important part of an old age cottage is the front porch and front door bench outside the door, right on the street - Private Terrace on the Street (140), Front Door Bench (242);",
+     "but perhaps most important of all, at the door of an Old Age Cottage (155)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-160",
+    "number": 160,
+    "name": "Building Edge",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Building-Edge-(160)",
+    "said_by": [
+     "apl-160",
+     "apl-242"
+    ],
+    "text": [
+     "and put in seats and windows which complete the feeling of connection - Stair Seats (125), Street Windows (164), Seat Spots (241), Front Door Bench (242) ...",
+     "Seat Spots (241), acting within several larger patterns, creates an atmosphere around the edge of the building which invites lingering - Arcades (119), Building Edge (160), Sunny Place (161), Connection to the Earth (168);"
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-161",
+    "number": 161,
+    "name": "Sunny Place",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Sunny-Place-(161)",
+    "said_by": [
+     "apl-242"
+    ],
+    "text": [
+     "Seat Spots (241), acting within several larger patterns, creates an atmosphere around the edge of the building which invites lingering - Arcades (119), Building Edge (160), Sunny Place (161), Connection to the Earth (168);"
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-241",
+    "number": 241,
+    "name": "Seat Spots",
+    "band": "construction",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Seat-Spots-(241)",
+    "said_by": [
+     "apl-241",
+     "apl-242"
+    ],
+    "text": [
+     "If these seats can be made continuous with stairs or building entrances or low walls or balustrades, so much the better - Stair Seats (125), Front Door Bench (242), Sitting Wall (243) ...",
+     "Seat Spots (241), acting within several larger patterns, creates an atmosphere around the edge of the building which invites lingering - Arcades (119), Building Edge (160), Sunny Place (161), Connection to the Earth (168);"
+    ],
+    "places": [],
+    "both_here": []
+   }
+  ],
+  "below": [
+   {
+    "id": "apl-110",
+    "number": 110,
+    "name": "Main Entrance",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Main-Entrance-(110)",
+    "said_by": [
+     "apl-242"
+    ],
+    "text": [
+     "The bench may help to make the entrance visible - Main Entrance (110);"
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-241",
+    "number": 241,
+    "name": "Seat Spots",
+    "band": "construction",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Seat-Spots-(241)",
+    "said_by": [
+     "apl-242"
+    ],
+    "text": [
+     "Place it with care, according to the rules given in Seat Spots (241) ..."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-243",
+    "number": 243,
+    "name": "Sitting Wall",
+    "band": "construction",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Sitting-Wall-(243)",
+    "said_by": [
+     "apl-242",
+     "apl-243"
+    ],
+    "text": [
+     "it can be part of a wall - Sitting Wall (243), with flowers in the sunshine next to it - Raised Flowers (245).",
+     "If you have also marked the places where it makes sense to build seats - Seat Spots (241), Front Door Bench (242) - you can kill two birds with one stone by using the walls as seats which help enclose the outdoor space wherever its positive character is weakest."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-245",
+    "number": 245,
+    "name": "Raised Flowers",
+    "band": "construction",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Raised-Flowers-(245)",
+    "said_by": [
+     "apl-242"
+    ],
+    "text": [
+     "it can be part of a wall - Sitting Wall (243), with flowers in the sunshine next to it - Raised Flowers (245)."
+    ],
+    "places": [],
+    "both_here": []
+   }
+  ]
+ },
+ "terms": null,
+ "term_group": null,
+ "aliases_from_vocabulary": [],
+ "computed": {
+  "built": "2026-12-17T13:49:59",
+  "instance_hash": "fc183e3469209438",
+  "counts": {
+   "instances": 1,
+   "places": 1,
+   "climate_classes": 1,
+   "climates": [
+    "BWh"
+   ],
+   "places_without_climate": 0,
+   "cost_stated_for_instance": 0,
+   "running_cost_stated": 0,
+   "place_build_cost_stated": 0,
+   "claims": 0,
+   "claims_with_kind": 0,
+   "instances_with_no_claim": 1,
+   "seen_and_said": 1,
+   "seen_only": 0,
+   "said_only": 0,
+   "not_current": 0,
+   "follows": 1,
+   "departs": 0
+  },
+  "places": [
+   {
+    "film": "QHpo46tawBs",
+    "title": "Milagro Cohousing, Tucson",
+    "where": "Arizona, United States",
+    "country": "United States",
+    "film_year": "2026",
+    "channel": "Kirsten Dirksen",
+    "derived": {
+     "climate": {
+      "koppen": "BWh",
+      "name": "hot desert"
+     },
+     "rain_mm": 318,
+     "zone": "9b",
+     "elevation_m": 722,
+     "from": "Tucson, Pima County, Arizona, United States",
+     "note": "Derived from the location the film discloses, not stated by the film."
+    },
+    "figures": {
+     "count": [
+      {
+       "id": "k-06",
+       "text": "The founders initially considered putting their two houses on a shared piece of land.",
+       "by": "unnamed speaker",
+       "at": 115.96,
+       "about": null,
+       "scope": "place",
+       "kind": "alternative",
+       "kind_group": "why",
+       "quantity": {
+        "value": 2,
+        "unit": "home",
+        "of": "count"
+       },
+       "text_source": "automatic captions"
+      }
+     ],
+     "age": [
+      {
+       "id": "k-11",
+       "text": "A resident reports living here for 23 years.",
+       "by": "unnamed speaker",
+       "at": 177.88,
+       "about": null,
+       "scope": "place",
+       "kind": "time",
+       "kind_group": "relied on",
+       "quantity": {
+        "value": 23,
+        "unit": "year",
+        "of": "age"
+       },
+       "text_source": "automatic captions"
+      },
+      {
+       "id": "k-12",
+       "text": "A resident moved from Wisconsin, having drawn communities as a child and fallen in love with the Sonoran Desert at age five.",
+       "by": "unnamed speaker",
+       "at": 177.88,
+       "about": null,
+       "scope": "place",
+       "kind": "household",
+       "kind_group": "living",
+       "quantity": {
+        "value": 5,
+        "unit": "year",
+        "of": "age"
+       },
+       "text_source": "automatic captions"
+      },
+      {
+       "id": "k-25",
+       "text": "Beth’s family moved here when her daughter was nine years old.",
+       "by": "Beth",
+       "at": 398.24,
+       "about": null,
+       "scope": "place",
+       "kind": "household",
+       "kind_group": "living",
+       "quantity": {
+        "value": 9,
+        "unit": "year",
+        "of": "age"
+       },
+       "text_source": "automatic captions"
+      },
+      {
+       "id": "k-56",
+       "text": "A resident raised her children in the Midwest and moved to Tucson at age 44, later growing to love it.",
+       "by": "unnamed speaker",
+       "at": 841.52,
+       "about": null,
+       "scope": "place",
+       "kind": "household",
+       "kind_group": "living",
+       "quantity": {
+        "value": 44,
+        "unit": "year",
+        "of": "age"
+       },
+       "text_source": "automatic captions"
+      }
+     ],
+     "build time": [
+      {
+       "id": "k-87",
+       "text": "The description says 28 households have spent 28 years building the community.",
+       "by": "Kirsten Dirksen",
+       "at": null,
+       "about": null,
+       "scope": "place",
+       "kind": "time",
+       "kind_group": "relied on",
+       "doubt": "The description’s 28-year account differs from the film’s 1993 starting point; the periods described may be different.",
+       "quantity": {
+        "value": 28,
+        "unit": "year",
+        "of": "build time"
+       }
+      }
+     ]
+    },
+    "claims_total": 104,
+    "claims_with_kind": 102,
+    "link": "?property=QHpo46tawBs"
+   }
+  ],
+  "instances": [
+   {
+    "id": "QHpo46tawBs/beth-deep-porch",
+    "film": "QHpo46tawBs",
+    "feature": "beth-deep-porch",
+    "title": "Beth’s deep shaded entrance porch",
+    "place_title": "Beth’s home",
+    "part_of": {
+     "id": "beth-compact-home",
+     "title": "Beth’s approximately 1,500-square-foot home"
+    },
+    "phase": "current",
+    "category": "Climate",
+    "terms": [
+     "porch",
+     "shading",
+     "passive solar"
+    ],
+    "evidence_status": "visual_and_spoken",
+    "seen_or_said": "seen and said",
+    "description": "Beth’s deep entrance porch provides a sheltered outdoor sitting space facing the shared path. It was one of the features she loved when choosing the house. She describes deeper porches on the north-facing homes as part of the community’s passive solar design.",
+    "unknown": "No dimensions or measured solar exposure are provided; compass directions are reported, not independently checked.",
+    "thumbnail": "review/QHpo46tawBs/sample-0127.jpg",
+    "moments": {
+     "frames": [
+      383.17,
+      452.5
+     ],
+     "spoken": [
+      [
+       451.4,
+       482.96
+      ]
+     ]
+    },
+    "claims": [],
+    "figures": [],
+    "kinded": {},
+    "parts_counted": [],
+    "assignment": {
+     "fit": "strong",
+     "stance": "follows",
+     "basis": [
+      {
+       "frame": "frame-0127",
+       "time": 452.5,
+       "path": "review/QHpo46tawBs/sample-0127.jpg"
+      }
+     ],
+     "why": "A bench by the front door under the porch roof.",
+     "source": "gold-mapping"
+    }
+   }
+  ]
+ },
+ "checks": []
+}

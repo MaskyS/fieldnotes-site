@@ -1,0 +1,769 @@
+{
+ "id": "apl-173",
+ "kind": "pattern",
+ "title": "Garden Wall",
+ "pattern": {
+  "id": "apl-173",
+  "number": 173,
+  "name": "Garden Wall",
+  "band": "buildings",
+  "section": "Gardens",
+  "confidence": "medium",
+  "page": 805,
+  "problem": "Gardens and small public parks don’t give enough relief from noise unless they are well-protected.",
+  "solution": "Form some kind of enclosure to protect the interior of a quiet garden from the sights and sounds of passing traffic. If it is a large garden or a park, the enclosure can be soft, can include bushes, trees, slopes, and so on. The smaller the garden, however, the harder and more defined the enclosure must become. In a very small garden, form the enclosure with buildings or walls; even hedges and fences will not be enough to keep out sound.",
+  "url": "https://patternlanguage.cc/Patterns/Garden-Wall-(173)",
+  "attribution": "Christopher Alexander, Sara Ishikawa, Murray Silverstein et al., A Pattern Language: Towns, Buildings, Construction (Oxford University Press, 1977); text via patternlanguage.cc, under its LICENSE",
+  "licence": "non-commercial, attribution",
+  "gloss": null,
+  "cite": "Christopher Alexander, Sara Ishikawa, Murray Silverstein et al., A Pattern Language: Towns, Buildings, Construction (Oxford University Press, 1977)",
+  "via": "https://patternlanguage.cc",
+  "licence_url": "https://patternlanguage.cc/LICENSE",
+  "orientation": false
+ },
+ "neighbours": {
+  "above": [
+   {
+    "id": "apl-163",
+    "number": 163,
+    "name": "Outdoor Room",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Outdoor-Room-(163)",
+    "said_by": [
+     "apl-163"
+    ],
+    "text": [
+     "This outdoor room is formed, most often, by free standing columns - Column Place (226), walls - Garden Wall (173), low Sitting Wall (243), perhaps a trellis overhead - Trellised Walk (174), or a translucent canvas awning - Canvas Roofs (244), and a ground surface which helps to provide Connection to the Earth (168)."
+    ],
+    "places": [
+     {
+      "film": "LZ6u1AXCefQ",
+      "title": "Jason & Sunni’s cordwood home",
+      "features": [
+       "screened-porch"
+      ]
+     },
+     {
+      "film": "QHpo46tawBs",
+      "title": "Milagro Cohousing, Tucson",
+      "features": [
+       "porch-lattice"
+      ]
+     },
+     {
+      "film": "hiSjH9bk6bI",
+      "title": "Sara and Jérémie’s Panjab houseboat",
+      "features": [
+       "outdoor-living"
+      ]
+     },
+     {
+      "film": "RNbPNnAx9xE",
+      "title": "Steve Mallinger’s timber pavilion home",
+      "features": [
+       "outdoor-entertaining"
+      ]
+     },
+     {
+      "film": "OQbOrk0_3x4",
+      "title": "Matt and Cristina’s rainforest home",
+      "features": [
+       "outdoor-cooking"
+      ]
+     }
+    ],
+    "both_here": [
+     {
+      "film": "QHpo46tawBs",
+      "title": "Milagro Cohousing, Tucson"
+     }
+    ]
+   },
+   {
+    "id": "apl-112",
+    "number": 112,
+    "name": "Entrance Transition",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Entrance-Transition-(112)",
+    "said_by": [
+     "apl-112"
+    ],
+    "text": [
+     "perhaps make a gateway or a simple garden gate to mark the entrance - Garden Wall (173) ;"
+    ],
+    "places": [
+     {
+      "film": "QHpo46tawBs",
+      "title": "Milagro Cohousing, Tucson",
+      "features": [
+       "beth-deep-porch"
+      ]
+     },
+     {
+      "film": "hiSjH9bk6bI",
+      "title": "Sara and Jérémie’s Panjab houseboat",
+      "features": [
+       "gangway"
+      ]
+     },
+     {
+      "film": "4fEeh-8OFT8",
+      "title": "An artist couple’s narrow Tokyo home",
+      "features": [
+       "gatehouse-building",
+       "courtyard-planting"
+      ]
+     },
+     {
+      "film": "RNbPNnAx9xE",
+      "title": "Steve Mallinger’s timber pavilion home",
+      "features": [
+       "pivot-entry"
+      ]
+     }
+    ],
+    "both_here": [
+     {
+      "film": "QHpo46tawBs",
+      "title": "Milagro Cohousing, Tucson"
+     }
+    ]
+   },
+   {
+    "id": "apl-140",
+    "number": 140,
+    "name": "Private Terrace on the Street",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Private-Terrace-on-the-Street-(140)",
+    "said_by": [
+     "apl-140",
+     "apl-173"
+    ],
+    "text": [
+     "in other cases, where you want more privacy, you can build a full garden wall, with openings in it, almost like windows, which make the connection with the street - Garden Wall (173), Half-Open Wall (193).",
+     "in private houses, both the Half-Hidden Garden (111) and the Private Terrace on the Street (140) require walls."
+    ],
+    "places": [
+     {
+      "film": "QHpo46tawBs",
+      "title": "Milagro Cohousing, Tucson",
+      "features": [
+       "facing-porches"
+      ]
+     }
+    ],
+    "both_here": [
+     {
+      "film": "QHpo46tawBs",
+      "title": "Milagro Cohousing, Tucson"
+     }
+    ]
+   },
+   {
+    "id": "apl-144",
+    "number": 144,
+    "name": "Bathing Room",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Bathing-Room-(144)",
+    "said_by": [
+     "apl-144"
+    ],
+    "text": [
+     "try to place the bathing room so that it opens out into a private part of the garden - Garden Wall (173), and perhaps even gives direct access to some local swimming pool - Still Water (71)."
+    ],
+    "places": [
+     {
+      "film": "4fEeh-8OFT8",
+      "title": "An artist couple’s narrow Tokyo home",
+      "features": [
+       "bathroom-suite"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-56",
+    "number": 56,
+    "name": "Bike Paths and Racks",
+    "band": "towns",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Bike-Paths-and-Racks-(56)",
+    "said_by": [
+     "apl-56"
+    ],
+    "text": [
+     "keep the bikes out of quiet walks and quiet gardens -- Quiet Backs (59), Garden Wall (173) ..."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-59",
+    "number": 59,
+    "name": "Quiet Backs",
+    "band": "towns",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Quiet-Backs-(59)",
+    "said_by": [
+     "apl-59",
+     "apl-173"
+    ],
+    "text": [
+     "and protect them from noise with walls or buildings - Garden Wall (173) ...",
+     "More generally, not only private gardens, but public gardens too, and even small parks and greens - Quiet Backs (59), Accessible Green (60), need some kind of enclosure round them, to make them as beautiful and quiet as possible."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-60",
+    "number": 60,
+    "name": "Accessible Green",
+    "band": "towns",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Accessible-Green-(60)",
+    "said_by": [
+     "apl-60",
+     "apl-173"
+    ],
+    "text": [
+     "shape the green so that it forms one or more positive room-like spaces and surround it with trees, or walls, or buildings, but not roads or cars - Positive Outdoor Space (106), Garden Wall (173);",
+     "More generally, not only private gardens, but public gardens too, and even small parks and greens - Quiet Backs (59), Accessible Green (60), need some kind of enclosure round them, to make them as beautiful and quiet as possible."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-65",
+    "number": 65,
+    "name": "Birth Places",
+    "band": "towns",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Birth-Places-(65)",
+    "said_by": [
+     "apl-65"
+    ],
+    "text": [
+     "provide a partly private garden to walk in - Half-Hidden Garden (111), Garden Wall (173);"
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-73",
+    "number": 73,
+    "name": "Adventure Playground",
+    "band": "towns",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Adventure-Playground-(73)",
+    "said_by": [
+     "apl-73"
+    ],
+    "text": [
+     "and make the boundary substantial with a Garden Wall (173) or Sitting Wall (243) ..."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-103",
+    "number": 103,
+    "name": "Small Parking Lots",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Small-Parking-Lots-(103)",
+    "said_by": [
+     "apl-103"
+    ],
+    "text": [
+     "Shield even these quite modest parking lots with garden walls, and trees, and fences, so that they help to generate the space around them - Positive Outdoor Space (106), Tree Places (171), Garden Wall (173)] ..."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-106",
+    "number": 106,
+    "name": "Positive Outdoor Space",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Positive-Outdoor-Space-(106)",
+    "said_by": [
+     "apl-106"
+    ],
+    "text": [
+     "Use open trellised walks, walls, and trees to close off spaces which are too exposed - Tree Places (171), Garden Wall (173) Trellised Walk (174);"
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-111",
+    "number": 111,
+    "name": "Half-Hidden Garden",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Half-Hidden-Garden-(111)",
+    "said_by": [
+     "apl-111",
+     "apl-173"
+    ],
+    "text": [
+     "build a partial wall around the garden, and locate the entrance to the house between the house and the garden, so that people in the garden can be private, yet still aware of the street, and aware of anybody coming up to the house - Main Entrance (110), Garden Wall (173);",
+     "in private houses, both the Half-Hidden Garden (111) and the Private Terrace on the Street (140) require walls."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-115",
+    "number": 115,
+    "name": "Courtyards Which Live",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Courtyards-Which-Live-(115)",
+    "said_by": [
+     "apl-115"
+    ],
+    "text": [
+     "make the courtyard like an Outdoor Room (163) and a Garden Wall (173) for more enclosure;"
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-162",
+    "number": 162,
+    "name": "North Face",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/North-Face-(162)",
+    "said_by": [
+     "apl-162"
+    ],
+    "text": [
+     "If it is at all practical, use a white or yellow wall to the north of the building to reflect sunlight into the north-facing rooms - Indoor Sunlight (128), Light on Two Sides of Every Room (159), Garden Wall (173) ..."
+    ],
+    "places": [],
+    "both_here": []
+   }
+  ],
+  "below": [
+   {
+    "id": "apl-134",
+    "number": 134,
+    "name": "Zen View",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Zen-View-(134)",
+    "said_by": [
+     "apl-173"
+    ],
+    "text": [
+     "but pierce it with balustrades and windows to make connections between garden and street, or garden and garden - Private Terrace on the Street (140), Trellised Walk (174), Half-Open Wall (193), and above all, give it openings to make views into other larger and more distant spaces - Hierarchy of Open Space (114), Zen View (134) ..."
+    ],
+    "places": [
+     {
+      "film": "P1HCZA-BW9I",
+      "title": "A family’s Eaglemont brick home",
+      "features": [
+       "views"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-140",
+    "number": 140,
+    "name": "Private Terrace on the Street",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Private-Terrace-on-the-Street-(140)",
+    "said_by": [
+     "apl-173"
+    ],
+    "text": [
+     "but pierce it with balustrades and windows to make connections between garden and street, or garden and garden - Private Terrace on the Street (140), Trellised Walk (174), Half-Open Wall (193), and above all, give it openings to make views into other larger and more distant spaces - Hierarchy of Open Space (114), Zen View (134) ..."
+    ],
+    "places": [
+     {
+      "film": "QHpo46tawBs",
+      "title": "Milagro Cohousing, Tucson",
+      "features": [
+       "facing-porches"
+      ]
+     }
+    ],
+    "both_here": [
+     {
+      "film": "QHpo46tawBs",
+      "title": "Milagro Cohousing, Tucson"
+     }
+    ]
+   },
+   {
+    "id": "apl-193",
+    "number": 193,
+    "name": "Half-Open Wall",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Half-Open-Wall-(193)",
+    "said_by": [
+     "apl-173"
+    ],
+    "text": [
+     "but pierce it with balustrades and windows to make connections between garden and street, or garden and garden - Private Terrace on the Street (140), Trellised Walk (174), Half-Open Wall (193), and above all, give it openings to make views into other larger and more distant spaces - Hierarchy of Open Space (114), Zen View (134) ..."
+    ],
+    "places": [
+     {
+      "film": "OQbOrk0_3x4",
+      "title": "Matt and Cristina’s rainforest home",
+      "features": [
+       "art-partition"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-106",
+    "number": 106,
+    "name": "Positive Outdoor Space",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Positive-Outdoor-Space-(106)",
+    "said_by": [
+     "apl-173"
+    ],
+    "text": [
+     "Use the garden wall to help form positive outdoor space - Positive Outdoor Space (106);"
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-114",
+    "number": 114,
+    "name": "Hierarchy of Open Space",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Hierarchy-of-Open-Space-(114)",
+    "said_by": [
+     "apl-173"
+    ],
+    "text": [
+     "but pierce it with balustrades and windows to make connections between garden and street, or garden and garden - Private Terrace on the Street (140), Trellised Walk (174), Half-Open Wall (193), and above all, give it openings to make views into other larger and more distant spaces - Hierarchy of Open Space (114), Zen View (134) ..."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-174",
+    "number": 174,
+    "name": "Trellised Walk",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Trellised-Walk-(174)",
+    "said_by": [
+     "apl-173"
+    ],
+    "text": [
+     "but pierce it with balustrades and windows to make connections between garden and street, or garden and garden - Private Terrace on the Street (140), Trellised Walk (174), Half-Open Wall (193), and above all, give it openings to make views into other larger and more distant spaces - Hierarchy of Open Space (114), Zen View (134) ..."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-245",
+    "number": 245,
+    "name": "Raised Flowers",
+    "band": "construction",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Raised-Flowers-(245)",
+    "said_by": [
+     "apl-245"
+    ],
+    "text": [
+     "and paths and steps and crinkled building edges - Paths and Goals (120), Stair Seats (125), Building Edge (160), Garden Wall (173)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-249",
+    "number": 249,
+    "name": "Ornament",
+    "band": "construction",
+    "generic": true,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Ornament-(249)",
+    "said_by": [
+     "apl-249"
+    ],
+    "text": [
+     "boundaries and edges and transitions are defined - Main Entrance (110), Building Edge (160), Connection to the Earth (168), Garden Wall (173), Window Place (180), Corner Doors (196), Frames as Thickened Edges (225), Column Place (226), Column Connections (227), Roof Caps (232), Soft Inside Walls (235), Sitting Wall (243), and so on - it is time to put in the finishing touches, to fill the gaps, to mark the boundaries, by making ornament."
+    ],
+    "places": [],
+    "both_here": []
+   }
+  ]
+ },
+ "terms": null,
+ "term_group": null,
+ "aliases_from_vocabulary": [],
+ "computed": {
+  "built": "2026-12-17T13:49:59",
+  "instance_hash": "00cb6fe90325c119",
+  "counts": {
+   "instances": 1,
+   "places": 1,
+   "climate_classes": 1,
+   "climates": [
+    "BWh"
+   ],
+   "places_without_climate": 0,
+   "cost_stated_for_instance": 0,
+   "running_cost_stated": 0,
+   "place_build_cost_stated": 0,
+   "claims": 1,
+   "claims_with_kind": 1,
+   "instances_with_no_claim": 0,
+   "seen_and_said": 1,
+   "seen_only": 0,
+   "said_only": 0,
+   "not_current": 0,
+   "follows": 1,
+   "departs": 0
+  },
+  "places": [
+   {
+    "film": "QHpo46tawBs",
+    "title": "Milagro Cohousing, Tucson",
+    "where": "Arizona, United States",
+    "country": "United States",
+    "film_year": "2026",
+    "channel": "Kirsten Dirksen",
+    "derived": {
+     "climate": {
+      "koppen": "BWh",
+      "name": "hot desert"
+     },
+     "rain_mm": 318,
+     "zone": "9b",
+     "elevation_m": 722,
+     "from": "Tucson, Pima County, Arizona, United States",
+     "note": "Derived from the location the film discloses, not stated by the film."
+    },
+    "figures": {
+     "count": [
+      {
+       "id": "k-06",
+       "text": "The founders initially considered putting their two houses on a shared piece of land.",
+       "by": "unnamed speaker",
+       "at": 115.96,
+       "about": null,
+       "scope": "place",
+       "kind": "alternative",
+       "kind_group": "why",
+       "quantity": {
+        "value": 2,
+        "unit": "home",
+        "of": "count"
+       },
+       "text_source": "automatic captions"
+      }
+     ],
+     "age": [
+      {
+       "id": "k-11",
+       "text": "A resident reports living here for 23 years.",
+       "by": "unnamed speaker",
+       "at": 177.88,
+       "about": null,
+       "scope": "place",
+       "kind": "time",
+       "kind_group": "relied on",
+       "quantity": {
+        "value": 23,
+        "unit": "year",
+        "of": "age"
+       },
+       "text_source": "automatic captions"
+      },
+      {
+       "id": "k-12",
+       "text": "A resident moved from Wisconsin, having drawn communities as a child and fallen in love with the Sonoran Desert at age five.",
+       "by": "unnamed speaker",
+       "at": 177.88,
+       "about": null,
+       "scope": "place",
+       "kind": "household",
+       "kind_group": "living",
+       "quantity": {
+        "value": 5,
+        "unit": "year",
+        "of": "age"
+       },
+       "text_source": "automatic captions"
+      },
+      {
+       "id": "k-25",
+       "text": "Beth’s family moved here when her daughter was nine years old.",
+       "by": "Beth",
+       "at": 398.24,
+       "about": null,
+       "scope": "place",
+       "kind": "household",
+       "kind_group": "living",
+       "quantity": {
+        "value": 9,
+        "unit": "year",
+        "of": "age"
+       },
+       "text_source": "automatic captions"
+      },
+      {
+       "id": "k-56",
+       "text": "A resident raised her children in the Midwest and moved to Tucson at age 44, later growing to love it.",
+       "by": "unnamed speaker",
+       "at": 841.52,
+       "about": null,
+       "scope": "place",
+       "kind": "household",
+       "kind_group": "living",
+       "quantity": {
+        "value": 44,
+        "unit": "year",
+        "of": "age"
+       },
+       "text_source": "automatic captions"
+      }
+     ],
+     "build time": [
+      {
+       "id": "k-87",
+       "text": "The description says 28 households have spent 28 years building the community.",
+       "by": "Kirsten Dirksen",
+       "at": null,
+       "about": null,
+       "scope": "place",
+       "kind": "time",
+       "kind_group": "relied on",
+       "doubt": "The description’s 28-year account differs from the film’s 1993 starting point; the periods described may be different.",
+       "quantity": {
+        "value": 28,
+        "unit": "year",
+        "of": "build time"
+       }
+      }
+     ]
+    },
+    "claims_total": 104,
+    "claims_with_kind": 102,
+    "link": "?property=QHpo46tawBs"
+   }
+  ],
+  "instances": [
+   {
+    "id": "QHpo46tawBs/ocotillo-fence",
+    "film": "QHpo46tawBs",
+    "feature": "ocotillo-fence",
+    "title": "Living ocotillo fence around Beth’s rear yard",
+    "place_title": "Beth’s home",
+    "part_of": null,
+    "phase": "current",
+    "category": "Land",
+    "terms": [
+     "living fence"
+    ],
+    "evidence_status": "visual_and_spoken",
+    "seen_or_said": "seen and said",
+    "description": "A living ocotillo fence encloses Beth’s private rear yard. Beth describes it as a newer fence whose stems have leafed out, with some sections growing much taller.",
+    "unknown": "Installation method, rooting rate, irrigation needs and full extent are not explained.",
+    "thumbnail": "review/QHpo46tawBs/sample-0165.jpg",
+    "moments": {
+     "frames": [
+      563.23,
+      567.53,
+      573.47
+     ],
+     "spoken": [
+      [
+       559,
+       573.5
+      ]
+     ]
+    },
+    "claims": [
+     {
+      "id": "k-36",
+      "text": "Beth’s living ocotillo fence has sprouted leaves and grown tall in places.",
+      "by": "Beth",
+      "at": 564.32,
+      "about": "ocotillo-fence",
+      "scope": "feature",
+      "kind": "lesson",
+      "kind_group": "living",
+      "text_source": "automatic captions"
+     }
+    ],
+    "figures": [],
+    "kinded": {
+     "living": [
+      "k-36"
+     ]
+    },
+    "parts_counted": [],
+    "assignment": {
+     "fit": "strong",
+     "stance": "follows",
+     "basis": [
+      {
+       "claim": {
+        "id": "k-36",
+        "text": "Beth’s living ocotillo fence has sprouted leaves and grown tall in places.",
+        "by": "Beth",
+        "at": 564.32,
+        "about": "ocotillo-fence",
+        "scope": "feature",
+        "kind": "lesson",
+        "kind_group": "living",
+        "text_source": "automatic captions"
+       }
+      }
+     ],
+     "why": "A living fence of ocotillo encloses the rear yard as a garden wall.",
+     "source": "gold-mapping"
+    }
+   }
+  ]
+ },
+ "checks": []
+}

@@ -1,0 +1,402 @@
+{
+ "id": "ent-greater-world-earthship-community",
+ "type": "place",
+ "name": "Greater World Earthship Community",
+ "aliases": [],
+ "public_basis": null,
+ "computed": {
+  "films": [
+   {
+    "film": "efI77fzBgvg",
+    "title": "Greater World’s Earthship community",
+    "where": "New Mexico, United States",
+    "film_year": "2014",
+    "upload_date": "2014-10-06",
+    "channel": "Kirsten Dirksen",
+    "link": "?property=efI77fzBgvg",
+    "records": [
+     {
+      "kind": "place",
+      "id": "greater-world",
+      "title": "Greater World Earthship Community",
+      "place_kind": "community",
+      "subject": true
+     }
+    ],
+    "claims": [],
+    "links": [],
+    "people": [
+     {
+      "name": "Tom Duke",
+      "relation": "resident"
+     },
+     {
+      "name": "Xavier",
+      "relation": "resident"
+     },
+     {
+      "name": "Wolf",
+      "relation": "resident"
+     }
+    ],
+    "gist": "Residents built homes from discarded tires to live off-grid, endured a subdivision shutdown, and now teach others while still experimenting with growing food.",
+    "figures": {
+     "unit cost": [
+      {
+       "id": "global-price",
+       "text": "Globals cost about $225 per square foot.",
+       "by": "Tom Duke",
+       "at": 951.319,
+       "about": null,
+       "scope": "place",
+       "kind": "fact",
+       "kind_group": "what",
+       "quantity": {
+        "value": 225,
+        "unit": "USD",
+        "of": "unit cost",
+        "per": "ft2",
+        "approx": true
+       },
+       "text_source": "automatic captions"
+      },
+      {
+       "id": "water-delivery-spending",
+       "text": "$200 for a water delivery; about once a year, when it gets really dry, we need a delivery",
+       "by": "Tom Duke",
+       "at": 1670.04,
+       "about": null,
+       "scope": "place",
+       "kind": "upkeep",
+       "kind_group": "living",
+       "quantity": {
+        "value": 200,
+        "unit": "USD",
+        "of": "unit cost",
+        "per": "delivery"
+       },
+       "text_source": "automatic captions"
+      },
+      {
+       "id": "k-113",
+       "text": "Globals cost about $225 per square foot, comparable to a normal house, but save money each year of occupancy.",
+       "by": "Tom Duke",
+       "at": 955.68,
+       "about": null,
+       "scope": "place",
+       "kind": "upkeep",
+       "kind_group": "living",
+       "doubt": "Speaker turns are unmarked; Tom is inferred to give the comparison and savings claim after the question about being cheaper.",
+       "quantity": {
+        "value": 225,
+        "unit": "USD",
+        "of": "unit cost",
+        "per": "ft2",
+        "approx": true
+       },
+       "text_source": "automatic captions"
+      }
+     ],
+     "running cost": [
+      {
+       "id": "propane-spending",
+       "text": "$100 for the propane for my cooking stove",
+       "by": "Tom Duke",
+       "at": 1667.12,
+       "about": null,
+       "scope": "place",
+       "kind": "upkeep",
+       "kind_group": "living",
+       "doubt": "The question is cut; the segment opens with \"$300\" and no period is spoken for the $100 or the total.",
+       "quantity": {
+        "value": 100,
+        "unit": "USD",
+        "of": "running cost"
+       },
+       "text_source": "automatic captions"
+      },
+      {
+       "id": "k-74",
+       "text": "Tom pays $300 a year in utilities.",
+       "by": "Tom Duke",
+       "at": 1656.32,
+       "about": null,
+       "scope": "place",
+       "kind": "upkeep",
+       "kind_group": "living",
+       "quantity": {
+        "value": 300,
+        "unit": "USD",
+        "of": "running cost",
+        "per": "year"
+       },
+       "text_source": "automatic captions"
+      },
+      {
+       "id": "k-75",
+       "text": "Annual utilities comprise $100 for cooking propane and $200 for a water delivery needed about once a year when conditions become very dry.",
+       "by": "Tom Duke",
+       "at": 1667.12,
+       "about": null,
+       "scope": "place",
+       "kind": "upkeep",
+       "kind_group": "living",
+       "quantity": {
+        "value": 100,
+        "unit": "USD",
+        "of": "running cost",
+        "per": "year"
+       },
+       "text_source": "automatic captions"
+      }
+     ],
+     "other": [
+      {
+       "id": "k-19",
+       "text": "The Global design grew out of 40 years of Mike Reynolds’s architectural research.",
+       "by": "Tom Duke",
+       "at": 531.16,
+       "about": null,
+       "scope": "place",
+       "kind": "skill",
+       "kind_group": "relied on",
+       "quantity": {
+        "value": 40,
+        "unit": "year",
+        "of": "other"
+       },
+       "text_source": "automatic captions"
+      },
+      {
+       "id": "k-84",
+       "text": "Twenty years earlier, people could put $1,000 down on land here and start building the same day.",
+       "by": "Tom Duke",
+       "at": 1801.48,
+       "about": null,
+       "scope": "place",
+       "kind": "land",
+       "kind_group": "relied on",
+       "quantity": {
+        "value": 1000,
+        "unit": "USD",
+        "of": "other"
+       },
+       "text_source": "automatic captions"
+      },
+      {
+       "id": "k-94",
+       "text": "Earlier houses sometimes fell to 65 degrees, against the expected year-round 70 degrees.",
+       "by": "Tom Duke",
+       "at": 1997.76,
+       "about": null,
+       "scope": "place",
+       "kind": "climate",
+       "kind_group": "living",
+       "doubt": "Fahrenheit is inferred; the speaker says degrees without naming the scale.",
+       "quantity": {
+        "value": 65,
+        "unit": "F",
+        "of": "other"
+       },
+       "text_source": "automatic captions"
+      },
+      {
+       "id": "k-110",
+       "text": "The community is 20 minutes outside Taos on the high desert mesa, yet its technology draws visitors from around the world.",
+       "by": "Tom Duke",
+       "at": 2389.92,
+       "about": null,
+       "scope": "place",
+       "kind": "household",
+       "kind_group": "living",
+       "quantity": {
+        "value": 20,
+        "unit": "minute",
+        "of": "other"
+       },
+       "text_source": "automatic captions"
+      }
+     ],
+     "rainfall": [
+      {
+       "id": "k-41",
+       "text": "Tom finds living on eight inches of annual rain difficult, though some manage it; he believes 12 inches would support any American.",
+       "by": "Tom Duke",
+       "at": 932.639,
+       "about": null,
+       "scope": "place",
+       "kind": "climate",
+       "kind_group": "living",
+       "doubt": "Tom earlier estimates annual rainfall at nine inches.",
+       "quantity": {
+        "value": 8,
+        "unit": "in",
+        "of": "rainfall",
+        "per": "year"
+       },
+       "text_source": "automatic captions"
+      }
+     ],
+     "count": [
+      {
+       "id": "k-44",
+       "text": "Tom came from Los Angeles when the community had only about 25 houses and initially felt he needed to be in survival mode.",
+       "by": "Tom Duke",
+       "at": 1031.6,
+       "about": null,
+       "scope": "place",
+       "kind": "household",
+       "kind_group": "living",
+       "quantity": {
+        "value": 25,
+        "unit": "home",
+        "of": "count",
+        "approx": true
+       },
+       "text_source": "automatic captions"
+      },
+      {
+       "id": "k-82",
+       "text": "On their land in another Earthship community, Tom is building with his two sons to teach them the construction techniques.",
+       "by": "Tom Duke",
+       "at": 1762.96,
+       "about": null,
+       "scope": "place",
+       "kind": "skill",
+       "kind_group": "relied on",
+       "quantity": {
+        "value": 2,
+        "unit": "person",
+        "of": "count"
+       },
+       "text_source": "automatic captions"
+      },
+      {
+       "id": "k-112",
+       "text": "When their first son was born, they built their two-bedroom dream house on the property.",
+       "by": "Kirsten Dirksen",
+       "at": null,
+       "about": null,
+       "scope": "place",
+       "kind": "household",
+       "kind_group": "living",
+       "quantity": {
+        "value": 2,
+        "unit": "room",
+        "of": "count"
+       }
+      }
+     ],
+     "age": [
+      {
+       "id": "k-111",
+       "text": "Sixteen years earlier, after over a decade playing professional volleyball, Tom bought land here with his wife and began building a storage-shed-sized Earthship.",
+       "by": "Kirsten Dirksen",
+       "at": null,
+       "about": null,
+       "scope": "place",
+       "kind": "land",
+       "kind_group": "relied on",
+       "quantity": {
+        "value": 16,
+        "unit": "year",
+        "of": "age"
+       }
+      }
+     ]
+    },
+    "point": {
+     "lat": 36.407,
+     "lon": -105.573,
+     "matched": "Taos, Taos County, New Mexico, 87571, United States",
+     "stands_for": "city",
+     "extent_km": null
+    },
+    "derived": {
+     "climate": {
+      "koppen": "Dfb",
+      "name": "warm-summer humid continental"
+     },
+     "rain_mm": 371,
+     "zone": "6a",
+     "elevation_m": 2125,
+     "from": "Taos, Taos County, New Mexico, 87571, United States",
+     "note": "Derived from the location the film discloses, not stated by the film."
+    }
+   }
+  ],
+  "mentions": [],
+  "counts": {
+   "films": 1,
+   "claims": 0,
+   "links": 0,
+   "mentions": 0,
+   "years": [
+    "2014"
+   ]
+  },
+  "figures": [
+   {
+    "of": "running cost",
+    "cells": {
+     "efI77fzBgvg": [
+      {
+       "id": "propane-spending",
+       "text": "$100 for the propane for my cooking stove",
+       "by": "Tom Duke",
+       "at": 1667.12,
+       "about": null,
+       "scope": "place",
+       "kind": "upkeep",
+       "kind_group": "living",
+       "doubt": "The question is cut; the segment opens with \"$300\" and no period is spoken for the $100 or the total.",
+       "quantity": {
+        "value": 100,
+        "unit": "USD",
+        "of": "running cost"
+       },
+       "text_source": "automatic captions"
+      },
+      {
+       "id": "k-74",
+       "text": "Tom pays $300 a year in utilities.",
+       "by": "Tom Duke",
+       "at": 1656.32,
+       "about": null,
+       "scope": "place",
+       "kind": "upkeep",
+       "kind_group": "living",
+       "quantity": {
+        "value": 300,
+        "unit": "USD",
+        "of": "running cost",
+        "per": "year"
+       },
+       "text_source": "automatic captions"
+      },
+      {
+       "id": "k-75",
+       "text": "Annual utilities comprise $100 for cooking propane and $200 for a water delivery needed about once a year when conditions become very dry.",
+       "by": "Tom Duke",
+       "at": 1667.12,
+       "about": null,
+       "scope": "place",
+       "kind": "upkeep",
+       "kind_group": "living",
+       "quantity": {
+        "value": 100,
+        "unit": "USD",
+        "of": "running cost",
+        "per": "year"
+       },
+       "text_source": "automatic captions"
+      }
+     ]
+    }
+   }
+  ],
+  "location_warnings": [],
+  "instance_hash": "52b59a28b4d7ecf7",
+  "built": "2026-12-17T13:49:59"
+ }
+}

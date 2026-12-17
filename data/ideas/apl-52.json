@@ -1,0 +1,607 @@
+{
+ "id": "apl-52",
+ "kind": "pattern",
+ "title": "Network of Paths and Cars",
+ "pattern": {
+  "id": "apl-52",
+  "number": 52,
+  "name": "Network of Paths and Cars",
+  "band": "towns",
+  "section": "Local Networking",
+  "confidence": "high",
+  "page": 270,
+  "problem": "Cars are dangerous to pedestrians; yet activities occur just where cars and pedestrians meet.",
+  "solution": "Except where traffic densities are very high or very low, lay out pedestrian paths at right angles to roads, not along them, so that the paths gradually begin to form a second network, distinct from the road system, and orthogonal to it. This can be done quite gradually—even if you put in one path at a time, but always put them in the middle of the \"block\", so that they run across the roads.",
+  "url": "https://patternlanguage.cc/Patterns/Network-of-Paths-and-Cars-(52)",
+  "attribution": "Christopher Alexander, Sara Ishikawa, Murray Silverstein et al., A Pattern Language: Towns, Buildings, Construction (Oxford University Press, 1977); text via patternlanguage.cc, under its LICENSE",
+  "licence": "non-commercial, attribution",
+  "gloss": null,
+  "cite": "Christopher Alexander, Sara Ishikawa, Murray Silverstein et al., A Pattern Language: Towns, Buildings, Construction (Oxford University Press, 1977)",
+  "via": "https://patternlanguage.cc",
+  "licence_url": "https://patternlanguage.cc/LICENSE",
+  "orientation": false
+ },
+ "neighbours": {
+  "above": [
+   {
+    "id": "apl-11",
+    "number": 11,
+    "name": "Local Transport Areas",
+    "band": "towns",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Local-Transport-Areas-(11)",
+    "said_by": [
+     "apl-11"
+    ],
+    "text": [
+     "Lay out abundant footpaths and bike paths and green streets at right angles to the main roads, and make these paths for local traffic go directly through the center -- Green Streets (51), Network of Paths and Cars (52), Bike Paths and Racks (56);"
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-23",
+    "number": 23,
+    "name": "Parallel Roads",
+    "band": "towns",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Parallel-Roads-(23)",
+    "said_by": [
+     "apl-23",
+     "apl-52"
+    ],
+    "text": [
+     "Keep the pedestrian path system at right angles to the parallel roads, and raised above them where the two must run parallel -- Network of Paths and Cars (52), Raised Walk (55).",
+     "roads may be governed by Parallel Roads (23), Looped Local Roads (49), Green Streets (51);"
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-30",
+    "number": 30,
+    "name": "Activity Nodes",
+    "band": "towns",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Activity-Nodes-(30)",
+    "said_by": [
+     "apl-52"
+    ],
+    "text": [
+     "major paths by Activity Nodes (30), Promenade (31), and Paths and Goals (120)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-31",
+    "number": 31,
+    "name": "Promenade",
+    "band": "towns",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Promenade-(31)",
+    "said_by": [
+     "apl-52"
+    ],
+    "text": [
+     "major paths by Activity Nodes (30), Promenade (31), and Paths and Goals (120)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-32",
+    "number": 32,
+    "name": "Shopping Street",
+    "band": "towns",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Shopping-Street-(32)",
+    "said_by": [
+     "apl-32"
+    ],
+    "text": [
+     "Treat the physical character of the street like any other Pedestrian Street (100) on the Network of Paths and Cars (52), at right angles to major Parallel Roads (23);"
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-38",
+    "number": 38,
+    "name": "Row Houses",
+    "band": "towns",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Row-Houses-(38)",
+    "said_by": [
+     "apl-38"
+    ],
+    "text": [
+     "build roads across the paths, at right angles to them - Parallel Roads (23), Network of Paths and Cars (52), with small parking lots off the roads - Small Parking Lots (103)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-49",
+    "number": 49,
+    "name": "Looped Local Roads",
+    "band": "towns",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Looped-Local-Roads-(49)",
+    "said_by": [
+     "apl-49",
+     "apl-52"
+    ],
+    "text": [
+     "except where the roads are very quiet, run pedestrian paths at right angles to them, not along them, and make buildings open off these paths, not off the roads -- Network of Paths and Cars (52) ...",
+     "roads may be governed by Parallel Roads (23), Looped Local Roads (49), Green Streets (51);"
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-51",
+    "number": 51,
+    "name": "Green Streets",
+    "band": "towns",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Green-Streets-(51)",
+    "said_by": [
+     "apl-51",
+     "apl-52"
+    ],
+    "text": [
+     "However, even when the green street is green, it may be pleasant to put in occasional very small lanes, a few feet wide, at right angles to the green streets, according to the Network of Paths and Cars (52).",
+     "roads may be governed by Parallel Roads (23), Looped Local Roads (49), Green Streets (51);"
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-120",
+    "number": 120,
+    "name": "Paths and Goals",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Paths-and-Goals-(120)",
+    "said_by": [
+     "apl-52"
+    ],
+    "text": [
+     "major paths by Activity Nodes (30), Promenade (31), and Paths and Goals (120)."
+    ],
+    "places": [],
+    "both_here": []
+   }
+  ],
+  "below": [
+   {
+    "id": "apl-30",
+    "number": 30,
+    "name": "Activity Nodes",
+    "band": "towns",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Activity-Nodes-(30)",
+    "said_by": [
+     "apl-30"
+    ],
+    "text": [
+     "this pattern forms those essential nodes of life which help to generate Identifiable Neighborhood (14), Promenade (31), Network of Paths and Cars (52), and Pedestrian Street (100)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-51",
+    "number": 51,
+    "name": "Green Streets",
+    "band": "towns",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Green-Streets-(51)",
+    "said_by": [
+     "apl-52"
+    ],
+    "text": [
+     "on Green Streets (51) the paths can be in the road since there is nothing but grass and paving stones there;"
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-54",
+    "number": 54,
+    "name": "Road Crossing",
+    "band": "towns",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Road-Crossing-(54)",
+    "said_by": [
+     "apl-52",
+     "apl-54"
+    ],
+    "text": [
+     "Finally, treat the important street crossings and crosswalks, raised to the level of the pedestrian path -- so cars have to slow as they go over them -- Road Crossing (54).",
+     "under the impetus of Parallel Roads (23) and Network of Paths and Cars (52), paths will gradually grow at right angles of major roads -- not along them as they do now."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-55",
+    "number": 55,
+    "name": "Raised Walk",
+    "band": "towns",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Raised-Walk-(55)",
+    "said_by": [
+     "apl-52",
+     "apl-55"
+    ],
+    "text": [
+     "Where paths have to run along major roads -- as they do occasionally -- build them 18 inches higher than the road, on one side of the road only, and twice the usual width -- Raised Walk (55);",
+     "this pattern helps complete the Network of Paths and Cars (52) and Road Crossing (54)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-56",
+    "number": 56,
+    "name": "Bike Paths and Racks",
+    "band": "towns",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Bike-Paths-and-Racks-(56)",
+    "said_by": [
+     "apl-56"
+    ],
+    "text": [
+     "The bike paths will play a very large role in helping to create the local transport areas, and may also help to modify Looped Local Roads (49) and Network of Paths and Cars (52)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-57",
+    "number": 57,
+    "name": "Children in the City",
+    "band": "towns",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Children-in-the-City-(57)",
+    "said_by": [
+     "apl-57"
+    ],
+    "text": [
+     "roads, bike paths, and main pedestrian paths are given their position by Parallel Roads (23), Promenade (31), Looped Local Roads (49), Green Streets (51), Network of Paths and Cars (52), Bike Paths and Racks (56)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-100",
+    "number": 100,
+    "name": "Pedestrian Street",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Pedestrian-Street-(100)",
+    "said_by": [
+     "apl-100"
+    ],
+    "text": [
+     "the earlier patterns - Promenade (31), Shopping Street (32) and Network of Paths and Cars (52), all call for dense pedestrian streets;"
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-120",
+    "number": 120,
+    "name": "Paths and Goals",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Paths-and-Goals-(120)",
+    "said_by": [
+     "apl-120"
+    ],
+    "text": [
+     "This pattern shapes these paths and also helps to give more detailed form to Degrees of Publicness (36), Network of Paths and Cars (52), and Circulation Realms (98)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-121",
+    "number": 121,
+    "name": "Path Shape",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Path-Shape-(121)",
+    "said_by": [
+     "apl-52",
+     "apl-121"
+    ],
+    "text": [
+     "Place the paths in detail according to Path Shape (121).",
+     "paths of various kinds have been defined by larger patterns - Promenade (31), Shopping Street (32), Network of Paths and Cars (52), Raised Walk (55), Pedestrian Street (100), and Paths and Goals (120)."
+    ],
+    "places": [],
+    "both_here": []
+   }
+  ]
+ },
+ "terms": null,
+ "term_group": null,
+ "aliases_from_vocabulary": [],
+ "computed": {
+  "built": "2026-12-17T13:49:59",
+  "instance_hash": "10c5c5b1ea54de98",
+  "counts": {
+   "instances": 1,
+   "places": 1,
+   "climate_classes": 1,
+   "climates": [
+    "BWh"
+   ],
+   "places_without_climate": 0,
+   "cost_stated_for_instance": 0,
+   "running_cost_stated": 0,
+   "place_build_cost_stated": 0,
+   "claims": 3,
+   "claims_with_kind": 3,
+   "instances_with_no_claim": 0,
+   "seen_and_said": 1,
+   "seen_only": 0,
+   "said_only": 0,
+   "not_current": 0,
+   "follows": 1,
+   "departs": 0
+  },
+  "places": [
+   {
+    "film": "QHpo46tawBs",
+    "title": "Milagro Cohousing, Tucson",
+    "where": "Arizona, United States",
+    "country": "United States",
+    "film_year": "2026",
+    "channel": "Kirsten Dirksen",
+    "derived": {
+     "climate": {
+      "koppen": "BWh",
+      "name": "hot desert"
+     },
+     "rain_mm": 318,
+     "zone": "9b",
+     "elevation_m": 722,
+     "from": "Tucson, Pima County, Arizona, United States",
+     "note": "Derived from the location the film discloses, not stated by the film."
+    },
+    "figures": {
+     "count": [
+      {
+       "id": "k-06",
+       "text": "The founders initially considered putting their two houses on a shared piece of land.",
+       "by": "unnamed speaker",
+       "at": 115.96,
+       "about": null,
+       "scope": "place",
+       "kind": "alternative",
+       "kind_group": "why",
+       "quantity": {
+        "value": 2,
+        "unit": "home",
+        "of": "count"
+       },
+       "text_source": "automatic captions"
+      }
+     ],
+     "age": [
+      {
+       "id": "k-11",
+       "text": "A resident reports living here for 23 years.",
+       "by": "unnamed speaker",
+       "at": 177.88,
+       "about": null,
+       "scope": "place",
+       "kind": "time",
+       "kind_group": "relied on",
+       "quantity": {
+        "value": 23,
+        "unit": "year",
+        "of": "age"
+       },
+       "text_source": "automatic captions"
+      },
+      {
+       "id": "k-12",
+       "text": "A resident moved from Wisconsin, having drawn communities as a child and fallen in love with the Sonoran Desert at age five.",
+       "by": "unnamed speaker",
+       "at": 177.88,
+       "about": null,
+       "scope": "place",
+       "kind": "household",
+       "kind_group": "living",
+       "quantity": {
+        "value": 5,
+        "unit": "year",
+        "of": "age"
+       },
+       "text_source": "automatic captions"
+      },
+      {
+       "id": "k-25",
+       "text": "Beth’s family moved here when her daughter was nine years old.",
+       "by": "Beth",
+       "at": 398.24,
+       "about": null,
+       "scope": "place",
+       "kind": "household",
+       "kind_group": "living",
+       "quantity": {
+        "value": 9,
+        "unit": "year",
+        "of": "age"
+       },
+       "text_source": "automatic captions"
+      },
+      {
+       "id": "k-56",
+       "text": "A resident raised her children in the Midwest and moved to Tucson at age 44, later growing to love it.",
+       "by": "unnamed speaker",
+       "at": 841.52,
+       "about": null,
+       "scope": "place",
+       "kind": "household",
+       "kind_group": "living",
+       "quantity": {
+        "value": 44,
+        "unit": "year",
+        "of": "age"
+       },
+       "text_source": "automatic captions"
+      }
+     ],
+     "build time": [
+      {
+       "id": "k-87",
+       "text": "The description says 28 households have spent 28 years building the community.",
+       "by": "Kirsten Dirksen",
+       "at": null,
+       "about": null,
+       "scope": "place",
+       "kind": "time",
+       "kind_group": "relied on",
+       "doubt": "The description’s 28-year account differs from the film’s 1993 starting point; the periods described may be different.",
+       "quantity": {
+        "value": 28,
+        "unit": "year",
+        "of": "build time"
+       }
+      }
+     ]
+    },
+    "claims_total": 104,
+    "claims_with_kind": 102,
+    "link": "?property=QHpo46tawBs"
+   }
+  ],
+  "instances": [
+   {
+    "id": "QHpo46tawBs/pedestrian-paths",
+    "film": "QHpo46tawBs",
+    "feature": "pedestrian-paths",
+    "title": "Car-free internal paths with parking at the edge",
+    "place_title": "Shared paths and planted gathering areas",
+    "part_of": null,
+    "phase": "current",
+    "category": "Community",
+    "terms": [],
+    "evidence_status": "visual_and_spoken",
+    "seen_or_said": "seen and said",
+    "description": "Parking at the edge makes the walk home a routine opportunity to meet neighbors; a founder also values the exercise it provides. The founders wanted the shared interior to be safe for children and families and to encourage contact as people came home. Beth says her daughter, who moved here at nine, could run between houses looking for friends without the family worrying about cars.",
+    "unknown": "The film does not define delivery, emergency or accessibility vehicle exceptions.",
+    "thumbnail": "review/QHpo46tawBs/sample-0054.jpg",
+    "moments": {
+     "frames": [
+      207.13,
+      1080.0,
+      1306.13
+     ],
+     "spoken": [
+      [
+       22.88,
+       38.4
+      ],
+      [
+       398.24,
+       421.16
+      ]
+     ]
+    },
+    "claims": [
+     {
+      "id": "k-01",
+      "text": "Parking away from the houses makes residents walk, providing exercise and opportunities to meet people.",
+      "by": "unnamed speaker",
+      "at": 25.28,
+      "about": "pedestrian-paths",
+      "scope": "feature",
+      "kind": "reason",
+      "kind_group": "why",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "k-03",
+      "text": "The founders wanted the interior safe for children and families, with people connecting as they walked into the community.",
+      "by": "unnamed speaker",
+      "at": 72.28,
+      "about": "pedestrian-paths",
+      "scope": "feature",
+      "kind": "reason",
+      "kind_group": "why",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "k-26",
+      "text": "Children can run between houses to find friends without residents worrying about cars.",
+      "by": "Beth",
+      "at": 406.12,
+      "about": "pedestrian-paths",
+      "scope": "feature",
+      "kind": "household",
+      "kind_group": "living",
+      "text_source": "automatic captions"
+     }
+    ],
+    "figures": [],
+    "kinded": {
+     "living": [
+      "k-26"
+     ],
+     "why": [
+      "k-01",
+      "k-03"
+     ]
+    },
+    "parts_counted": [],
+    "assignment": {
+     "fit": "strong",
+     "stance": "follows",
+     "basis": [
+      {
+       "claim": {
+        "id": "k-01",
+        "text": "Parking away from the houses makes residents walk, providing exercise and opportunities to meet people.",
+        "by": "unnamed speaker",
+        "at": 25.28,
+        "about": "pedestrian-paths",
+        "scope": "feature",
+        "kind": "reason",
+        "kind_group": "why",
+        "text_source": "automatic captions"
+       }
+      }
+     ],
+     "why": "Cars stop at the edge and everyone walks home along shared paths, meeting people on the way.",
+     "source": "gold-mapping"
+    }
+   }
+  ]
+ },
+ "checks": []
+}

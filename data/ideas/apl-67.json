@@ -1,0 +1,749 @@
+{
+ "id": "apl-67",
+ "kind": "pattern",
+ "title": "Common Land",
+ "pattern": {
+  "id": "apl-67",
+  "number": 67,
+  "name": "Common Land",
+  "band": "towns",
+  "section": "Local Recreation",
+  "confidence": "high",
+  "page": 336,
+  "problem": "Without common land no social system can survive.",
+  "solution": "Give over 25 percent of the land in house clusters to common land which touches, or is very near, the homes which share it. Basic: be wary of the automobile; on no account let it dominate this land.",
+  "url": "https://patternlanguage.cc/Patterns/Common-Land-(67)",
+  "attribution": "Christopher Alexander, Sara Ishikawa, Murray Silverstein et al., A Pattern Language: Towns, Buildings, Construction (Oxford University Press, 1977); text via patternlanguage.cc, under its LICENSE",
+  "licence": "non-commercial, attribution",
+  "gloss": null,
+  "cite": "Christopher Alexander, Sara Ishikawa, Murray Silverstein et al., A Pattern Language: Towns, Buildings, Construction (Oxford University Press, 1977)",
+  "via": "https://patternlanguage.cc",
+  "licence_url": "https://patternlanguage.cc/LICENSE",
+  "orientation": false
+ },
+ "neighbours": {
+  "above": [
+   {
+    "id": "apl-37",
+    "number": 37,
+    "name": "House Cluster",
+    "band": "towns",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/House-Cluster-(37)",
+    "said_by": [
+     "apl-37",
+     "apl-67"
+    ],
+    "text": [
+     "Always provide common land between the houses - Common Land (67) and a shared common workshop Home Workshop (157).",
+     "Once it is defined, the individual buildings of the cluster form around it - House Cluster (37), Row Houses (38), Housing Hill (39), Work Community (41)."
+    ],
+    "places": [
+     {
+      "film": "QHpo46tawBs",
+      "title": "Milagro Cohousing, Tucson",
+      "features": [
+       "clustered-households"
+      ]
+     }
+    ],
+    "both_here": [
+     {
+      "film": "QHpo46tawBs",
+      "title": "Milagro Cohousing, Tucson"
+     }
+    ]
+   },
+   {
+    "id": "apl-38",
+    "number": 38,
+    "name": "Row Houses",
+    "band": "towns",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Row-Houses-(38)",
+    "said_by": [
+     "apl-67"
+    ],
+    "text": [
+     "Once it is defined, the individual buildings of the cluster form around it - House Cluster (37), Row Houses (38), Housing Hill (39), Work Community (41)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-39",
+    "number": 39,
+    "name": "Housing Hill",
+    "band": "towns",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Housing-Hill-(39)",
+    "said_by": [
+     "apl-39",
+     "apl-67"
+    ],
+    "text": [
+     "and place the common land right at the bottom of the stair with playgrounds, flowers and vegetables for everyone - Common Land (67), Connected Play (68), Vegetable Garden (177) ...",
+     "Once it is defined, the individual buildings of the cluster form around it - House Cluster (37), Row Houses (38), Housing Hill (39), Work Community (41)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-41",
+    "number": 41,
+    "name": "Work Community",
+    "band": "towns",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Work-Community-(41)",
+    "said_by": [
+     "apl-67"
+    ],
+    "text": [
+     "Once it is defined, the individual buildings of the cluster form around it - House Cluster (37), Row Houses (38), Housing Hill (39), Work Community (41)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-51",
+    "number": 51,
+    "name": "Green Streets",
+    "band": "towns",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Green-Streets-(51)",
+    "said_by": [
+     "apl-51"
+    ],
+    "text": [
+     "In this case, the paths and the green streets are one -- Common Land (67)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-60",
+    "number": 60,
+    "name": "Accessible Green",
+    "band": "towns",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Accessible-Green-(60)",
+    "said_by": [
+     "apl-67"
+    ],
+    "text": [
+     "just as there is a need for public land at the neighborhood level - Accessible Green (60), so also, within the clusters and work communities from which the neighborhoods are made, there is a need for smaller and more private kinds of common land shared by a few work groups or a few families."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-98",
+    "number": 98,
+    "name": "Circulation Realms",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Circulation-Realms-(98)",
+    "said_by": [
+     "apl-98"
+    ],
+    "text": [
+     "make the major realms, which open off the gateways, pedestrian streets or common land - Common Land (67), Pedestrian Street (100);"
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-114",
+    "number": 114,
+    "name": "Hierarchy of Open Space",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Hierarchy-of-Open-Space-(114)",
+    "said_by": [
+     "apl-114"
+    ],
+    "text": [
+     "fields open to the countryside, on a great vista - Common Land (67), The Countryside (7)."
+    ],
+    "places": [],
+    "both_here": []
+   }
+  ],
+  "below": [
+   {
+    "id": "apl-175",
+    "number": 175,
+    "name": "Greenhouse",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Greenhouse-(175)",
+    "said_by": [
+     "apl-175"
+    ],
+    "text": [
+     "In a House Cluster (37) or a Work Community (41), this workshop makes an essential contribution to the Common Land (67)."
+    ],
+    "places": [
+     {
+      "film": "aucsiGWbEyU",
+      "title": "Mathieu Munsch's earth-and-straw house",
+      "features": [
+       "sunken-greenhouse"
+      ]
+     },
+     {
+      "film": "efI77fzBgvg",
+      "title": "Greater World’s Earthship community",
+      "features": [
+       "simple-greenhouse-zone",
+       "global-greenhouse-partition",
+       "food-inner-planting"
+      ]
+     },
+     {
+      "film": "30ghnDOFbNQ",
+      "title": "Marie and Charles’s greenhouse-enclosed summer house",
+      "features": [
+       "greenhouse",
+       "greenhouse-crops"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-170",
+    "number": 170,
+    "name": "Fruit Trees",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Fruit-Trees-(170)",
+    "said_by": [
+     "apl-170"
+    ],
+    "text": [
+     "both the Common Land (67) outside the workshops, offices and houses, and the private gardens which belong to individual buildings - Half-Hidden Garden (111), can be helped by planting fruit trees."
+    ],
+    "places": [
+     {
+      "film": "QHpo46tawBs",
+      "title": "Milagro Cohousing, Tucson",
+      "features": [
+       "shared-figs",
+       "shared-mulberries",
+       "shared-pomegranate"
+      ]
+     },
+     {
+      "film": "OQbOrk0_3x4",
+      "title": "Matt and Cristina’s rainforest home",
+      "features": [
+       "food-forest",
+       "citrus",
+       "cherry-apple"
+      ]
+     }
+    ],
+    "both_here": [
+     {
+      "film": "QHpo46tawBs",
+      "title": "Milagro Cohousing, Tucson"
+     }
+    ]
+   },
+   {
+    "id": "apl-177",
+    "number": 177,
+    "name": "Vegetable Garden",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Vegetable-Garden-(177)",
+    "said_by": [
+     "apl-67",
+     "apl-177"
+    ],
+    "text": [
+     "provide communal functions within the land - Public Outdoor Room (69), Local Sports (72), Vegetable Garden (177);",
+     "we supplement this with a smaller, but as important aspect of the garden - one which every public and private garden should contain: enhance common land - Common Land (67) and private gardens - Half-Hidden Garden (111) with a patch where people can grow vegetables."
+    ],
+    "places": [
+     {
+      "film": "swrez2ZA0cc",
+      "title": "Morris homestead",
+      "features": [
+       "garden-terraces"
+      ]
+     },
+     {
+      "film": "aucsiGWbEyU",
+      "title": "Mathieu Munsch's earth-and-straw house",
+      "features": [
+       "garden-orchard"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-68",
+    "number": 68,
+    "name": "Connected Play",
+    "band": "towns",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Connected-Play-(68)",
+    "said_by": [
+     "apl-67",
+     "apl-68"
+    ],
+    "text": [
+     "and connect the different and adjacent pieces of common land to one another to form swaths of connected play space - Connected Play (68).",
+     "suppose the common land that connects clusters to one another is being provided - Common Land (67)."
+    ],
+    "places": [
+     {
+      "film": "QHpo46tawBs",
+      "title": "Milagro Cohousing, Tucson",
+      "features": [
+       "pedestrian-paths"
+      ]
+     }
+    ],
+    "both_here": [
+     {
+      "film": "QHpo46tawBs",
+      "title": "Milagro Cohousing, Tucson"
+     }
+    ]
+   },
+   {
+    "id": "apl-69",
+    "number": 69,
+    "name": "Public Outdoor Room",
+    "band": "towns",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Public-Outdoor-Room-(69)",
+    "said_by": [
+     "apl-67",
+     "apl-69"
+    ],
+    "text": [
+     "provide communal functions within the land - Public Outdoor Room (69), Local Sports (72), Vegetable Garden (177);",
+     "the common land in Main Gateways (53), Accessible Green (60), Small Public Squares (61), Common Land (67), Pedestrian Street (100), Paths and Goals (120) needs at least some place where hanging out and being \"out\" in public become possible."
+    ],
+    "places": [
+     {
+      "film": "QHpo46tawBs",
+      "title": "Milagro Cohousing, Tucson",
+      "features": [
+       "porch-pubs"
+      ]
+     }
+    ],
+    "both_here": [
+     {
+      "film": "QHpo46tawBs",
+      "title": "Milagro Cohousing, Tucson"
+     }
+    ]
+   },
+   {
+    "id": "apl-51",
+    "number": 51,
+    "name": "Green Streets",
+    "band": "towns",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Green-Streets-(51)",
+    "said_by": [
+     "apl-51",
+     "apl-67"
+    ],
+    "text": [
+     "Even though it only defines the surface of the road, and the position of parking, the gradual emergency of this pattern in an area, can be used, piecemeal, to create Looped Local Roads (49), T Junctions (50), and Common Land (67).",
+     "Roads can be part of common land if they are treated as Green Streets (51) ..."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-70",
+    "number": 70,
+    "name": "Grave Sites",
+    "band": "towns",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Grave-Sites-(70)",
+    "said_by": [
+     "apl-70"
+    ],
+    "text": [
+     "This pattern helps to integrate the fact of death with the public spaces of each neighborhood, and, by its very existence, helps to form Identifiable Neighborhood (14), and Holy Ground (66) and Common Land (67)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-71",
+    "number": 71,
+    "name": "Still Water",
+    "band": "towns",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Still-Water-(71)",
+    "said_by": [
+     "apl-71"
+    ],
+    "text": [
+     "It also helps to differentiate the public space in House Cluster (37), Work Community (41), Health Center (47), Common Land (67), Local Sports (72)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-72",
+    "number": 72,
+    "name": "Local Sports",
+    "band": "towns",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Local-Sports-(72)",
+    "said_by": [
+     "apl-67"
+    ],
+    "text": [
+     "provide communal functions within the land - Public Outdoor Room (69), Local Sports (72), Vegetable Garden (177);"
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-73",
+    "number": 73,
+    "name": "Adventure Playground",
+    "band": "towns",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Adventure-Playground-(73)",
+    "said_by": [
+     "apl-73"
+    ],
+    "text": [
+     "inside the local neighborhood, even if there is common land where children can meet and play - Common Land (67), Connected Play (68);"
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-74",
+    "number": 74,
+    "name": "Animals",
+    "band": "towns",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Animals-(74)",
+    "said_by": [
+     "apl-74"
+    ],
+    "text": [
+     "even when there is public land and private land for individual buildings - Common Land (67), Your Own Home (79), there is no guarantee that animals can flourish there."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-105",
+    "number": 105,
+    "name": "South Facing Outdoors",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/South-Facing-Outdoors-(105)",
+    "said_by": [
+     "apl-67"
+    ],
+    "text": [
+     "Shape the common land so it has some enclosure and good sunlight - South Facing Outdoors (105), Positive Outdoor Space (106);"
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-106",
+    "number": 106,
+    "name": "Positive Outdoor Space",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Positive-Outdoor-Space-(106)",
+    "said_by": [
+     "apl-67"
+    ],
+    "text": [
+     "Shape the common land so it has some enclosure and good sunlight - South Facing Outdoors (105), Positive Outdoor Space (106);"
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-114",
+    "number": 114,
+    "name": "Hierarchy of Open Space",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Hierarchy-of-Open-Space-(114)",
+    "said_by": [
+     "apl-67"
+    ],
+    "text": [
+     "and so that smaller and more private pieces of land and pockets always open onto it - Hierarchy of Open Space (114);"
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-126",
+    "number": 126,
+    "name": "Something Roughly in the Middle",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Something-Roughly-in-the-Middle-(126)",
+    "said_by": [
+     "apl-126"
+    ],
+    "text": [
+     "Small Public Squares (61), Common Land (67), Courtyards Which Live (115), Path Shape (121) all draw their life from the activities around their edges - Activity Pockets (124) and Stair Seats (125)."
+    ],
+    "places": [],
+    "both_here": []
+   }
+  ]
+ },
+ "terms": null,
+ "term_group": null,
+ "aliases_from_vocabulary": [],
+ "computed": {
+  "built": "2026-12-17T13:49:59",
+  "instance_hash": "d895a3ea89bf5e9d",
+  "counts": {
+   "instances": 1,
+   "places": 1,
+   "climate_classes": 1,
+   "climates": [
+    "BWh"
+   ],
+   "places_without_climate": 0,
+   "cost_stated_for_instance": 0,
+   "running_cost_stated": 0,
+   "place_build_cost_stated": 0,
+   "claims": 0,
+   "claims_with_kind": 0,
+   "instances_with_no_claim": 1,
+   "seen_and_said": 1,
+   "seen_only": 0,
+   "said_only": 0,
+   "not_current": 0,
+   "follows": 1,
+   "departs": 0
+  },
+  "places": [
+   {
+    "film": "QHpo46tawBs",
+    "title": "Milagro Cohousing, Tucson",
+    "where": "Arizona, United States",
+    "country": "United States",
+    "film_year": "2026",
+    "channel": "Kirsten Dirksen",
+    "derived": {
+     "climate": {
+      "koppen": "BWh",
+      "name": "hot desert"
+     },
+     "rain_mm": 318,
+     "zone": "9b",
+     "elevation_m": 722,
+     "from": "Tucson, Pima County, Arizona, United States",
+     "note": "Derived from the location the film discloses, not stated by the film."
+    },
+    "figures": {
+     "count": [
+      {
+       "id": "k-06",
+       "text": "The founders initially considered putting their two houses on a shared piece of land.",
+       "by": "unnamed speaker",
+       "at": 115.96,
+       "about": null,
+       "scope": "place",
+       "kind": "alternative",
+       "kind_group": "why",
+       "quantity": {
+        "value": 2,
+        "unit": "home",
+        "of": "count"
+       },
+       "text_source": "automatic captions"
+      }
+     ],
+     "age": [
+      {
+       "id": "k-11",
+       "text": "A resident reports living here for 23 years.",
+       "by": "unnamed speaker",
+       "at": 177.88,
+       "about": null,
+       "scope": "place",
+       "kind": "time",
+       "kind_group": "relied on",
+       "quantity": {
+        "value": 23,
+        "unit": "year",
+        "of": "age"
+       },
+       "text_source": "automatic captions"
+      },
+      {
+       "id": "k-12",
+       "text": "A resident moved from Wisconsin, having drawn communities as a child and fallen in love with the Sonoran Desert at age five.",
+       "by": "unnamed speaker",
+       "at": 177.88,
+       "about": null,
+       "scope": "place",
+       "kind": "household",
+       "kind_group": "living",
+       "quantity": {
+        "value": 5,
+        "unit": "year",
+        "of": "age"
+       },
+       "text_source": "automatic captions"
+      },
+      {
+       "id": "k-25",
+       "text": "Beth’s family moved here when her daughter was nine years old.",
+       "by": "Beth",
+       "at": 398.24,
+       "about": null,
+       "scope": "place",
+       "kind": "household",
+       "kind_group": "living",
+       "quantity": {
+        "value": 9,
+        "unit": "year",
+        "of": "age"
+       },
+       "text_source": "automatic captions"
+      },
+      {
+       "id": "k-56",
+       "text": "A resident raised her children in the Midwest and moved to Tucson at age 44, later growing to love it.",
+       "by": "unnamed speaker",
+       "at": 841.52,
+       "about": null,
+       "scope": "place",
+       "kind": "household",
+       "kind_group": "living",
+       "quantity": {
+        "value": 44,
+        "unit": "year",
+        "of": "age"
+       },
+       "text_source": "automatic captions"
+      }
+     ],
+     "build time": [
+      {
+       "id": "k-87",
+       "text": "The description says 28 households have spent 28 years building the community.",
+       "by": "Kirsten Dirksen",
+       "at": null,
+       "about": null,
+       "scope": "place",
+       "kind": "time",
+       "kind_group": "relied on",
+       "doubt": "The description’s 28-year account differs from the film’s 1993 starting point; the periods described may be different.",
+       "quantity": {
+        "value": 28,
+        "unit": "year",
+        "of": "build time"
+       }
+      }
+     ]
+    },
+    "claims_total": 104,
+    "claims_with_kind": 102,
+    "link": "?property=QHpo46tawBs"
+   }
+  ],
+  "instances": [
+   {
+    "id": "QHpo46tawBs/common-lawn",
+    "film": "QHpo46tawBs",
+    "feature": "common-lawn",
+    "title": "Circular grassy common area",
+    "place_title": "Circular lawn",
+    "part_of": null,
+    "phase": "current",
+    "category": "Community",
+    "terms": [],
+    "evidence_status": "visual_and_spoken",
+    "seen_or_said": "seen and said",
+    "description": "A circular lawn provides shared open space beside the common house within the pedestrian interior. The founders describe this central area as part of their intention to make a safe place for children and families and encourage neighbors to connect on the walk home.",
+    "unknown": "Lawn species, area, irrigation source and maintenance demands are not specified.",
+    "thumbnail": "review/QHpo46tawBs/sample-0015.jpg",
+    "moments": {
+     "frames": [
+      72.0,
+      744.0,
+      745.37
+     ],
+     "spoken": [
+      [
+       65.32,
+       81.99
+      ]
+     ]
+    },
+    "claims": [],
+    "figures": [],
+    "kinded": {},
+    "parts_counted": [],
+    "assignment": {
+     "fit": "strong",
+     "stance": "follows",
+     "basis": [
+      {
+       "claim": {
+        "id": "k-03",
+        "text": "The founders wanted the interior safe for children and families, with people connecting as they walked into the community.",
+        "by": "unnamed speaker",
+        "at": 72.28,
+        "about": "pedestrian-paths",
+        "scope": "other",
+        "kind": "reason",
+        "kind_group": "why",
+        "text_source": "automatic captions"
+       }
+      }
+     ],
+     "why": "A circle of grass in the safe interior is common ground for children and families.",
+     "source": "gold-mapping"
+    }
+   }
+  ]
+ },
+ "checks": []
+}

@@ -1,0 +1,546 @@
+{
+ "id": "apl-153",
+ "kind": "pattern",
+ "title": "Rooms to Rent",
+ "pattern": {
+  "id": "apl-153",
+  "number": 153,
+  "name": "Rooms to Rent",
+  "band": "buildings",
+  "section": "Outbuildings",
+  "confidence": "low",
+  "page": 720,
+  "problem": "As the life in a building changes, the need for space shrinks and swells cyclically. The building must be able to adapt to this irregular increase and decrease in the need for space.",
+  "solution": "Make at least some part of the building rentable: give it a private entrance over and above its regular connection to the rest of the house. Make sure that the regular entrance can be easily closed off without destroying the circulation in the house, and make sure that a bathroom can be directly reached from this room without having to go through the main house.",
+  "url": "https://patternlanguage.cc/Patterns/Rooms-to-Rent-(153)",
+  "attribution": "Christopher Alexander, Sara Ishikawa, Murray Silverstein et al., A Pattern Language: Towns, Buildings, Construction (Oxford University Press, 1977); text via patternlanguage.cc, under its LICENSE",
+  "licence": "non-commercial, attribution",
+  "gloss": null,
+  "cite": "Christopher Alexander, Sara Ishikawa, Murray Silverstein et al., A Pattern Language: Towns, Buildings, Construction (Oxford University Press, 1977)",
+  "via": "https://patternlanguage.cc",
+  "licence_url": "https://patternlanguage.cc/LICENSE",
+  "orientation": false
+ },
+ "neighbours": {
+  "above": [
+   {
+    "id": "apl-145",
+    "number": 145,
+    "name": "Bulk Storage",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Bulk-Storage-(145)",
+    "said_by": [
+     "apl-145"
+    ],
+    "text": [
+     "otherwise, put it in a shed which can perhaps be made into a cottage later - Rooms to Rent (153)."
+    ],
+    "places": [
+     {
+      "film": "aucsiGWbEyU",
+      "title": "Mathieu Munsch's earth-and-straw house",
+      "features": [
+       "shed-pantry"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-157",
+    "number": 157,
+    "name": "Home Workshop",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Home-Workshop-(157)",
+    "said_by": [
+     "apl-153"
+    ],
+    "text": [
+     "Used properly, it can help to create Necklace of Community Projects (45), The Family (75), Self-Governing Workshops and Offices (80), Small Services Without Red Tape (81), Flexible Office Space (146), Teenager's Cottage (154), Old Age Cottage (155), Home Workshop (157): in general it makes any building flexible, useful in a greater variety of circumstances."
+    ],
+    "places": [
+     {
+      "film": "4fEeh-8OFT8",
+      "title": "An artist couple’s narrow Tokyo home",
+      "features": [
+       "artist-practice"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-26",
+    "number": 26,
+    "name": "Life Cycle",
+    "band": "towns",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Life-Cycle-(26)",
+    "said_by": [
+     "apl-26"
+    ],
+    "text": [
+     "Other specific patterns which especially support the seven ages of man and the ceremonies of transition are Household Mix (35), Old People Everywhere (40), Work Community (41), Local Town Hall (44), Children in the City (57), Birth Places (65), Grave Sites (70), The Family (75), Your Own Home (79), Master and Apprentices (83), Teenage Society (84), Shopfront Schools (85), Children's Home (86), Rooms to Rent (153), Teenager's Cottage (154), Old Age Cottage (155), Settled Work (156), Marriage Bed (187)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-45",
+    "number": 45,
+    "name": "Necklace of Community Projects",
+    "band": "towns",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Necklace-of-Community-Projects-(45)",
+    "said_by": [
+     "apl-153"
+    ],
+    "text": [
+     "Used properly, it can help to create Necklace of Community Projects (45), The Family (75), Self-Governing Workshops and Offices (80), Small Services Without Red Tape (81), Flexible Office Space (146), Teenager's Cottage (154), Old Age Cottage (155), Home Workshop (157): in general it makes any building flexible, useful in a greater variety of circumstances."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-75",
+    "number": 75,
+    "name": "The Family",
+    "band": "towns",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/The-Family-(75)",
+    "said_by": [
+     "apl-153"
+    ],
+    "text": [
+     "Used properly, it can help to create Necklace of Community Projects (45), The Family (75), Self-Governing Workshops and Offices (80), Small Services Without Red Tape (81), Flexible Office Space (146), Teenager's Cottage (154), Old Age Cottage (155), Home Workshop (157): in general it makes any building flexible, useful in a greater variety of circumstances."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-80",
+    "number": 80,
+    "name": "Self-Governing Workshops and Offices",
+    "band": "towns",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Self-Governing-Workshops-and-Offices-(80)",
+    "said_by": [
+     "apl-153"
+    ],
+    "text": [
+     "Used properly, it can help to create Necklace of Community Projects (45), The Family (75), Self-Governing Workshops and Offices (80), Small Services Without Red Tape (81), Flexible Office Space (146), Teenager's Cottage (154), Old Age Cottage (155), Home Workshop (157): in general it makes any building flexible, useful in a greater variety of circumstances."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-81",
+    "number": 81,
+    "name": "Small Services Without Red Tape",
+    "band": "towns",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Small-Services-Without-Red-Tape-(81)",
+    "said_by": [
+     "apl-153"
+    ],
+    "text": [
+     "Used properly, it can help to create Necklace of Community Projects (45), The Family (75), Self-Governing Workshops and Offices (80), Small Services Without Red Tape (81), Flexible Office Space (146), Teenager's Cottage (154), Old Age Cottage (155), Home Workshop (157): in general it makes any building flexible, useful in a greater variety of circumstances."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-146",
+    "number": 146,
+    "name": "Flexible Office Space",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Flexible-Office-Space-(146)",
+    "said_by": [
+     "apl-153"
+    ],
+    "text": [
+     "Used properly, it can help to create Necklace of Community Projects (45), The Family (75), Self-Governing Workshops and Offices (80), Small Services Without Red Tape (81), Flexible Office Space (146), Teenager's Cottage (154), Old Age Cottage (155), Home Workshop (157): in general it makes any building flexible, useful in a greater variety of circumstances."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-154",
+    "number": 154,
+    "name": "Teenager's Cottage",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Teenager's-Cottage-(154)",
+    "said_by": [
+     "apl-153",
+     "apl-154"
+    ],
+    "text": [
+     "Used properly, it can help to create Necklace of Community Projects (45), The Family (75), Self-Governing Workshops and Offices (80), Small Services Without Red Tape (81), Flexible Office Space (146), Teenager's Cottage (154), Old Age Cottage (155), Home Workshop (157): in general it makes any building flexible, useful in a greater variety of circumstances.",
+     "Make it a place that can eventually become a guest room, room to rent, workshop, and so on - Rooms to Rent (153), Home Workshop (157)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-155",
+    "number": 155,
+    "name": "Old Age Cottage",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Old-Age-Cottage-(155)",
+    "said_by": [
+     "apl-153"
+    ],
+    "text": [
+     "Used properly, it can help to create Necklace of Community Projects (45), The Family (75), Self-Governing Workshops and Offices (80), Small Services Without Red Tape (81), Flexible Office Space (146), Teenager's Cottage (154), Old Age Cottage (155), Home Workshop (157): in general it makes any building flexible, useful in a greater variety of circumstances."
+    ],
+    "places": [],
+    "both_here": []
+   }
+  ],
+  "below": [
+   {
+    "id": "apl-112",
+    "number": 112,
+    "name": "Entrance Transition",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Entrance-Transition-(112)",
+    "said_by": [
+     "apl-153"
+    ],
+    "text": [
+     "give the private entrance an Entrance Transition (112), and if the space is on an upper floor, give it direct access to the street by means of Open Stairs (158)."
+    ],
+    "places": [
+     {
+      "film": "QHpo46tawBs",
+      "title": "Milagro Cohousing, Tucson",
+      "features": [
+       "beth-deep-porch"
+      ]
+     },
+     {
+      "film": "hiSjH9bk6bI",
+      "title": "Sara and Jérémie’s Panjab houseboat",
+      "features": [
+       "gangway"
+      ]
+     },
+     {
+      "film": "4fEeh-8OFT8",
+      "title": "An artist couple’s narrow Tokyo home",
+      "features": [
+       "gatehouse-building",
+       "courtyard-planting"
+      ]
+     },
+     {
+      "film": "RNbPNnAx9xE",
+      "title": "Steve Mallinger’s timber pavilion home",
+      "features": [
+       "pivot-entry"
+      ]
+     }
+    ],
+    "both_here": [
+     {
+      "film": "hiSjH9bk6bI",
+      "title": "Sara and Jérémie’s Panjab houseboat"
+     }
+    ]
+   },
+   {
+    "id": "apl-157",
+    "number": 157,
+    "name": "Home Workshop",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Home-Workshop-(157)",
+    "said_by": [
+     "apl-153"
+    ],
+    "text": [
+     "Place the rooms to rent in such a way that they can double as a Teenager's Cottage (154), or an Old Age Cottage (155), or a Home Workshop (157);"
+    ],
+    "places": [
+     {
+      "film": "4fEeh-8OFT8",
+      "title": "An artist couple’s narrow Tokyo home",
+      "features": [
+       "artist-practice"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-154",
+    "number": 154,
+    "name": "Teenager's Cottage",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Teenager's-Cottage-(154)",
+    "said_by": [
+     "apl-153",
+     "apl-154"
+    ],
+    "text": [
+     "Place the rooms to rent in such a way that they can double as a Teenager's Cottage (154), or an Old Age Cottage (155), or a Home Workshop (157);",
+     "If possible, these rooms should be attached but separate, and made to help create the possibility of later being Rooms to Rent (153)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-155",
+    "number": 155,
+    "name": "Old Age Cottage",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Old-Age-Cottage-(155)",
+    "said_by": [
+     "apl-153",
+     "apl-155"
+    ],
+    "text": [
+     "Place the rooms to rent in such a way that they can double as a Teenager's Cottage (154), or an Old Age Cottage (155), or a Home Workshop (157);",
+     "Like Rooms to Rent (153) and Teenager's Cottage (154), this cottage can be rented out or used for other purposes in time of trouble."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-158",
+    "number": 158,
+    "name": "Open Stairs",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Open-Stairs-(158)",
+    "said_by": [
+     "apl-153",
+     "apl-158"
+    ],
+    "text": [
+     "give the private entrance an Entrance Transition (112), and if the space is on an upper floor, give it direct access to the street by means of Open Stairs (158).",
+     "most of the last patterns - Rooms to Rent (153), Teenager's Cottage (154), Settled Work (156), Home Workshop (157) - can be upstairs, provided that they have direct connections to the street."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-159",
+    "number": 159,
+    "name": "Light on Two Sides of Every Room",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Light-on-Two-Sides-of-Every-Room-(159)",
+    "said_by": [
+     "apl-153"
+    ],
+    "text": [
+     "And give the rooms themselves Light on Two Sides of Every Room (159) and The Shape of Indoor Space (191) ..."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-191",
+    "number": 191,
+    "name": "The Shape of Indoor Space",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/The-Shape-of-Indoor-Space-(191)",
+    "said_by": [
+     "apl-153"
+    ],
+    "text": [
+     "And give the rooms themselves Light on Two Sides of Every Room (159) and The Shape of Indoor Space (191) ..."
+    ],
+    "places": [],
+    "both_here": []
+   }
+  ]
+ },
+ "terms": null,
+ "term_group": null,
+ "aliases_from_vocabulary": [],
+ "computed": {
+  "built": "2026-12-17T13:49:59",
+  "instance_hash": "461ee5abc07fc90f",
+  "counts": {
+   "instances": 1,
+   "places": 1,
+   "climate_classes": 1,
+   "climates": [
+    "Cfb"
+   ],
+   "places_without_climate": 0,
+   "cost_stated_for_instance": 0,
+   "running_cost_stated": 0,
+   "place_build_cost_stated": 0,
+   "claims": 4,
+   "claims_with_kind": 0,
+   "instances_with_no_claim": 0,
+   "seen_and_said": 1,
+   "seen_only": 0,
+   "said_only": 0,
+   "not_current": 0,
+   "follows": 1,
+   "departs": 0
+  },
+  "places": [
+   {
+    "film": "hiSjH9bk6bI",
+    "title": "Sara and Jérémie’s Panjab houseboat",
+    "where": "Paris, France",
+    "country": "France",
+    "film_year": "2022",
+    "channel": "Kirsten Dirksen",
+    "derived": {
+     "climate": {
+      "koppen": "Cfb",
+      "name": "temperate oceanic"
+     },
+     "rain_mm": 641,
+     "zone": "8b",
+     "elevation_m": 32,
+     "from": "Paris, Ile-de-France, Metropolitan France, France",
+     "note": "Derived from the location the film discloses, not stated by the film."
+    },
+    "figures": {},
+    "claims_total": 47,
+    "claims_with_kind": 0,
+    "link": "?property=hiSjH9bk6bI"
+   }
+  ],
+  "instances": [
+   {
+    "id": "hiSjH9bk6bI/independent-studio",
+    "film": "hiSjH9bk6bI",
+    "feature": "independent-studio",
+    "title": "Self-contained guest studio aboard Panjab",
+    "place_title": "Independent studio living and kitchen area",
+    "part_of": null,
+    "phase": "current",
+    "category": "Life",
+    "terms": [
+     "apartment"
+    ],
+    "evidence_status": "visual_and_spoken",
+    "seen_or_said": "seen and said",
+    "description": "A self-contained studio aboard the barge has its own entrance, living area, kitchenette, sleeping space and bathroom. Sara says it could accommodate a family member or friend independently of the main household. She describes the layout as making practical use of every square meter of the boat.",
+    "unknown": "Separate utility metering, tenancy status and the exterior endpoint of its entrance are not established.",
+    "thumbnail": "review/hiSjH9bk6bI/sample-0378.jpg",
+    "moments": {
+     "frames": [
+      1161.0,
+      1213.0,
+      1217.0
+     ],
+     "spoken": [
+      [
+       1142.64,
+       1162
+      ],
+      [
+       1207.6,
+       1220
+      ]
+     ]
+    },
+    "claims": [
+     {
+      "id": "studio-entry",
+      "text": "The studio has an independent entrance.",
+      "by": "Sara",
+      "at": 1152.32,
+      "about": "independent-studio",
+      "scope": "feature",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "reclaimed-door",
+      "text": "The studio door was purchased from another boat.",
+      "by": "Sara",
+      "at": 1169.52,
+      "about": "reclaimed-sealing-door",
+      "scope": "part",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "door-rule",
+      "text": "A sealing marine door is legally required here.",
+      "by": "Sara",
+      "at": 1175.039,
+      "about": "reclaimed-sealing-door",
+      "scope": "part",
+      "topic": "law",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "door-purpose",
+      "text": "The marine door seals against water entering.",
+      "by": "Sara",
+      "at": 1181.28,
+      "about": "reclaimed-sealing-door",
+      "scope": "part",
+      "text_source": "automatic captions"
+     }
+    ],
+    "figures": [],
+    "kinded": {},
+    "parts_counted": [
+     "studio-kitchen",
+     "studio-sleeping",
+     "reclaimed-sealing-door",
+     "studio-bathroom-fitout",
+     "studio-entry-stair",
+     "studio-washer",
+     "studio-fridge"
+    ],
+    "assignment": {
+     "fit": "strong",
+     "stance": "follows",
+     "basis": [
+      {
+       "claim": {
+        "id": "studio-entry",
+        "text": "The studio has an independent entrance.",
+        "by": "Sara",
+        "at": 1152.32,
+        "about": "independent-studio",
+        "scope": "feature",
+        "text_source": "automatic captions"
+       }
+      }
+     ],
+     "why": "A self-contained studio with its own entrance houses a relative or friend.",
+     "source": "gold-mapping"
+    }
+   }
+  ]
+ },
+ "checks": []
+}

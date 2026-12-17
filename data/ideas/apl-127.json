@@ -1,0 +1,580 @@
+{
+ "id": "apl-127",
+ "kind": "pattern",
+ "title": "Intimacy Gradient",
+ "pattern": {
+  "id": "apl-127",
+  "number": 127,
+  "name": "Intimacy Gradient",
+  "band": "buildings",
+  "section": "Light and Space",
+  "confidence": "high",
+  "page": 610,
+  "problem": "Unless the spaces in a building are arranged in a sequence which corresponds to their degrees of privateness, the visits made by strangers, friends, guests, clients, family, will always be a little awkward.",
+  "solution": "Lay out the spaces of a building so that they create a sequence which begins with the entrance and the most public parts of the building, then leads into the slightly more private areas, and finally to the most private domains.",
+  "url": "https://patternlanguage.cc/Patterns/Intimacy-Gradient-(127)",
+  "attribution": "Christopher Alexander, Sara Ishikawa, Murray Silverstein et al., A Pattern Language: Towns, Buildings, Construction (Oxford University Press, 1977); text via patternlanguage.cc, under its LICENSE",
+  "licence": "non-commercial, attribution",
+  "gloss": null,
+  "cite": "Christopher Alexander, Sara Ishikawa, Murray Silverstein et al., A Pattern Language: Towns, Buildings, Construction (Oxford University Press, 1977)",
+  "via": "https://patternlanguage.cc",
+  "licence_url": "https://patternlanguage.cc/LICENSE",
+  "orientation": false
+ },
+ "neighbours": {
+  "above": [
+   {
+    "id": "apl-112",
+    "number": 112,
+    "name": "Entrance Transition",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Entrance-Transition-(112)",
+    "said_by": [
+     "apl-112"
+    ],
+    "text": [
+     "The transition runs right up to the front door, up to the Entrance Room (130), and marks the beginning of the Intimacy Gradient (127) ..."
+    ],
+    "places": [
+     {
+      "film": "QHpo46tawBs",
+      "title": "Milagro Cohousing, Tucson",
+      "features": [
+       "beth-deep-porch"
+      ]
+     },
+     {
+      "film": "hiSjH9bk6bI",
+      "title": "Sara and Jérémie’s Panjab houseboat",
+      "features": [
+       "gangway"
+      ]
+     },
+     {
+      "film": "4fEeh-8OFT8",
+      "title": "An artist couple’s narrow Tokyo home",
+      "features": [
+       "gatehouse-building",
+       "courtyard-planting"
+      ]
+     },
+     {
+      "film": "RNbPNnAx9xE",
+      "title": "Steve Mallinger’s timber pavilion home",
+      "features": [
+       "pivot-entry"
+      ]
+     }
+    ],
+    "both_here": [
+     {
+      "film": "RNbPNnAx9xE",
+      "title": "Steve Mallinger’s timber pavilion home"
+     }
+    ]
+   },
+   {
+    "id": "apl-96",
+    "number": 96,
+    "name": "Number of Stories",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Number-of-Stories-(96)",
+    "said_by": [
+     "apl-127"
+    ],
+    "text": [
+     "if you know roughly where you intend to place the building wings - Wings of Light (107), and how many stories they will have - Number of Stories (96), and where the Main Entrance (110) is, it is time to work out the rough disposition of the major areas on every floor."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-107",
+    "number": 107,
+    "name": "Wings of Light",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Wings-of-Light-(107)",
+    "said_by": [
+     "apl-127"
+    ],
+    "text": [
+     "if you know roughly where you intend to place the building wings - Wings of Light (107), and how many stories they will have - Number of Stories (96), and where the Main Entrance (110) is, it is time to work out the rough disposition of the major areas on every floor."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-109",
+    "number": 109,
+    "name": "Long Thin House",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Long-Thin-House-(109)",
+    "said_by": [
+     "apl-109"
+    ],
+    "text": [
+     "the long perimeter of the building sets the stage for Intimacy Gradient (127) and for the Cascade of Roofs (116)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-110",
+    "number": 110,
+    "name": "Main Entrance",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Main-Entrance-(110)",
+    "said_by": [
+     "apl-127"
+    ],
+    "text": [
+     "if you know roughly where you intend to place the building wings - Wings of Light (107), and how many stories they will have - Number of Stories (96), and where the Main Entrance (110) is, it is time to work out the rough disposition of the major areas on every floor."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-113",
+    "number": 113,
+    "name": "Car Connection",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Car-Connection-(113)",
+    "said_by": [
+     "apl-113"
+    ],
+    "text": [
+     "Place both kitchen and main common living room just inside the main entrance-Intimacy Gradient (127), Common Areas at the Heart (129);"
+    ],
+    "places": [],
+    "both_here": []
+   }
+  ],
+  "below": [
+   {
+    "id": "apl-128",
+    "number": 128,
+    "name": "Indoor Sunlight",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Indoor-Sunlight-(128)",
+    "said_by": [
+     "apl-128"
+    ],
+    "text": [
+     "From Intimacy Gradient (127), You have some idea of the overall distribution of public and private rooms within the building."
+    ],
+    "places": [
+     {
+      "film": "swrez2ZA0cc",
+      "title": "Morris homestead",
+      "features": [
+       "south-glazing",
+       "earth-home"
+      ]
+     },
+     {
+      "film": "aucsiGWbEyU",
+      "title": "Mathieu Munsch's earth-and-straw house",
+      "features": [
+       "solar-shading"
+      ]
+     },
+     {
+      "film": "QHpo46tawBs",
+      "title": "Milagro Cohousing, Tucson",
+      "features": [
+       "beth-passive-solar"
+      ]
+     },
+     {
+      "film": "efI77fzBgvg",
+      "title": "Greater World’s Earthship community",
+      "features": [
+       "duke-solar-glazing"
+      ]
+     },
+     {
+      "film": "koKg8Hgz-mE",
+      "title": "Michel and Gaelle’s split-level Paris apartment",
+      "features": [
+       "daylight"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-141",
+    "number": 141,
+    "name": "A Room of One's Own",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/A-Room-of-One's-Own-(141)",
+    "said_by": [
+     "apl-127",
+     "apl-141"
+    ],
+    "text": [
+     "In private houses make the Entrance Room (130) the most formal and public place and arrange the most private areas so that each person has a room of his own, where he can retire to be alone - A Room of One's Own (141).",
+     "the Intimacy Gradient (127) makes it clear that every house needs rooms where individuals can be alone."
+    ],
+    "places": [
+     {
+      "film": "4fEeh-8OFT8",
+      "title": "An artist couple’s narrow Tokyo home",
+      "features": [
+       "study-library"
+      ]
+     },
+     {
+      "film": "P1HCZA-BW9I",
+      "title": "A family’s Eaglemont brick home",
+      "features": [
+       "family-brief"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-144",
+    "number": 144,
+    "name": "Bathing Room",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Bathing-Room-(144)",
+    "said_by": [
+     "apl-127",
+     "apl-144"
+    ],
+    "text": [
+     "Place bathing rooms and toilets half-way between the common areas and the private ones, so that people can reach them comfortably from both - Bathing Room (144);",
+     "It does it by changing the present character of bathing rooms completely: And its position is so clear, and so essential, that it will probably help to form the sleeping areas and public areas given by larger patterns: Intimacy Gradient (127), Common Areas at the Heart (129), Couple's Realm (136), Children's Realm (137), Sleeping to the East (138), Bed Cluster (143)."
+    ],
+    "places": [
+     {
+      "film": "4fEeh-8OFT8",
+      "title": "An artist couple’s narrow Tokyo home",
+      "features": [
+       "bathroom-suite"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-129",
+    "number": 129,
+    "name": "Common Areas at the Heart",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Common-Areas-at-the-Heart-(129)",
+    "said_by": [
+     "apl-127",
+     "apl-129"
+    ],
+    "text": [
+     "At the same time that common areas are to the front, make sure that they are also at the heart and soul of the activity, and that all paths between more private rooms pass tangent to the common ones - Common Areas at the Heart (129).",
+     "along the Intimacy Gradient (127), in every building and in every social group within the building, it is necessary to place the common areas."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-130",
+    "number": 130,
+    "name": "Entrance Room",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Entrance-Room-(130)",
+    "said_by": [
+     "apl-127"
+    ],
+    "text": [
+     "In private houses make the Entrance Room (130) the most formal and public place and arrange the most private areas so that each person has a room of his own, where he can retire to be alone - A Room of One's Own (141)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-131",
+    "number": 131,
+    "name": "The Flow Through Rooms",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/The-Flow-Through-Rooms-(131)",
+    "said_by": [
+     "apl-131"
+    ],
+    "text": [
+     "next to the gradient of spaces created by Intimacy Gradient (127) and Common Areas at the Heart (129), the way that rooms connect to one another will play the largest role in governing the character of indoor space."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-136",
+    "number": 136,
+    "name": "Couple's Realm",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Couple's-Realm-(136)",
+    "said_by": [
+     "apl-136"
+    ],
+    "text": [
+     "It also ties in to a particular position on the Intimacy Gradient (127), and can be used to help generate that gradient, if it doesn't exist already."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-138",
+    "number": 138,
+    "name": "Sleeping to the East",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Sleeping-to-the-East-(138)",
+    "said_by": [
+     "apl-138"
+    ],
+    "text": [
+     "at the back of the Intimacy Gradient (127), the position of the Couple's Realm (136) and Children's Realm (137), give some idea of where bedrooms will be."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-142",
+    "number": 142,
+    "name": "Sequence of Sitting Spaces",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Sequence-of-Sitting-Spaces-(142)",
+    "said_by": [
+     "apl-127",
+     "apl-142"
+    ],
+    "text": [
+     "and place sitting areas at all the different degrees of intimacy, and shape them according to their position in the gradient - Sequence of Sitting Spaces (142).",
+     "at various points along the Intimacy Gradient (127) of a house, or office, or a public building, there is a need for sitting space."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-146",
+    "number": 146,
+    "name": "Flexible Office Space",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Flexible-Office-Space-(146)",
+    "said_by": [
+     "apl-146"
+    ],
+    "text": [
+     "Once again, as in a house, the most basic layout of all is given by Intimacy Gradient (127) and Common Areas at the Heart (129)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-149",
+    "number": 149,
+    "name": "Reception Welcomes You",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Reception-Welcomes-You-(149)",
+    "said_by": [
+     "apl-127"
+    ],
+    "text": [
+     "In offices put Reception Welcomes You (149) at the front of the gradient and Half-Private Office (152) at the back ..."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-152",
+    "number": 152,
+    "name": "Half-Private Office",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Half-Private-Office-(152)",
+    "said_by": [
+     "apl-127",
+     "apl-152"
+    ],
+    "text": [
+     "In offices put Reception Welcomes You (149) at the front of the gradient and Half-Private Office (152) at the back ...",
+     "within the overall arrangement of group space and individual working space provided by Intimacy Gradient (127), Flexible Office Space (146), and Small Work Groups (148), this pattern shapes the individual rooms and offices."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-185",
+    "number": 185,
+    "name": "Sitting Circle",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Sitting-Circle-(185)",
+    "said_by": [
+     "apl-185"
+    ],
+    "text": [
+     "according to the Sequence of Sitting Spaces (142), there will be a variety of different kinds of sitting space throughout an office building or a house or workshop - some formal, some informal, some large, some small, laid out in part according to the Intimacy Gradient (127)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-233",
+    "number": 233,
+    "name": "Floor Surface",
+    "band": "construction",
+    "generic": true,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Floor-Surface-(233)",
+    "said_by": [
+     "apl-233"
+    ],
+    "text": [
+     "When properly made, the floor surfaces will also help intensify the gradient of intimacy in the building Intimacy Gradient (127)."
+    ],
+    "places": [],
+    "both_here": []
+   }
+  ]
+ },
+ "terms": null,
+ "term_group": null,
+ "aliases_from_vocabulary": [],
+ "computed": {
+  "built": "2026-12-17T13:49:59",
+  "instance_hash": "dbcdb9e407c71de9",
+  "counts": {
+   "instances": 1,
+   "places": 1,
+   "climate_classes": 1,
+   "climates": [
+    "Cfa"
+   ],
+   "places_without_climate": 0,
+   "cost_stated_for_instance": 0,
+   "running_cost_stated": 0,
+   "place_build_cost_stated": 0,
+   "claims": 0,
+   "claims_with_kind": 0,
+   "instances_with_no_claim": 1,
+   "seen_and_said": 1,
+   "seen_only": 0,
+   "said_only": 0,
+   "not_current": 0,
+   "follows": 1,
+   "departs": 0
+  },
+  "places": [
+   {
+    "film": "RNbPNnAx9xE",
+    "title": "Steve Mallinger’s timber pavilion home",
+    "where": "New South Wales, Australia",
+    "country": "Australia",
+    "film_year": "2026",
+    "channel": "The Local Project",
+    "derived": {
+     "climate": {
+      "koppen": "Cfa",
+      "name": "humid subtropical"
+     },
+     "rain_mm": 1125,
+     "zone": "10a",
+     "elevation_m": 148,
+     "from": "Middle Dural, Sydney, New South Wales, Australia",
+     "note": "Derived from the location the film discloses, not stated by the film."
+    },
+    "figures": {},
+    "claims_total": 42,
+    "claims_with_kind": 42,
+    "link": "?property=RNbPNnAx9xE"
+   }
+  ],
+  "instances": [
+   {
+    "id": "RNbPNnAx9xE/main-living-dining",
+    "film": "RNbPNnAx9xE",
+    "feature": "main-living-dining",
+    "title": "Open living and dining beneath timber portals",
+    "place_title": "Main living, dining and black kitchen",
+    "part_of": {
+     "id": "pavilion-house",
+     "title": "Linked barn-form timber house"
+    },
+    "phase": "current",
+    "category": "Life",
+    "terms": [],
+    "evidence_status": "visual_and_spoken",
+    "seen_or_said": "seen and said",
+    "description": "Living, dining and the kitchen share a tall, open pavilion connected to the covered outdoor living area. Andrew Donaldson planned these shared spaces for entertaining large groups, with smaller, more private places elsewhere for retreating and relaxing.",
+    "unknown": "Household occupancy and the number of guests the room accommodates are not given.",
+    "thumbnail": "review/RNbPNnAx9xE/sample-0048.jpg",
+    "moments": {
+     "frames": [
+      34.0,
+      181.5,
+      362.0
+     ],
+     "spoken": [
+      [
+       255.68,
+       269.04
+      ]
+     ]
+    },
+    "claims": [],
+    "figures": [],
+    "kinded": {},
+    "parts_counted": [],
+    "assignment": {
+     "fit": "strong",
+     "stance": "follows",
+     "basis": [
+      {
+       "at": 256,
+       "end": 269,
+       "words": "The way we thought about the journey from these open shared spaces into the more private nooks was just about those different modes of kind of living from entertaining with really large groups which the external living area that just adjoins to us here. Then there's also moments where you just want to relax. They'll"
+      }
+     ],
+     "why": "The architect describes a journey from open shared spaces for large groups to more private nooks for relaxing.",
+     "source": "gold-mapping"
+    }
+   }
+  ]
+ },
+ "checks": []
+}

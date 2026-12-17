@@ -1,0 +1,843 @@
+{
+ "id": "apl-140",
+ "kind": "pattern",
+ "title": "Private Terrace on the Street",
+ "pattern": {
+  "id": "apl-140",
+  "number": 140,
+  "name": "Private Terrace on the Street",
+  "band": "buildings",
+  "section": "Private Rooms",
+  "confidence": "high",
+  "page": 664,
+  "problem": "The relationship of a house to a street is often confused: either the house opens entirely to the street and there is no privacy; or the house turns its back on the street, and communion with street life is lost.",
+  "solution": "Let the common rooms open onto a wide terrace of a porch which looks into the street. Raise the terrace slightly above street level and protect it with a low wall, which you can see over if you sit near it, but which prevents people on the street from looking into the common rooms.",
+  "url": "https://patternlanguage.cc/Patterns/Private-Terrace-on-the-Street-(140)",
+  "attribution": "Christopher Alexander, Sara Ishikawa, Murray Silverstein et al., A Pattern Language: Towns, Buildings, Construction (Oxford University Press, 1977); text via patternlanguage.cc, under its LICENSE",
+  "licence": "non-commercial, attribution",
+  "gloss": null,
+  "cite": "Christopher Alexander, Sara Ishikawa, Murray Silverstein et al., A Pattern Language: Towns, Buildings, Construction (Oxford University Press, 1977)",
+  "via": "https://patternlanguage.cc",
+  "licence_url": "https://patternlanguage.cc/LICENSE",
+  "orientation": false
+ },
+ "neighbours": {
+  "above": [
+   {
+    "id": "apl-118",
+    "number": 118,
+    "name": "Roof Garden",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Roof-Garden-(118)",
+    "said_by": [
+     "apl-118"
+    ],
+    "text": [
+     "Some roof gardens may be like balconies or galleries or terraces - Private Terrace on the Street (140), Gallery Surround (166), Six-Foot Balcony (167)."
+    ],
+    "places": [
+     {
+      "film": "30ghnDOFbNQ",
+      "title": "Marie and Charles’s greenhouse-enclosed summer house",
+      "features": [
+       "roof-terrace"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-168",
+    "number": 168,
+    "name": "Connection to the Earth",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Connection-to-the-Earth-(168)",
+    "said_by": [
+     "apl-168"
+    ],
+    "text": [
+     "Use the connection to the earth to form the ground for outdoor rooms, and entrances, and terraces - Entrance Room (130), Private Terrace on the Street (140), Outdoor Room (163), Terraced Slope (169);"
+    ],
+    "places": [
+     {
+      "film": "4fEeh-8OFT8",
+      "title": "An artist couple’s narrow Tokyo home",
+      "features": [
+       "bathroom-suite",
+       "low-bedroom"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-173",
+    "number": 173,
+    "name": "Garden Wall",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Garden-Wall-(173)",
+    "said_by": [
+     "apl-173"
+    ],
+    "text": [
+     "but pierce it with balustrades and windows to make connections between garden and street, or garden and garden - Private Terrace on the Street (140), Trellised Walk (174), Half-Open Wall (193), and above all, give it openings to make views into other larger and more distant spaces - Hierarchy of Open Space (114), Zen View (134) ..."
+    ],
+    "places": [
+     {
+      "film": "QHpo46tawBs",
+      "title": "Milagro Cohousing, Tucson",
+      "features": [
+       "ocotillo-fence"
+      ]
+     }
+    ],
+    "both_here": [
+     {
+      "film": "QHpo46tawBs",
+      "title": "Milagro Cohousing, Tucson"
+     }
+    ]
+   },
+   {
+    "id": "apl-51",
+    "number": 51,
+    "name": "Green Streets",
+    "band": "towns",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Green-Streets-(51)",
+    "said_by": [
+     "apl-140"
+    ],
+    "text": [
+     "This pattern helps to create the Half-Hidden Garden (111) and gives life to the street - Green Streets (51) or Pedestrian Street (100)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-100",
+    "number": 100,
+    "name": "Pedestrian Street",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Pedestrian-Street-(100)",
+    "said_by": [
+     "apl-100",
+     "apl-140"
+    ],
+    "text": [
+     "give people indoor and outdoor spaces which look on the street - Private Terrace on the Street (140), Street Windows (164), Opening to the Street (165), Gallery Surround (166), Six-Foot Balcony (167);",
+     "This pattern helps to create the Half-Hidden Garden (111) and gives life to the street - Green Streets (51) or Pedestrian Street (100)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-111",
+    "number": 111,
+    "name": "Half-Hidden Garden",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Half-Hidden-Garden-(111)",
+    "said_by": [
+     "apl-111",
+     "apl-140"
+    ],
+    "text": [
+     "Half-hidden gardens may be Courtyards Which Live (115), Roof Garden (118), or a Private Terrace on the Street (140) ...",
+     "This pattern helps to create the Half-Hidden Garden (111) and gives life to the street - Green Streets (51) or Pedestrian Street (100)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-114",
+    "number": 114,
+    "name": "Hierarchy of Open Space",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Hierarchy-of-Open-Space-(114)",
+    "said_by": [
+     "apl-114"
+    ],
+    "text": [
+     "gardens open to local roads - Private Terrace on the Street (140), Looped Local Roads (49), roads open to fields - Green Streets (51), Accessible Green (60);"
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-122",
+    "number": 122,
+    "name": "Building Fronts",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Building-Fronts-(122)",
+    "said_by": [
+     "apl-122"
+    ],
+    "text": [
+     "If some outdoor space is needed at the front of the building, make it part of the street life by making it a Private Terrace on the Street (140) or Gallery Surround (166);"
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-123",
+    "number": 123,
+    "name": "Pedestrian Density",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Pedestrian-Density-(123)",
+    "said_by": [
+     "apl-123"
+    ],
+    "text": [
+     "Embellish the density and feeling of life with areas at the edge which are especially crowded - Street Cafe (88), Activity Pockets (124), Stair Seats (125), Private Terrace on the Street (140), Building Edge (160), Street Windows (164), Opening to the Street (165), Gallery Surround (166)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-129",
+    "number": 129,
+    "name": "Common Areas at the Heart",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Common-Areas-at-the-Heart-(129)",
+    "said_by": [
+     "apl-140"
+    ],
+    "text": [
+     "among the common areas and sitting spaces - Common Areas at the Heart (129), Sequence of Sitting Spaces (142) - there is a need for one, at least, which puts the people in the house in touch with the world of the street outside the house."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-142",
+    "number": 142,
+    "name": "Sequence of Sitting Spaces",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Sequence-of-Sitting-Spaces-(142)",
+    "said_by": [
+     "apl-140",
+     "apl-142"
+    ],
+    "text": [
+     "among the common areas and sitting spaces - Common Areas at the Heart (129), Sequence of Sitting Spaces (142) - there is a need for one, at least, which puts the people in the house in touch with the world of the street outside the house.",
+     "put the intermediate spaces also in the Common Areas at the Heart (129), in Flexible Office Space (146), in a A Place to Wait (150), and on the Private Terrace on the Street (140) ;"
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-155",
+    "number": 155,
+    "name": "Old Age Cottage",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Old-Age-Cottage-(155)",
+    "said_by": [
+     "apl-155"
+    ],
+    "text": [
+     "Perhaps the most important part of an old age cottage is the front porch and front door bench outside the door, right on the street - Private Terrace on the Street (140), Front Door Bench (242);"
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-156",
+    "number": 156,
+    "name": "Settled Work",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Settled-Work-(156)",
+    "said_by": [
+     "apl-156"
+    ],
+    "text": [
+     "Arrange the workshop, physically, along the lines defined by Home Workshop (157), and make the workshop open to the street, a part of local street life - Private Terrace on the Street (140), Opening to the Street (165) ..."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-161",
+    "number": 161,
+    "name": "Sunny Place",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Sunny-Place-(161)",
+    "said_by": [
+     "apl-161"
+    ],
+    "text": [
+     "Make the place itself as much as possible like a room - Private Terrace on the Street (140), Outdoor Room (163);"
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-166",
+    "number": 166,
+    "name": "Gallery Surround",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Gallery-Surround-(166)",
+    "said_by": [
+     "apl-166"
+    ],
+    "text": [
+     "These places should be an integral part of the building territory, and contain seats, tables, furniture, places to stand and talk, places to work outside - all in the public view - Private Terrace on the Street (140), Outdoor Room (163);"
+    ],
+    "places": [],
+    "both_here": []
+   }
+  ],
+  "below": [
+   {
+    "id": "apl-163",
+    "number": 163,
+    "name": "Outdoor Room",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Outdoor-Room-(163)",
+    "said_by": [
+     "apl-140",
+     "apl-163"
+    ],
+    "text": [
+     "In any case, surround the terrace with enough things to give it at least the partial feeling of a room - Outdoor Room (163) ...",
+     "This kind of outdoor room also helps to form a part of any Public Outdoor Room (69), Half-Hidden Garden (111), Private Terrace on the Street (140), or Sunny Place (161)."
+    ],
+    "places": [
+     {
+      "film": "LZ6u1AXCefQ",
+      "title": "Jason & Sunni’s cordwood home",
+      "features": [
+       "screened-porch"
+      ]
+     },
+     {
+      "film": "QHpo46tawBs",
+      "title": "Milagro Cohousing, Tucson",
+      "features": [
+       "porch-lattice"
+      ]
+     },
+     {
+      "film": "hiSjH9bk6bI",
+      "title": "Sara and Jérémie’s Panjab houseboat",
+      "features": [
+       "outdoor-living"
+      ]
+     },
+     {
+      "film": "RNbPNnAx9xE",
+      "title": "Steve Mallinger’s timber pavilion home",
+      "features": [
+       "outdoor-entertaining"
+      ]
+     },
+     {
+      "film": "OQbOrk0_3x4",
+      "title": "Matt and Cristina’s rainforest home",
+      "features": [
+       "outdoor-cooking"
+      ]
+     }
+    ],
+    "both_here": [
+     {
+      "film": "QHpo46tawBs",
+      "title": "Milagro Cohousing, Tucson"
+     }
+    ]
+   },
+   {
+    "id": "apl-168",
+    "number": 168,
+    "name": "Connection to the Earth",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Connection-to-the-Earth-(168)",
+    "said_by": [
+     "apl-168"
+    ],
+    "text": [
+     "this pattern helps to create the Building Edge (160) and its Arcades (119), Private Terrace on the Street (140), the Gallery Surround (166), and Six-Foot Balcony (167), by specifying the way the floor of the building reaches out into the land and gardens round about it."
+    ],
+    "places": [
+     {
+      "film": "4fEeh-8OFT8",
+      "title": "An artist couple’s narrow Tokyo home",
+      "features": [
+       "bathroom-suite",
+       "low-bedroom"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-173",
+    "number": 173,
+    "name": "Garden Wall",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Garden-Wall-(173)",
+    "said_by": [
+     "apl-140",
+     "apl-173"
+    ],
+    "text": [
+     "in other cases, where you want more privacy, you can build a full garden wall, with openings in it, almost like windows, which make the connection with the street - Garden Wall (173), Half-Open Wall (193).",
+     "in private houses, both the Half-Hidden Garden (111) and the Private Terrace on the Street (140) require walls."
+    ],
+    "places": [
+     {
+      "film": "QHpo46tawBs",
+      "title": "Milagro Cohousing, Tucson",
+      "features": [
+       "ocotillo-fence"
+      ]
+     }
+    ],
+    "both_here": [
+     {
+      "film": "QHpo46tawBs",
+      "title": "Milagro Cohousing, Tucson"
+     }
+    ]
+   },
+   {
+    "id": "apl-193",
+    "number": 193,
+    "name": "Half-Open Wall",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Half-Open-Wall-(193)",
+    "said_by": [
+     "apl-140"
+    ],
+    "text": [
+     "in other cases, where you want more privacy, you can build a full garden wall, with openings in it, almost like windows, which make the connection with the street - Garden Wall (173), Half-Open Wall (193)."
+    ],
+    "places": [
+     {
+      "film": "OQbOrk0_3x4",
+      "title": "Matt and Cristina’s rainforest home",
+      "features": [
+       "art-partition"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-130",
+    "number": 130,
+    "name": "Entrance Room",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Entrance-Room-(130)",
+    "said_by": [
+     "apl-130"
+    ],
+    "text": [
+     "This pattern gives the entrances their detailed shape, their shape and body and three dimensions, and helps complete the form begun by Car Connection (113), and the Private Terrace on the Street (140)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-169",
+    "number": 169,
+    "name": "Terraced Slope",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Terraced-Slope-(169)",
+    "said_by": [
+     "apl-140"
+    ],
+    "text": [
+     "If possible, place the terrace in a position which is also congruent with natural contours - Terraced Slope (169)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-241",
+    "number": 241,
+    "name": "Seat Spots",
+    "band": "construction",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Seat-Spots-(241)",
+    "said_by": [
+     "apl-241"
+    ],
+    "text": [
+     "but it is usually best to make the final decisions about them after the building is really there - so that you can make them fit the building and help to tie it into its surroundings - Path Shape (121), Activity Pockets (124), Private Terrace on the Street (140), Building Edge (160), Sunny Place (161), Outdoor Room (163), Connection to the Earth (168), Trellised Walk (174), Garden Seat (176), etc."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-243",
+    "number": 243,
+    "name": "Sitting Wall",
+    "band": "construction",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Sitting-Wall-(243)",
+    "said_by": [
+     "apl-140",
+     "apl-243"
+    ],
+    "text": [
+     "The wall, if low enough, can be a Sitting Wall (243);",
+     "in some fashion you have marked boundaries between gardens and streets, between terraces and gardens, between outdoor rooms and terraces, between play areas and gardens - Green Streets (51), Pedestrian Street (100), Half-Hidden Garden (111), Hierarchy of Open Space (114), Path Shape (121), Activity Pockets (124), Private Terrace on the Street (140), Outdoor Room (163), Opening to the Street (165), Gallery Surround (166), Garden Growing Wild (172)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-244",
+    "number": 244,
+    "name": "Canvas Roofs",
+    "band": "construction",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Canvas-Roofs-(244)",
+    "said_by": [
+     "apl-244"
+    ],
+    "text": [
+     "around every building there are Roof Garden (118), Arcades (119), Private Terrace on the Street (140), Outdoor Room (163), Gallery Surround (166), Trellised Walk (174), and Window Place (180), even Small Parking Lots (103), which all become more subtle and more beautiful with canvas roofs and awnings."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-247",
+    "number": 247,
+    "name": "Paving With Cracks Between the Stones",
+    "band": "construction",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Paving-With-Cracks-Between-the-Stones-(247)",
+    "said_by": [
+     "apl-247"
+    ],
+    "text": [
+     "many patterns call for paths and terraces and places where the outdoor areas around a building feel connected to the earth - Green Streets (51), Path Shape (121), Private Terrace on the Street (140), Outdoor Room (163), Connection to the Earth (168), Terraced Slope (169)."
+    ],
+    "places": [],
+    "both_here": []
+   }
+  ]
+ },
+ "terms": null,
+ "term_group": null,
+ "aliases_from_vocabulary": [],
+ "computed": {
+  "built": "2026-12-17T13:49:59",
+  "instance_hash": "6487ce4ed2658ed3",
+  "counts": {
+   "instances": 1,
+   "places": 1,
+   "climate_classes": 1,
+   "climates": [
+    "BWh"
+   ],
+   "places_without_climate": 0,
+   "cost_stated_for_instance": 0,
+   "running_cost_stated": 0,
+   "place_build_cost_stated": 0,
+   "claims": 4,
+   "claims_with_kind": 4,
+   "instances_with_no_claim": 0,
+   "seen_and_said": 1,
+   "seen_only": 0,
+   "said_only": 0,
+   "not_current": 0,
+   "follows": 1,
+   "departs": 0
+  },
+  "places": [
+   {
+    "film": "QHpo46tawBs",
+    "title": "Milagro Cohousing, Tucson",
+    "where": "Arizona, United States",
+    "country": "United States",
+    "film_year": "2026",
+    "channel": "Kirsten Dirksen",
+    "derived": {
+     "climate": {
+      "koppen": "BWh",
+      "name": "hot desert"
+     },
+     "rain_mm": 318,
+     "zone": "9b",
+     "elevation_m": 722,
+     "from": "Tucson, Pima County, Arizona, United States",
+     "note": "Derived from the location the film discloses, not stated by the film."
+    },
+    "figures": {
+     "count": [
+      {
+       "id": "k-06",
+       "text": "The founders initially considered putting their two houses on a shared piece of land.",
+       "by": "unnamed speaker",
+       "at": 115.96,
+       "about": null,
+       "scope": "place",
+       "kind": "alternative",
+       "kind_group": "why",
+       "quantity": {
+        "value": 2,
+        "unit": "home",
+        "of": "count"
+       },
+       "text_source": "automatic captions"
+      }
+     ],
+     "age": [
+      {
+       "id": "k-11",
+       "text": "A resident reports living here for 23 years.",
+       "by": "unnamed speaker",
+       "at": 177.88,
+       "about": null,
+       "scope": "place",
+       "kind": "time",
+       "kind_group": "relied on",
+       "quantity": {
+        "value": 23,
+        "unit": "year",
+        "of": "age"
+       },
+       "text_source": "automatic captions"
+      },
+      {
+       "id": "k-12",
+       "text": "A resident moved from Wisconsin, having drawn communities as a child and fallen in love with the Sonoran Desert at age five.",
+       "by": "unnamed speaker",
+       "at": 177.88,
+       "about": null,
+       "scope": "place",
+       "kind": "household",
+       "kind_group": "living",
+       "quantity": {
+        "value": 5,
+        "unit": "year",
+        "of": "age"
+       },
+       "text_source": "automatic captions"
+      },
+      {
+       "id": "k-25",
+       "text": "Beth’s family moved here when her daughter was nine years old.",
+       "by": "Beth",
+       "at": 398.24,
+       "about": null,
+       "scope": "place",
+       "kind": "household",
+       "kind_group": "living",
+       "quantity": {
+        "value": 9,
+        "unit": "year",
+        "of": "age"
+       },
+       "text_source": "automatic captions"
+      },
+      {
+       "id": "k-56",
+       "text": "A resident raised her children in the Midwest and moved to Tucson at age 44, later growing to love it.",
+       "by": "unnamed speaker",
+       "at": 841.52,
+       "about": null,
+       "scope": "place",
+       "kind": "household",
+       "kind_group": "living",
+       "quantity": {
+        "value": 44,
+        "unit": "year",
+        "of": "age"
+       },
+       "text_source": "automatic captions"
+      }
+     ],
+     "build time": [
+      {
+       "id": "k-87",
+       "text": "The description says 28 households have spent 28 years building the community.",
+       "by": "Kirsten Dirksen",
+       "at": null,
+       "about": null,
+       "scope": "place",
+       "kind": "time",
+       "kind_group": "relied on",
+       "doubt": "The description’s 28-year account differs from the film’s 1993 starting point; the periods described may be different.",
+       "quantity": {
+        "value": 28,
+        "unit": "year",
+        "of": "build time"
+       }
+      }
+     ]
+    },
+    "claims_total": 104,
+    "claims_with_kind": 102,
+    "link": "?property=QHpo46tawBs"
+   }
+  ],
+  "instances": [
+   {
+    "id": "QHpo46tawBs/facing-porches",
+    "film": "QHpo46tawBs",
+    "feature": "facing-porches",
+    "title": "Front porches facing shared paths and neighbors",
+    "place_title": "Shared paths and planted gathering areas",
+    "part_of": null,
+    "phase": "current",
+    "category": "Community",
+    "terms": [
+     "porch"
+    ],
+    "evidence_status": "visual_and_spoken",
+    "seen_or_said": "seen and said",
+    "description": "Front porches face neighboring homes and shared paths, with kitchens at the front so residents can notice someone passing while doing chores and step out to talk. A resident who has lived here for 23 years describes using the rear porch for privacy and the front porch when she wants company. Beth values the outdoor gathering spaces because meeting neighbors does not require inviting them into her home.",
+    "unknown": "The red-shirt resident’s dwelling is not securely identified, and her rear porch is not shown.",
+    "thumbnail": "review/QHpo46tawBs/sample-0034.jpg",
+    "moments": {
+     "frames": [
+      147.67,
+      305.1,
+      452.5
+     ],
+     "spoken": [
+      [
+       124.72,
+       149.32
+      ],
+      [
+       161.24,
+       175.48
+      ]
+     ]
+    },
+    "claims": [
+     {
+      "id": "k-08",
+      "text": "Facing houses, front porches and front kitchens let residents see neighbors while doing chores and go outside to talk.",
+      "by": "unnamed speaker",
+      "at": 126.479,
+      "about": "facing-porches",
+      "scope": "feature",
+      "kind": "reason",
+      "kind_group": "why",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "k-10",
+      "text": "A resident uses the back porch for privacy and the front porch when wanting to socialize.",
+      "by": "unnamed speaker",
+      "at": 170.2,
+      "about": "facing-porches",
+      "scope": "feature",
+      "kind": "household",
+      "kind_group": "living",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "k-43",
+      "text": "Outdoor gathering spaces mean Beth does not necessarily feel she has to invite people into her home.",
+      "by": "Beth",
+      "at": 649.839,
+      "about": "facing-porches",
+      "scope": "feature",
+      "kind": "household",
+      "kind_group": "living",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "k-44",
+      "text": "Parties and porch pubs start on residents’ porches and spread into the shared gathering area with tables and food.",
+      "by": "unnamed speaker",
+      "at": 663.19,
+      "about": "porch-pubs",
+      "scope": "part",
+      "kind": "household",
+      "kind_group": "living",
+      "text_source": "automatic captions"
+     }
+    ],
+    "figures": [],
+    "kinded": {
+     "living": [
+      "k-10",
+      "k-43",
+      "k-44"
+     ],
+     "why": [
+      "k-08"
+     ]
+    },
+    "parts_counted": [
+     "porch-pubs"
+    ],
+    "assignment": {
+     "fit": "strong",
+     "stance": "follows",
+     "basis": [
+      {
+       "claim": {
+        "id": "k-08",
+        "text": "Facing houses, front porches and front kitchens let residents see neighbors while doing chores and go outside to talk.",
+        "by": "unnamed speaker",
+        "at": 126.479,
+        "about": "facing-porches",
+        "scope": "feature",
+        "kind": "reason",
+        "kind_group": "why",
+        "text_source": "automatic captions"
+       }
+      }
+     ],
+     "why": "Front porches face the path and the neighbours so people can be seen and step out to talk.",
+     "source": "gold-mapping"
+    }
+   }
+  ]
+ },
+ "checks": []
+}

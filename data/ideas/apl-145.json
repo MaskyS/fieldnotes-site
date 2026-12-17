@@ -1,0 +1,477 @@
+{
+ "id": "apl-145",
+ "kind": "pattern",
+ "title": "Bulk Storage",
+ "pattern": {
+  "id": "apl-145",
+  "number": 145,
+  "name": "Bulk Storage",
+  "band": "buildings",
+  "section": "Private Rooms",
+  "confidence": "low",
+  "page": 687,
+  "problem": "In houses and workplaces there is always some need for bulk storage space; a place for things like suitcases, old furniture, old files, boxes—all those things which you are not ready to throw away, and yet not using every day.",
+  "solution": "Do not leave bulk storage till last or forget it. Include a volume for bulk storage in the building—its floor area at least 15 to 20 percent of the whole building area—not less. Place this storage somewhere in the building where it costs less than other rooms—because, of course, it doesn’t need a finish.",
+  "url": "https://patternlanguage.cc/Patterns/Bulk-Storage-(145)",
+  "attribution": "Christopher Alexander, Sara Ishikawa, Murray Silverstein et al., A Pattern Language: Towns, Buildings, Construction (Oxford University Press, 1977); text via patternlanguage.cc, under its LICENSE",
+  "licence": "non-commercial, attribution",
+  "gloss": null,
+  "cite": "Christopher Alexander, Sara Ishikawa, Murray Silverstein et al., A Pattern Language: Towns, Buildings, Construction (Oxford University Press, 1977)",
+  "via": "https://patternlanguage.cc",
+  "licence_url": "https://patternlanguage.cc/LICENSE",
+  "orientation": false
+ },
+ "neighbours": {
+  "above": [
+   {
+    "id": "apl-175",
+    "number": 175,
+    "name": "Greenhouse",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Greenhouse-(175)",
+    "said_by": [
+     "apl-175"
+    ],
+    "text": [
+     "Arrange its interior so that it is surrounded with Waist-High Shelf (201) and plenty of storage space - Bulk Storage (145);"
+    ],
+    "places": [
+     {
+      "film": "aucsiGWbEyU",
+      "title": "Mathieu Munsch's earth-and-straw house",
+      "features": [
+       "sunken-greenhouse"
+      ]
+     },
+     {
+      "film": "efI77fzBgvg",
+      "title": "Greater World’s Earthship community",
+      "features": [
+       "simple-greenhouse-zone",
+       "global-greenhouse-partition",
+       "food-inner-planting"
+      ]
+     },
+     {
+      "film": "30ghnDOFbNQ",
+      "title": "Marie and Charles’s greenhouse-enclosed summer house",
+      "features": [
+       "greenhouse",
+       "greenhouse-crops"
+      ]
+     }
+    ],
+    "both_here": [
+     {
+      "film": "aucsiGWbEyU",
+      "title": "Mathieu Munsch's earth-and-straw house"
+     }
+    ]
+   },
+   {
+    "id": "apl-76",
+    "number": 76,
+    "name": "House for a Small Family",
+    "band": "towns",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/House-for-a-Small-Family-(76)",
+    "said_by": [
+     "apl-145"
+    ],
+    "text": [
+     "this pattern helps to complete any House for a Small Family (76), Self-Governing Workshops and Offices (80), and Individually Owned Shops (87)."
+    ],
+    "places": [
+     {
+      "film": "QHpo46tawBs",
+      "title": "Milagro Cohousing, Tucson",
+      "features": [
+       "beth-compact-home"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-190",
+    "number": 190,
+    "name": "Ceiling Height Variety",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Ceiling-Height-Variety-(190)",
+    "said_by": [
+     "apl-190"
+    ],
+    "text": [
+     "Where ceiling height varies within one story, put storage in the spaces between the different heights - Bulk Storage (145)."
+    ],
+    "places": [
+     {
+      "film": "RNbPNnAx9xE",
+      "title": "Steve Mallinger’s timber pavilion home",
+      "features": [
+       "batten-corridor"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-80",
+    "number": 80,
+    "name": "Self-Governing Workshops and Offices",
+    "band": "towns",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Self-Governing-Workshops-and-Offices-(80)",
+    "said_by": [
+     "apl-145"
+    ],
+    "text": [
+     "this pattern helps to complete any House for a Small Family (76), Self-Governing Workshops and Offices (80), and Individually Owned Shops (87)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-87",
+    "number": 87,
+    "name": "Individually Owned Shops",
+    "band": "towns",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Individually-Owned-Shops-(87)",
+    "said_by": [
+     "apl-145"
+    ],
+    "text": [
+     "this pattern helps to complete any House for a Small Family (76), Self-Governing Workshops and Offices (80), and Individually Owned Shops (87)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-95",
+    "number": 95,
+    "name": "Building Complex",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Building-Complex-(95)",
+    "said_by": [
+     "apl-145"
+    ],
+    "text": [
+     "More generally, it is needed to fill out every Building Complex (95)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-117",
+    "number": 117,
+    "name": "Sheltering Roof",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Sheltering-Roof-(117)",
+    "said_by": [
+     "apl-117"
+    ],
+    "text": [
+     "use the space inside the top of the sloped roof for Bulk Storage (145);"
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-162",
+    "number": 162,
+    "name": "North Face",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/North-Face-(162)",
+    "said_by": [
+     "apl-162"
+    ],
+    "text": [
+     "Use the triangle inside this north cascade for car, garbage, storage, shed, a studio which requires north light, closets - those parts of the building which can do very well without interior sunlight - Car Connection (113), Bulk Storage (145), Compost (178), Closets Between Rooms (198)."
+    ],
+    "places": [],
+    "both_here": []
+   }
+  ],
+  "below": [
+   {
+    "id": "apl-153",
+    "number": 153,
+    "name": "Rooms to Rent",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Rooms-to-Rent-(153)",
+    "said_by": [
+     "apl-145"
+    ],
+    "text": [
+     "otherwise, put it in a shed which can perhaps be made into a cottage later - Rooms to Rent (153)."
+    ],
+    "places": [
+     {
+      "film": "hiSjH9bk6bI",
+      "title": "Sara and Jérémie’s Panjab houseboat",
+      "features": [
+       "independent-studio"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-117",
+    "number": 117,
+    "name": "Sheltering Roof",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Sheltering-Roof-(117)",
+    "said_by": [
+     "apl-145"
+    ],
+    "text": [
+     "Put the storage in the apex of the roof if the roof has a steep pitch - Sheltering Roof (117);"
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-162",
+    "number": 162,
+    "name": "North Face",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/North-Face-(162)",
+    "said_by": [
+     "apl-145"
+    ],
+    "text": [
+     "No matter whether it is an attic, cellar, or shed, it is usually good advice to follow North Face (162) and situate bulk storage to the north of the building, leaving the sunny, spaces for rooms and gardens ..."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-169",
+    "number": 169,
+    "name": "Terraced Slope",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Terraced-Slope-(169)",
+    "said_by": [
+     "apl-145"
+    ],
+    "text": [
+     "if there is a sloping site, put it in a basement - Terraced Slope (169), Ground Floor Slab (215);"
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-215",
+    "number": 215,
+    "name": "Ground Floor Slab",
+    "band": "construction",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Ground-Floor-Slab-(215)",
+    "said_by": [
+     "apl-145"
+    ],
+    "text": [
+     "if there is a sloping site, put it in a basement - Terraced Slope (169), Ground Floor Slab (215);"
+    ],
+    "places": [],
+    "both_here": []
+   }
+  ]
+ },
+ "terms": null,
+ "term_group": null,
+ "aliases_from_vocabulary": [],
+ "computed": {
+  "built": "2026-12-17T13:49:59",
+  "instance_hash": "c4d656dd0a37b561",
+  "counts": {
+   "instances": 1,
+   "places": 1,
+   "climate_classes": 1,
+   "climates": [
+    "Cfb"
+   ],
+   "places_without_climate": 0,
+   "cost_stated_for_instance": 0,
+   "running_cost_stated": 0,
+   "place_build_cost_stated": 1,
+   "claims": 0,
+   "claims_with_kind": 0,
+   "instances_with_no_claim": 1,
+   "seen_and_said": 1,
+   "seen_only": 0,
+   "said_only": 0,
+   "not_current": 0,
+   "follows": 1,
+   "departs": 0
+  },
+  "places": [
+   {
+    "film": "aucsiGWbEyU",
+    "title": "Mathieu Munsch's earth-and-straw house",
+    "where": "Vosges region, northeastern France",
+    "country": "France",
+    "film_year": "2026",
+    "channel": "Kirsten Dirksen",
+    "derived": {
+     "climate": {
+      "koppen": "Cfb",
+      "name": "temperate oceanic"
+     },
+     "rain_mm": 1058,
+     "zone": "7b",
+     "elevation_m": null,
+     "from": "Vosges, Grand Est, Metropolitan France, France",
+     "note": "Derived from the location the film discloses, not stated by the film."
+    },
+    "figures": {
+     "floor area": [
+      {
+       "id": "claim-2",
+       "text": "50 m² (538 ft²) main house, kept small on purpose",
+       "by": "Mathieu Munsch",
+       "at": 89,
+       "about": null,
+       "scope": "place",
+       "quantity": {
+        "value": 50,
+        "unit": "m2",
+        "of": "floor area"
+       },
+       "text_source": "automatic captions"
+      }
+     ],
+     "build cost": [
+      {
+       "id": "claim-3",
+       "text": "About €15,000 to build the house",
+       "by": "Mathieu Munsch",
+       "at": 83,
+       "about": null,
+       "scope": "place",
+       "quantity": {
+        "value": 15000,
+        "unit": "EUR",
+        "of": "build cost",
+        "approx": true
+       },
+       "text_source": "automatic captions"
+      }
+     ],
+     "running cost": [
+      {
+       "id": "claim-9",
+       "text": "No real living expenses; about €200 a month for going out with friends",
+       "by": "Mathieu Munsch",
+       "at": 2120.84,
+       "about": null,
+       "scope": "place",
+       "quantity": {
+        "value": 200,
+        "unit": "EUR",
+        "of": "running cost",
+        "per": "month",
+        "approx": true
+       },
+       "text_source": "automatic captions"
+      }
+     ],
+     "land price": [
+      {
+       "id": "claim-12",
+       "text": "€35,000 for a south-facing 4,000 m² plot",
+       "by": "Mathieu Munsch",
+       "at": 779.2,
+       "about": null,
+       "scope": "place",
+       "quantity": {
+        "value": 35000,
+        "unit": "EUR",
+        "of": "land price"
+       },
+       "text_source": "automatic captions"
+      }
+     ]
+    },
+    "claims_total": 21,
+    "claims_with_kind": 0,
+    "link": "?property=aucsiGWbEyU"
+   }
+  ],
+  "instances": [
+   {
+    "id": "aucsiGWbEyU/shed-pantry",
+    "film": "aucsiGWbEyU",
+    "feature": "shed-pantry",
+    "title": "Shed pantry of preserves, grain and stored walnuts",
+    "place_title": "Original tiled-roof shed",
+    "part_of": null,
+    "phase": "current",
+    "category": "Food",
+    "terms": [
+     "storage"
+    ],
+    "evidence_status": "visual_and_spoken",
+    "seen_or_said": "seen and said",
+    "description": "The shed stores dried fruit and mushrooms, apple preserves, tomato sauce and buckets of grain as an overflow pantry for the house. Mathieu says the walnuts from a single year's harvest will supply him for three or four years.",
+    "unknown": "Weights, harvest dates, storage conditions and shelf life are not verified.",
+    "thumbnail": "review/aucsiGWbEyU/sample-0644.jpg",
+    "moments": {
+     "frames": [
+      2148.0,
+      2159.7,
+      2160.0
+     ],
+     "spoken": [
+      [
+       2141.8,
+       2161.44
+      ]
+     ]
+    },
+    "claims": [],
+    "figures": [],
+    "kinded": {},
+    "parts_counted": [],
+    "assignment": {
+     "fit": "strong",
+     "stance": "follows",
+     "basis": [
+      {
+       "at": 2142,
+       "end": 2161,
+       "words": "bobs. And here's the bucket of walnuts. That's a year harvest and that will be 3 or 4 years' worth. And also here you have all the food storage. So like more of those dried fruits and dried mushrooms, a lot of apple preserves, and tomato sauce, and buckets of grain and How long did you live in here? 2 years. But my parents"
+      }
+     ],
+     "why": "An outbuilding holds years of stored food: preserves, grain and a walnut harvest that lasts three or four years.",
+     "source": "gold-mapping"
+    }
+   }
+  ]
+ },
+ "checks": []
+}

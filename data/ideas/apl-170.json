@@ -1,0 +1,1143 @@
+{
+ "id": "apl-170",
+ "kind": "pattern",
+ "title": "Fruit Trees",
+ "pattern": {
+  "id": "apl-170",
+  "number": 170,
+  "name": "Fruit Trees",
+  "band": "buildings",
+  "section": "Gardens",
+  "confidence": "medium",
+  "page": 794,
+  "problem": "In the climates where fruit trees grow, the orchards given the land an almost magical identity: think of the orange groves of Southern California, the cherry trees of Japan, the olive trees of Greece. But the growth of cities seems always to destroy these trees and the quality the possess.",
+  "solution": "Plant small orchards of fruit trees in gardens and on common land along paths and streets, in parks, in neighborhoods: wherever there are well-established groups that can themselves care for the trees and harvest the fruit.",
+  "url": "https://patternlanguage.cc/Patterns/Fruit-Trees-(170)",
+  "attribution": "Christopher Alexander, Sara Ishikawa, Murray Silverstein et al., A Pattern Language: Towns, Buildings, Construction (Oxford University Press, 1977); text via patternlanguage.cc, under its LICENSE",
+  "licence": "non-commercial, attribution",
+  "gloss": null,
+  "cite": "Christopher Alexander, Sara Ishikawa, Murray Silverstein et al., A Pattern Language: Towns, Buildings, Construction (Oxford University Press, 1977)",
+  "via": "https://patternlanguage.cc",
+  "licence_url": "https://patternlanguage.cc/LICENSE",
+  "orientation": false
+ },
+ "neighbours": {
+  "above": [
+   {
+    "id": "apl-67",
+    "number": 67,
+    "name": "Common Land",
+    "band": "towns",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Common-Land-(67)",
+    "said_by": [
+     "apl-170"
+    ],
+    "text": [
+     "both the Common Land (67) outside the workshops, offices and houses, and the private gardens which belong to individual buildings - Half-Hidden Garden (111), can be helped by planting fruit trees."
+    ],
+    "places": [
+     {
+      "film": "QHpo46tawBs",
+      "title": "Milagro Cohousing, Tucson",
+      "features": [
+       "common-lawn"
+      ]
+     }
+    ],
+    "both_here": [
+     {
+      "film": "QHpo46tawBs",
+      "title": "Milagro Cohousing, Tucson"
+     }
+    ]
+   },
+   {
+    "id": "apl-51",
+    "number": 51,
+    "name": "Green Streets",
+    "band": "towns",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Green-Streets-(51)",
+    "said_by": [
+     "apl-51"
+    ],
+    "text": [
+     "Fruit trees and flowers will make the street more beautiful -- Fruit Trees (170), Raised Flowers (245) -- and the paving stones which form the beds for cars to drive on, can themselves be laid with cracks between them and with grass and moss and flowers in the cracks between the stones -- Paving With Cracks Between the Stones (247) ..."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-111",
+    "number": 111,
+    "name": "Half-Hidden Garden",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Half-Hidden-Garden-(111)",
+    "said_by": [
+     "apl-170"
+    ],
+    "text": [
+     "both the Common Land (67) outside the workshops, offices and houses, and the private gardens which belong to individual buildings - Half-Hidden Garden (111), can be helped by planting fruit trees."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-169",
+    "number": 169,
+    "name": "Terraced Slope",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Terraced-Slope-(169)",
+    "said_by": [
+     "apl-169"
+    ],
+    "text": [
+     "Plant vegetables and orchards on the terraces - Vegetable Garden (177), Fruit Trees (170);"
+    ],
+    "places": [],
+    "both_here": []
+   }
+  ],
+  "below": [
+   {
+    "id": "apl-177",
+    "number": 177,
+    "name": "Vegetable Garden",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Vegetable-Garden-(177)",
+    "said_by": [
+     "apl-177"
+    ],
+    "text": [
+     "we have one pattern, already, which brings out the useful character of gardens - both public and private ones - Fruit Trees (170);"
+    ],
+    "places": [
+     {
+      "film": "swrez2ZA0cc",
+      "title": "Morris homestead",
+      "features": [
+       "garden-terraces"
+      ]
+     },
+     {
+      "film": "aucsiGWbEyU",
+      "title": "Mathieu Munsch's earth-and-straw house",
+      "features": [
+       "garden-orchard"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-171",
+    "number": 171,
+    "name": "Tree Places",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Tree-Places-(171)",
+    "said_by": [
+     "apl-170",
+     "apl-171"
+    ],
+    "text": [
+     "If you have an especially nice fruit tree, make a Tree Places (171) under it, with a Garden Seat (176), or arrange a path so the tree can provide a natural goal along the path - Paths and Goals (120) ...",
+     "you may have planted Fruit Trees (170);"
+    ],
+    "places": [
+     {
+      "film": "QHpo46tawBs",
+      "title": "Milagro Cohousing, Tucson",
+      "features": [
+       "mesquite-shade",
+       "retained-saguaro"
+      ]
+     }
+    ],
+    "both_here": [
+     {
+      "film": "QHpo46tawBs",
+      "title": "Milagro Cohousing, Tucson"
+     }
+    ]
+   },
+   {
+    "id": "apl-178",
+    "number": 178,
+    "name": "Compost",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Compost-(178)",
+    "said_by": [
+     "apl-178"
+    ],
+    "text": [
+     "the garden is a valuable part of the house, because it can help you grow fruit and vegetables - Fruit Trees (170), Vegetable Garden (177)."
+    ],
+    "places": [
+     {
+      "film": "30ghnDOFbNQ",
+      "title": "Marie and Charles’s greenhouse-enclosed summer house",
+      "features": [
+       "composting"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-120",
+    "number": 120,
+    "name": "Paths and Goals",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Paths-and-Goals-(120)",
+    "said_by": [
+     "apl-170"
+    ],
+    "text": [
+     "If you have an especially nice fruit tree, make a Tree Places (171) under it, with a Garden Seat (176), or arrange a path so the tree can provide a natural goal along the path - Paths and Goals (120) ..."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-172",
+    "number": 172,
+    "name": "Garden Growing Wild",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Garden-Growing-Wild-(172)",
+    "said_by": [
+     "apl-172"
+    ],
+    "text": [
+     "with terracing in place and trees taken care of - Terraced Slope (169), Fruit Trees (170), we come to the garden itself - to the ground and plants."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-174",
+    "number": 174,
+    "name": "Trellised Walk",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Trellised-Walk-(174)",
+    "said_by": [
+     "apl-174"
+    ],
+    "text": [
+     "suppose the main spots of the garden have been defined - Outdoor Room (163), Tree Places (171), Greenhouse (175), Fruit Trees (170)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-176",
+    "number": 176,
+    "name": "Garden Seat",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Garden-Seat-(176)",
+    "said_by": [
+     "apl-170"
+    ],
+    "text": [
+     "If you have an especially nice fruit tree, make a Tree Places (171) under it, with a Garden Seat (176), or arrange a path so the tree can provide a natural goal along the path - Paths and Goals (120) ..."
+    ],
+    "places": [],
+    "both_here": []
+   }
+  ]
+ },
+ "terms": null,
+ "term_group": null,
+ "aliases_from_vocabulary": [],
+ "computed": {
+  "built": "2026-12-17T13:49:59",
+  "instance_hash": "3a672efc55865a84",
+  "counts": {
+   "instances": 6,
+   "places": 2,
+   "climate_classes": 2,
+   "climates": [
+    "BWh",
+    "Cfb"
+   ],
+   "places_without_climate": 0,
+   "cost_stated_for_instance": 0,
+   "running_cost_stated": 0,
+   "place_build_cost_stated": 0,
+   "claims": 12,
+   "claims_with_kind": 4,
+   "instances_with_no_claim": 2,
+   "seen_and_said": 5,
+   "seen_only": 0,
+   "said_only": 1,
+   "not_current": 0,
+   "follows": 6,
+   "departs": 0
+  },
+  "places": [
+   {
+    "film": "QHpo46tawBs",
+    "title": "Milagro Cohousing, Tucson",
+    "where": "Arizona, United States",
+    "country": "United States",
+    "film_year": "2026",
+    "channel": "Kirsten Dirksen",
+    "derived": {
+     "climate": {
+      "koppen": "BWh",
+      "name": "hot desert"
+     },
+     "rain_mm": 318,
+     "zone": "9b",
+     "elevation_m": 722,
+     "from": "Tucson, Pima County, Arizona, United States",
+     "note": "Derived from the location the film discloses, not stated by the film."
+    },
+    "figures": {
+     "count": [
+      {
+       "id": "k-06",
+       "text": "The founders initially considered putting their two houses on a shared piece of land.",
+       "by": "unnamed speaker",
+       "at": 115.96,
+       "about": null,
+       "scope": "place",
+       "kind": "alternative",
+       "kind_group": "why",
+       "quantity": {
+        "value": 2,
+        "unit": "home",
+        "of": "count"
+       },
+       "text_source": "automatic captions"
+      }
+     ],
+     "age": [
+      {
+       "id": "k-11",
+       "text": "A resident reports living here for 23 years.",
+       "by": "unnamed speaker",
+       "at": 177.88,
+       "about": null,
+       "scope": "place",
+       "kind": "time",
+       "kind_group": "relied on",
+       "quantity": {
+        "value": 23,
+        "unit": "year",
+        "of": "age"
+       },
+       "text_source": "automatic captions"
+      },
+      {
+       "id": "k-12",
+       "text": "A resident moved from Wisconsin, having drawn communities as a child and fallen in love with the Sonoran Desert at age five.",
+       "by": "unnamed speaker",
+       "at": 177.88,
+       "about": null,
+       "scope": "place",
+       "kind": "household",
+       "kind_group": "living",
+       "quantity": {
+        "value": 5,
+        "unit": "year",
+        "of": "age"
+       },
+       "text_source": "automatic captions"
+      },
+      {
+       "id": "k-25",
+       "text": "Beth’s family moved here when her daughter was nine years old.",
+       "by": "Beth",
+       "at": 398.24,
+       "about": null,
+       "scope": "place",
+       "kind": "household",
+       "kind_group": "living",
+       "quantity": {
+        "value": 9,
+        "unit": "year",
+        "of": "age"
+       },
+       "text_source": "automatic captions"
+      },
+      {
+       "id": "k-56",
+       "text": "A resident raised her children in the Midwest and moved to Tucson at age 44, later growing to love it.",
+       "by": "unnamed speaker",
+       "at": 841.52,
+       "about": null,
+       "scope": "place",
+       "kind": "household",
+       "kind_group": "living",
+       "quantity": {
+        "value": 44,
+        "unit": "year",
+        "of": "age"
+       },
+       "text_source": "automatic captions"
+      }
+     ],
+     "build time": [
+      {
+       "id": "k-87",
+       "text": "The description says 28 households have spent 28 years building the community.",
+       "by": "Kirsten Dirksen",
+       "at": null,
+       "about": null,
+       "scope": "place",
+       "kind": "time",
+       "kind_group": "relied on",
+       "doubt": "The description’s 28-year account differs from the film’s 1993 starting point; the periods described may be different.",
+       "quantity": {
+        "value": 28,
+        "unit": "year",
+        "of": "build time"
+       }
+      }
+     ]
+    },
+    "claims_total": 104,
+    "claims_with_kind": 102,
+    "link": "?property=QHpo46tawBs"
+   },
+   {
+    "film": "OQbOrk0_3x4",
+    "title": "Matt and Cristina’s rainforest home",
+    "where": "Hawaii, Island of Hawaiʻi, Puna, United States",
+    "country": "United States",
+    "film_year": "2023",
+    "channel": "Kirsten Dirksen",
+    "derived": {
+     "climate": {
+      "koppen": "Cfb",
+      "name": "temperate oceanic"
+     },
+     "rain_mm": 2840,
+     "zone": "12a",
+     "elevation_m": 696,
+     "from": "Fern Forest, Hawaiʻi County, Hawaii, United States",
+     "note": "Derived from the location the film discloses, not stated by the film."
+    },
+    "figures": {
+     "land price": [
+      {
+       "id": "nearby-price",
+       "text": "Nearby lots cost roughly $177,000",
+       "by": "unnamed speaker",
+       "at": 161.8,
+       "about": null,
+       "scope": "place",
+       "doubt": "The automatic caption reads “177,000”; this may be a garbled price, and the speaker is not identified.",
+       "quantity": {
+        "value": 177000,
+        "unit": "USD",
+        "of": "land price",
+        "approx": true
+       },
+       "text_source": "automatic captions"
+      }
+     ],
+     "other": [
+      {
+       "id": "nearby-area",
+       "text": "The quoted nearby lots measure three acres",
+       "by": "unnamed speaker",
+       "at": 163.2,
+       "about": null,
+       "scope": "place",
+       "doubt": "The captions do not identify the speaker of this local-price comparison.",
+       "quantity": {
+        "value": 3,
+        "unit": "acre",
+        "of": "other"
+       },
+       "text_source": "automatic captions"
+      }
+     ]
+    },
+    "claims_total": 64,
+    "claims_with_kind": 0,
+    "link": "?property=OQbOrk0_3x4"
+   }
+  ],
+  "instances": [
+   {
+    "id": "QHpo46tawBs/shared-figs",
+    "film": "QHpo46tawBs",
+    "feature": "shared-figs",
+    "title": "Fig trees available for community picking",
+    "place_title": "Shared paths and planted gathering areas",
+    "part_of": null,
+    "phase": "current",
+    "category": "Food",
+    "terms": [],
+    "evidence_status": "visual_and_spoken",
+    "seen_or_said": "seen and said",
+    "description": "Fig trees near the houses supply fruit for the whole community. The founding residents explain that anyone may pick the figs without asking permission, even when a tree grows beside someone else’s home.",
+    "unknown": "No ripe figs, harvest yield, cultivar or written picking rule is shown.",
+    "thumbnail": "review/QHpo46tawBs/sample-0061.jpg",
+    "moments": {
+     "frames": [
+      234.53,
+      1224.0
+     ],
+     "spoken": [
+      [
+       233.91,
+       243.88
+      ],
+      [
+       1220.44,
+       1233
+      ]
+     ]
+    },
+    "claims": [
+     {
+      "id": "k-14",
+      "text": "Anyone can pick the community’s figs without asking permission.",
+      "by": "unnamed speaker",
+      "at": 241.88,
+      "about": "shared-figs",
+      "scope": "feature",
+      "kind": "household",
+      "kind_group": "living",
+      "text_source": "automatic captions"
+     }
+    ],
+    "figures": [],
+    "kinded": {
+     "living": [
+      "k-14"
+     ]
+    },
+    "parts_counted": [],
+    "assignment": {
+     "fit": "strong",
+     "stance": "follows",
+     "basis": [
+      {
+       "claim": {
+        "id": "k-14",
+        "text": "Anyone can pick the community’s figs without asking permission.",
+        "by": "unnamed speaker",
+        "at": 241.88,
+        "about": "shared-figs",
+        "scope": "feature",
+        "kind": "household",
+        "kind_group": "living",
+        "text_source": "automatic captions"
+       }
+      }
+     ],
+     "why": "Fruit trees along the shared paths are picked by anyone.",
+     "source": "gold-mapping"
+    }
+   },
+   {
+    "id": "QHpo46tawBs/shared-mulberries",
+    "film": "QHpo46tawBs",
+    "feature": "shared-mulberries",
+    "title": "Fruiting mulberry trees in irrigated basins",
+    "place_title": "Shared paths and planted gathering areas",
+    "part_of": {
+     "id": "reclaimed-irrigation",
+     "title": "Buried irrigation using treated household wastewater"
+    },
+    "phase": "current",
+    "category": "Food",
+    "terms": [],
+    "evidence_status": "visual_and_spoken",
+    "seen_or_said": "seen and said",
+    "description": "Fruiting mulberry trees grow in the planted areas between homes and receive underground irrigation from the community’s reclaimed water system. One founding resident recalls the trees being laden with fruit the previous year and credits the irrigation with helping them do well.",
+    "unknown": "Cultivars and yield are not established; the caption’s word “blackberries” conflicts with the spoken identification as mulberry and is left unresolved.",
+    "thumbnail": "review/QHpo46tawBs/sample-0330.jpg",
+    "moments": {
+     "frames": [
+      1140.3,
+      1146.47,
+      1154.8
+     ],
+     "spoken": [
+      [
+       1140.48,
+       1164
+      ]
+     ]
+    },
+    "claims": [
+     {
+      "id": "k-77",
+      "text": "A resident recalls the mulberry trees being laden with fruit the previous year.",
+      "by": "unnamed speaker",
+      "at": 1140.48,
+      "about": "shared-mulberries",
+      "scope": "feature",
+      "kind": "lesson",
+      "kind_group": "living",
+      "doubt": "The caption calls the fruit “blackberries” immediately after identifying fruiting mulberry trees.",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "k-78",
+      "text": "The mulberries do well because they receive underground irrigation.",
+      "by": "unnamed speaker",
+      "at": 1150,
+      "about": "shared-mulberries",
+      "scope": "feature",
+      "kind": "reason",
+      "kind_group": "why",
+      "text_source": "automatic captions"
+     }
+    ],
+    "figures": [],
+    "kinded": {
+     "living": [
+      "k-77"
+     ],
+     "why": [
+      "k-78"
+     ]
+    },
+    "parts_counted": [],
+    "assignment": {
+     "fit": "strong",
+     "stance": "follows",
+     "basis": [
+      {
+       "claim": {
+        "id": "k-83",
+        "text": "Fruit trees near residents’ houses are for the whole community, and anyone may pick from them.",
+        "by": "unnamed speaker",
+        "at": 1226.4,
+        "about": "shared-pomegranate",
+        "scope": "other",
+        "kind": "household",
+        "kind_group": "living",
+        "text_source": "automatic captions"
+       }
+      }
+     ],
+     "why": "Fruit trees near the houses are for the whole community.",
+     "source": "gold-mapping"
+    }
+   },
+   {
+    "id": "QHpo46tawBs/shared-pomegranate",
+    "film": "QHpo46tawBs",
+    "feature": "shared-pomegranate",
+    "title": "Pomegranate included in community fruit planting",
+    "place_title": "Shared paths and planted gathering areas",
+    "part_of": null,
+    "phase": "current",
+    "category": "Food",
+    "terms": [],
+    "evidence_status": "spoken_only",
+    "seen_or_said": "said, not shown",
+    "description": "Pomegranate is included among the fruit trees planted near residents’ homes. The founding residents explain that the fruit is for the whole community and anyone may pick it, regardless of whose house the tree is beside.",
+    "unknown": "The exact pomegranate tree, cultivar, harvest and location are not established.",
+    "thumbnail": "review/QHpo46tawBs/sample-0353.jpg",
+    "moments": {
+     "frames": [
+      1224.0,
+      1224.4
+     ],
+     "spoken": [
+      [
+       1222.08,
+       1233
+      ]
+     ]
+    },
+    "claims": [
+     {
+      "id": "k-83",
+      "text": "Fruit trees near residents’ houses are for the whole community, and anyone may pick from them.",
+      "by": "unnamed speaker",
+      "at": 1226.4,
+      "about": "shared-pomegranate",
+      "scope": "feature",
+      "kind": "household",
+      "kind_group": "living",
+      "text_source": "automatic captions"
+     }
+    ],
+    "figures": [],
+    "kinded": {
+     "living": [
+      "k-83"
+     ]
+    },
+    "parts_counted": [],
+    "assignment": {
+     "fit": "strong",
+     "stance": "follows",
+     "basis": [
+      {
+       "claim": {
+        "id": "k-83",
+        "text": "Fruit trees near residents’ houses are for the whole community, and anyone may pick from them.",
+        "by": "unnamed speaker",
+        "at": 1226.4,
+        "about": "shared-pomegranate",
+        "scope": "feature",
+        "kind": "household",
+        "kind_group": "living",
+        "text_source": "automatic captions"
+       }
+      }
+     ],
+     "why": "A large pomegranate among the houses is picked by anyone.",
+     "source": "gold-mapping"
+    }
+   },
+   {
+    "id": "OQbOrk0_3x4/food-forest",
+    "film": "OQbOrk0_3x4",
+    "feature": "food-forest",
+    "title": "Rain-fed mixed food forest",
+    "place_title": "Food forest and planted clearing",
+    "part_of": null,
+    "phase": "current",
+    "category": "Food",
+    "terms": [],
+    "evidence_status": "visual_and_spoken",
+    "seen_or_said": "seen and said",
+    "description": "Matt and Cristina planted fruit trees early and have continued adding edible plants among the existing forest vegetation as they build. Matt propagates many of the other plants from cuttings placed directly in the ground, and finds the wet climate replaces the near-daily watering their Maui garden required with a need to cut back and trim growth. Cristina's aim is to become more self-sustaining, with fresh food available to pick around the house.",
+    "unknown": "Self-sufficiency, total yield and the description’s variety count are not independently verified.",
+    "thumbnail": "review/OQbOrk0_3x4/sample-0424.jpg",
+    "moments": {
+     "frames": [
+      1130.0,
+      1168.0,
+      1326.5
+     ],
+     "spoken": [
+      [
+       1114.6,
+       1158.76
+      ],
+      [
+       1192.52,
+       1208.52
+      ],
+      [
+       1334.88,
+       1375.28
+      ]
+     ]
+    },
+    "claims": [
+     {
+      "id": "fruit-first",
+      "text": "Planting fruit trees was an early priority",
+      "by": "Matt Holton",
+      "at": 1114.6,
+      "about": "food-forest",
+      "scope": "feature",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "cutting-propagation",
+      "text": "Many garden plants grow from cuttings placed in soil",
+      "by": "Matt Holton",
+      "at": 1148.679,
+      "about": "food-forest",
+      "scope": "feature",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "spinach-food",
+      "text": "They eat Samoan spinach in burritos and salads",
+      "by": "Cristina Pineda",
+      "at": 1188.32,
+      "about": "samoan-spinach",
+      "scope": "part",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "garden-no-water",
+      "text": "The garden needs trimming rather than irrigation",
+      "by": "Matt Holton",
+      "at": 1198.96,
+      "about": "food-forest",
+      "scope": "feature",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "cane-cutting",
+      "text": "A friend supplied the original sugar-cane cutting",
+      "by": "Matt Holton",
+      "at": 1251.36,
+      "about": "sugar-cane",
+      "scope": "part",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "cane-age",
+      "text": "The sugar-cane cutting was planted about a year earlier",
+      "by": "Matt Holton",
+      "at": 1251.36,
+      "about": "sugar-cane",
+      "scope": "part",
+      "quantity": {
+       "value": 1,
+       "unit": "year",
+       "of": "age",
+       "approx": true
+      },
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "press-idea",
+      "text": "They may get a hand press for sugar cane",
+      "by": "Matt Holton",
+      "at": 1270.2,
+      "about": "sugar-press-plan",
+      "scope": "part",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "cacao-struggles",
+      "text": "The cacao tree is struggling",
+      "by": "Matt Holton",
+      "at": 1289.52,
+      "about": "beverage-plants",
+      "scope": "part",
+      "text_source": "automatic captions"
+     }
+    ],
+    "figures": [
+     {
+      "id": "cane-age",
+      "text": "The sugar-cane cutting was planted about a year earlier",
+      "by": "Matt Holton",
+      "at": 1251.36,
+      "about": "sugar-cane",
+      "scope": "part",
+      "quantity": {
+       "value": 1,
+       "unit": "year",
+       "of": "age",
+       "approx": true
+      },
+      "text_source": "automatic captions"
+     }
+    ],
+    "kinded": {},
+    "parts_counted": [
+     "bananas",
+     "samoan-spinach",
+     "herbs-chili",
+     "sugar-cane",
+     "beverage-plants",
+     "sugar-press-plan"
+    ],
+    "assignment": {
+     "fit": "strong",
+     "stance": "follows",
+     "basis": [
+      {
+       "claim": {
+        "id": "fruit-first",
+        "text": "Planting fruit trees was an early priority",
+        "by": "Matt Holton",
+        "at": 1114.6,
+        "about": "food-forest",
+        "scope": "feature",
+        "text_source": "automatic captions"
+       }
+      }
+     ],
+     "why": "Fruit trees were among the first things planted, so fresh food grows round the house.",
+     "source": "gold-mapping"
+    }
+   },
+   {
+    "id": "OQbOrk0_3x4/citrus",
+    "film": "OQbOrk0_3x4",
+    "feature": "citrus",
+    "title": "Lemons, pomelo, grapefruit and lime",
+    "place_title": "Food forest and planted clearing",
+    "part_of": {
+     "id": "food-forest",
+     "title": "Rain-fed mixed food forest"
+    },
+    "phase": "current",
+    "category": "Food",
+    "terms": [],
+    "evidence_status": "visual_and_spoken",
+    "seen_or_said": "seen and said",
+    "description": "The citrus planting includes pink Eureka lemon, another lemon tree, pomelo, grapefruit and Tahitian lime. Matt takes particular pride in an early large lemon harvest and prunes the trees to control their shape, likening the process to bonsai. These trees form part of the effort to have fresh produce available at home.",
+    "unknown": "Cultivars other than the spoken names, yields and plant ages are not verified.",
+    "thumbnail": "review/OQbOrk0_3x4/sample-0415.jpg",
+    "moments": {
+     "frames": [
+      1146.5,
+      1238.5,
+      1248.5,
+      1356.0
+     ],
+     "spoken": [
+      [
+       1133.2,
+       1151.92
+      ],
+      [
+       1236.72,
+       1248.76
+      ],
+      [
+       1342,
+       1355.56
+      ]
+     ]
+    },
+    "claims": [],
+    "figures": [],
+    "kinded": {},
+    "parts_counted": [],
+    "assignment": {
+     "fit": "strong",
+     "stance": "follows",
+     "basis": [
+      {
+       "at": 1133,
+       "end": 1152,
+       "words": "like there's some basil already going here on the right our lemon tree lemon you don't even notice like a demarcation of garden versus no we kind of just made it like a little bit of yeah that's the pink lemon the Eureka lemon and almost everything here besides the fruit trees are like clones so many"
+      }
+     ],
+     "why": "Lemon, lime, pomelo and grapefruit trees near the house, already fruiting.",
+     "source": "gold-mapping"
+    }
+   },
+   {
+    "id": "OQbOrk0_3x4/cherry-apple",
+    "film": "OQbOrk0_3x4",
+    "feature": "cherry-apple",
+    "title": "Jamaican cherry and mountain apple",
+    "place_title": "Food forest and planted clearing",
+    "part_of": {
+     "id": "food-forest",
+     "title": "Rain-fed mixed food forest"
+    },
+    "phase": "current",
+    "category": "Food",
+    "terms": [],
+    "evidence_status": "visual_and_spoken",
+    "seen_or_said": "seen and said",
+    "description": "Jamaican cherry and mountain apple extend the range of fruit trees in the garden. Matt planted the cherry intrigued by its reputed cotton-candy taste, while Cristina describes the diversity of plants grown by other people on the Big Island as encouragement to try foods she had never encountered before.",
+    "unknown": "Neither ripe fruit nor mature yields are demonstrated.",
+    "thumbnail": "review/OQbOrk0_3x4/sample-0441.jpg",
+    "moments": {
+     "frames": [
+      1219.5,
+      1232.0
+     ],
+     "spoken": [
+      [
+       1208.52,
+       1236.72
+      ]
+     ]
+    },
+    "claims": [],
+    "figures": [],
+    "kinded": {},
+    "parts_counted": [],
+    "assignment": {
+     "fit": "strong",
+     "stance": "follows",
+     "basis": [
+      {
+       "at": 1209,
+       "end": 1237,
+       "words": "trim I don't know I've lost count of some of the trees I put in this is a Jamaican Cherry supposed to taste like cotton candy so you just saw this read about it or something and you're like that sounds good yeah you know here on the big island you have so many people who are grow who are growing so many different types of things cuz you can grow so many things here that like the diversity of things is just yeah things I've never heard of this is a mountain apple right here this is Hawaiian Chili Pepper this here is a pomelo tree it's"
+      }
+     ],
+     "why": "Further fruit trees planted to widen what can be picked at home.",
+     "source": "gold-mapping"
+    }
+   }
+  ]
+ },
+ "synthesis": {
+  "written_by": "codex",
+  "instance_hash": "cf738e5671271b35",
+  "sentences": [
+   {
+    "text": "Fruit trees grow close to homes in both places, serving community picking in one and a household’s wish for fresh food and greater self-sufficiency in the other.",
+    "cites": [
+     "QHpo46tawBs/shared-figs",
+     "QHpo46tawBs/shared-pomegranate",
+     "OQbOrk0_3x4/food-forest"
+    ]
+   },
+   {
+    "text": "Shared paths and planting among houses contrast with edible plants added among existing forest vegetation.",
+    "cites": [
+     "QHpo46tawBs/shared-figs",
+     "QHpo46tawBs/shared-mulberries",
+     "OQbOrk0_3x4/food-forest"
+    ]
+   },
+   {
+    "text": "Residents credit underground irrigation for successful mulberries, while Matt says his wet garden needs trimming instead of watering.",
+    "cites": [
+     "QHpo46tawBs/shared-mulberries",
+     "OQbOrk0_3x4/food-forest"
+    ]
+   }
+  ],
+  "stale": true,
+  "published": true,
+  "rejected": [],
+  "changed_rows": [
+   "OQbOrk0_3x4/cherry-apple",
+   "OQbOrk0_3x4/citrus",
+   "OQbOrk0_3x4/food-forest",
+   "QHpo46tawBs/shared-figs",
+   "QHpo46tawBs/shared-mulberries",
+   "QHpo46tawBs/shared-pomegranate"
+  ]
+ },
+ "aliases": [
+  {
+   "surface": "Chestnut orchard",
+   "candidates": [
+    "swrez2ZA0cc/chestnut-orchard"
+   ],
+   "reason": "Other fruit trees are shown and named.",
+   "status": "proposed",
+   "titles": {
+    "swrez2ZA0cc/chestnut-orchard": "Chestnut orchard, Morris homestead"
+   }
+  },
+  {
+   "surface": "Garlic beds, berries around walnuts and an orchard claim",
+   "candidates": [
+    "aucsiGWbEyU/garden-orchard"
+   ],
+   "reason": "Earlier he mentions an orchard with 150 trees.",
+   "status": "proposed",
+   "titles": {
+    "aucsiGWbEyU/garden-orchard": "Garlic beds, berries around walnuts and an orchard claim, Mathieu Munsch's earth-and-straw house"
+   }
+  },
+  {
+   "surface": "Banana, fig and grape greenhouse planting",
+   "candidates": [
+    "efI77fzBgvg/global-greenhouse-fruit"
+   ],
+   "reason": "Tom identifies bananas, a fig tree and a grape.",
+   "status": "proposed",
+   "titles": {
+    "efI77fzBgvg/global-greenhouse-fruit": "Banana, fig and grape greenhouse planting, Greater World’s Earthship community"
+   }
+  },
+  {
+   "surface": "Bedroom planter with herbs and fruit plants",
+   "candidates": [
+    "efI77fzBgvg/duke-bedroom-food"
+   ],
+   "reason": "Tom identifies mint, rosemary, papaya, fig and banana, and reports a recent tomato harvest.",
+   "status": "proposed",
+   "titles": {
+    "efI77fzBgvg/duke-bedroom-food": "Bedroom planter with herbs and fruit plants, Greater World’s Earthship community"
+   }
+  },
+  {
+   "surface": "Indoor fig tree beside living space",
+   "candidates": [
+    "efI77fzBgvg/duke-fig-harvest"
+   ],
+   "reason": "Tom says Xavier eats ripe fruit directly and estimates about 200 figs per year.",
+   "status": "proposed",
+   "titles": {
+    "efI77fzBgvg/duke-fig-harvest": "Indoor fig tree beside living space, Greater World’s Earthship community"
+   }
+  },
+  {
+   "surface": "Mature fig and banana student-house planter",
+   "candidates": [
+    "efI77fzBgvg/wolf-planter"
+   ],
+   "reason": "Tom identifies fig and banana plants, claims roughly 200 figs per tree per year and remarks on bananas at 7,000 feet [2,134 metres].",
+   "status": "proposed",
+   "titles": {
+    "efI77fzBgvg/wolf-planter": "Mature fig and banana student-house planter, Greater World’s Earthship community"
+   }
+  },
+  {
+   "surface": "Food growing around the enclosed house",
+   "candidates": [
+    "30ghnDOFbNQ/greenhouse-crops"
+   ],
+   "reason": "Tomato vines, cucumber growth, a fig tree and overhead grapes occupy the spaces between house and glass.",
+   "status": "proposed",
+   "titles": {
+    "30ghnDOFbNQ/greenhouse-crops": "Food growing around the enclosed house, Marie and Charles’s greenhouse-enclosed summer house"
+   }
+  },
+  {
+   "surface": "Fruiting fig beside sheltered balcony",
+   "candidates": [
+    "30ghnDOFbNQ/fig-tree"
+   ],
+   "reason": "Marie names the tree as a fig, says it has many fruits that year, and describes its appeal beside her morning sitting place.",
+   "status": "proposed",
+   "titles": {
+    "30ghnDOFbNQ/fig-tree": "Fruiting fig beside sheltered balcony, Marie and Charles’s greenhouse-enclosed summer house"
+   }
+  },
+  {
+   "surface": "Apple and cherry trees in the garden",
+   "candidates": [
+    "30ghnDOFbNQ/garden-fruit-trees"
+   ],
+   "reason": "Marie names an apple tree and a cherry tree in the garden.",
+   "status": "proposed",
+   "titles": {
+    "30ghnDOFbNQ/garden-fruit-trees": "Apple and cherry trees in the garden, Marie and Charles’s greenhouse-enclosed summer house"
+   }
+  }
+ ],
+ "lineage": [],
+ "gloss": {
+  "text": "Fruit trees near homes provide fruit that anyone in the community can pick.",
+  "evidence": {
+   "film": "QHpo46tawBs",
+   "at": 1220.44,
+   "quote": "We've got fig trees. >> fig tree. That's a fig tree. We've got a big pomegranate over on the other side. So, everybody has trees and things near their house so anybody can just pick. Right. It's It's for It's for the whole community."
+  },
+  "status": "proposed"
+ },
+ "checks": [
+  {
+   "rule": "stale",
+   "where": "synthesis",
+   "message": "written from instance set cf738e5671271b35, current is 3a672efc55865a84"
+  }
+ ]
+}

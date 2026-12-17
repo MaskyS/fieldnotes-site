@@ -1,0 +1,621 @@
+{
+ "id": "apl-157",
+ "kind": "pattern",
+ "title": "Home Workshop",
+ "pattern": {
+  "id": "apl-157",
+  "number": 157,
+  "name": "Home Workshop",
+  "band": "buildings",
+  "section": "Outbuildings",
+  "confidence": "low",
+  "page": 737,
+  "problem": "As the decentralization of work becomes more and more effective, the workshop in the home grows and grows in importance.",
+  "solution": "Make a place in the home where substantial work can be done; not just a hobby, but a job. Change the zoning laws to encourage modest, quiet work operations to locate in neighborhoods. Give the workshop perhaps a few hundred square feet; and locate it so it can be seen from the street and the owner can hang out a shingle.",
+  "url": "https://patternlanguage.cc/Patterns/Home-Workshop-(157)",
+  "attribution": "Christopher Alexander, Sara Ishikawa, Murray Silverstein et al., A Pattern Language: Towns, Buildings, Construction (Oxford University Press, 1977); text via patternlanguage.cc, under its LICENSE",
+  "licence": "non-commercial, attribution",
+  "gloss": null,
+  "cite": "Christopher Alexander, Sara Ishikawa, Murray Silverstein et al., A Pattern Language: Towns, Buildings, Construction (Oxford University Press, 1977)",
+  "via": "https://patternlanguage.cc",
+  "licence_url": "https://patternlanguage.cc/LICENSE",
+  "orientation": false
+ },
+ "neighbours": {
+  "above": [
+   {
+    "id": "apl-128",
+    "number": 128,
+    "name": "Indoor Sunlight",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Indoor-Sunlight-(128)",
+    "said_by": [
+     "apl-128"
+    ],
+    "text": [
+     "perhaps do the same for any work bench or desk in a Home Workshop (157), Workspace Enclosure (183) ..."
+    ],
+    "places": [
+     {
+      "film": "swrez2ZA0cc",
+      "title": "Morris homestead",
+      "features": [
+       "south-glazing",
+       "earth-home"
+      ]
+     },
+     {
+      "film": "aucsiGWbEyU",
+      "title": "Mathieu Munsch's earth-and-straw house",
+      "features": [
+       "solar-shading"
+      ]
+     },
+     {
+      "film": "QHpo46tawBs",
+      "title": "Milagro Cohousing, Tucson",
+      "features": [
+       "beth-passive-solar"
+      ]
+     },
+     {
+      "film": "efI77fzBgvg",
+      "title": "Greater World’s Earthship community",
+      "features": [
+       "duke-solar-glazing"
+      ]
+     },
+     {
+      "film": "koKg8Hgz-mE",
+      "title": "Michel and Gaelle’s split-level Paris apartment",
+      "features": [
+       "daylight"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-79",
+    "number": 79,
+    "name": "Your Own Home",
+    "band": "towns",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Your-Own-Home-(79)",
+    "said_by": [
+     "apl-157"
+    ],
+    "text": [
+     "at the center of each House Cluster (37) and in Your Own Home (79) there needs to be one room or outbuilding, which is freely attached and accessible from the outside."
+    ],
+    "places": [
+     {
+      "film": "LZ6u1AXCefQ",
+      "title": "Jason & Sunni’s cordwood home",
+      "features": [
+       "main-house"
+      ]
+     },
+     {
+      "film": "QHpo46tawBs",
+      "title": "Milagro Cohousing, Tucson",
+      "features": [
+       "individual-home-ownership"
+      ]
+     },
+     {
+      "film": "2twuMtzLv10",
+      "title": "Margo’s self-built shed home",
+      "features": [
+       "shed-house"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-141",
+    "number": 141,
+    "name": "A Room of One's Own",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/A-Room-of-One's-Own-(141)",
+    "said_by": [
+     "apl-141"
+    ],
+    "text": [
+     "it may be an expanded dressing room - Dressing Rooms (189), a home workshop - Home Workshop (157), or once again, an alcove off some other room - Alcoves (179), Workspace Enclosure (183) - If there is money for it, it may even be possible to give a person a cottage, attached to the main structure - Teenager's Cottage (154), Old Age Cottage (155)."
+    ],
+    "places": [
+     {
+      "film": "4fEeh-8OFT8",
+      "title": "An artist couple’s narrow Tokyo home",
+      "features": [
+       "study-library"
+      ]
+     },
+     {
+      "film": "P1HCZA-BW9I",
+      "title": "A family’s Eaglemont brick home",
+      "features": [
+       "family-brief"
+      ]
+     }
+    ],
+    "both_here": [
+     {
+      "film": "4fEeh-8OFT8",
+      "title": "An artist couple’s narrow Tokyo home"
+     }
+    ]
+   },
+   {
+    "id": "apl-37",
+    "number": 37,
+    "name": "House Cluster",
+    "band": "towns",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/House-Cluster-(37)",
+    "said_by": [
+     "apl-37",
+     "apl-157"
+    ],
+    "text": [
+     "Always provide common land between the houses - Common Land (67) and a shared common workshop Home Workshop (157).",
+     "at the center of each House Cluster (37) and in Your Own Home (79) there needs to be one room or outbuilding, which is freely attached and accessible from the outside."
+    ],
+    "places": [
+     {
+      "film": "QHpo46tawBs",
+      "title": "Milagro Cohousing, Tucson",
+      "features": [
+       "clustered-households"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-153",
+    "number": 153,
+    "name": "Rooms to Rent",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Rooms-to-Rent-(153)",
+    "said_by": [
+     "apl-153"
+    ],
+    "text": [
+     "Place the rooms to rent in such a way that they can double as a Teenager's Cottage (154), or an Old Age Cottage (155), or a Home Workshop (157);"
+    ],
+    "places": [
+     {
+      "film": "hiSjH9bk6bI",
+      "title": "Sara and Jérémie’s Panjab houseboat",
+      "features": [
+       "independent-studio"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-9",
+    "number": 9,
+    "name": "Scattered Work",
+    "band": "towns",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Scattered-Work-(9)",
+    "said_by": [
+     "apl-9",
+     "apl-157"
+    ],
+    "text": [
+     "and it can occur in individual workshops, right among the houses -- Home Workshop (157).",
+     "It helps to reinforce the patterns of Scattered Work (9), Network of Learning (18), and Men and Women (27)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-18",
+    "number": 18,
+    "name": "Network of Learning",
+    "band": "towns",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Network-of-Learning-(18)",
+    "said_by": [
+     "apl-18",
+     "apl-157"
+    ],
+    "text": [
+     "Above all, encourage the formation of seminars and workshops in people's homes -- Home Workshop (157);",
+     "It helps to reinforce the patterns of Scattered Work (9), Network of Learning (18), and Men and Women (27)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-27",
+    "number": 27,
+    "name": "Men and Women",
+    "band": "towns",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Men-and-Women-(27)",
+    "said_by": [
+     "apl-157"
+    ],
+    "text": [
+     "It helps to reinforce the patterns of Scattered Work (9), Network of Learning (18), and Men and Women (27)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-84",
+    "number": 84,
+    "name": "Teenage Society",
+    "band": "towns",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Teenage-Society-(84)",
+    "said_by": [
+     "apl-84"
+    ],
+    "text": [
+     "Within the central place, provide communal eating for the students, opportunities for sports and games, a library and counseling for the network of learning which gives the students access to the classes, work communities, and home workshops that are scattered through the town - Network of Learning (18), Local Sports (72), Communal Eating (147), Home Workshop (157);"
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-137",
+    "number": 137,
+    "name": "Children's Realm",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Children's-Realm-(137)",
+    "said_by": [
+     "apl-137"
+    ],
+    "text": [
+     "As you place this swath between the children's beds and the street, place the Farmhouse Kitchen (139) and the Home Workshop (157) to one side of the path, touching it, yet not violated by it."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-154",
+    "number": 154,
+    "name": "Teenager's Cottage",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Teenager's-Cottage-(154)",
+    "said_by": [
+     "apl-154"
+    ],
+    "text": [
+     "Make it a place that can eventually become a guest room, room to rent, workshop, and so on - Rooms to Rent (153), Home Workshop (157)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-156",
+    "number": 156,
+    "name": "Settled Work",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Settled-Work-(156)",
+    "said_by": [
+     "apl-156"
+    ],
+    "text": [
+     "Arrange the workshop, physically, along the lines defined by Home Workshop (157), and make the workshop open to the street, a part of local street life - Private Terrace on the Street (140), Opening to the Street (165) ..."
+    ],
+    "places": [],
+    "both_here": []
+   }
+  ],
+  "below": [
+   {
+    "id": "apl-192",
+    "number": 192,
+    "name": "Windows Overlooking Life",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Windows-Overlooking-Life-(192)",
+    "said_by": [
+     "apl-157"
+    ],
+    "text": [
+     "a strong connection to the street - Opening to the Street (165), Windows Overlooking Life (192);"
+    ],
+    "places": [
+     {
+      "film": "QHpo46tawBs",
+      "title": "Milagro Cohousing, Tucson",
+      "features": [
+       "beth-kitchen-windows"
+      ]
+     },
+     {
+      "film": "h5L6TZdy_y0",
+      "title": "Dave Orton’s transforming Transit campervan",
+      "features": [
+       "galley"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-153",
+    "number": 153,
+    "name": "Rooms to Rent",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Rooms-to-Rent-(153)",
+    "said_by": [
+     "apl-153"
+    ],
+    "text": [
+     "Used properly, it can help to create Necklace of Community Projects (45), The Family (75), Self-Governing Workshops and Offices (80), Small Services Without Red Tape (81), Flexible Office Space (146), Teenager's Cottage (154), Old Age Cottage (155), Home Workshop (157): in general it makes any building flexible, useful in a greater variety of circumstances."
+    ],
+    "places": [
+     {
+      "film": "hiSjH9bk6bI",
+      "title": "Sara and Jérémie’s Panjab houseboat",
+      "features": [
+       "independent-studio"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-158",
+    "number": 158,
+    "name": "Open Stairs",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Open-Stairs-(158)",
+    "said_by": [
+     "apl-158"
+    ],
+    "text": [
+     "most of the last patterns - Rooms to Rent (153), Teenager's Cottage (154), Settled Work (156), Home Workshop (157) - can be upstairs, provided that they have direct connections to the street."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-159",
+    "number": 159,
+    "name": "Light on Two Sides of Every Room",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Light-on-Two-Sides-of-Every-Room-(159)",
+    "said_by": [
+     "apl-157"
+    ],
+    "text": [
+     "Give the workshop a corner where it is especially nice to work - Light on Two Sides of Every Room (159), Workspace Enclosure (183);"
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-161",
+    "number": 161,
+    "name": "Sunny Place",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Sunny-Place-(161)",
+    "said_by": [
+     "apl-157"
+    ],
+    "text": [
+     "perhaps a place to work in the sun on warm days - Sunny Place (161) For the shape of the workshop and its construction, start with The Shape of Indoor Space (191) ..."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-165",
+    "number": 165,
+    "name": "Opening to the Street",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Opening-to-the-Street-(165)",
+    "said_by": [
+     "apl-157"
+    ],
+    "text": [
+     "a strong connection to the street - Opening to the Street (165), Windows Overlooking Life (192);"
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-183",
+    "number": 183,
+    "name": "Workspace Enclosure",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Workspace-Enclosure-(183)",
+    "said_by": [
+     "apl-157",
+     "apl-183"
+    ],
+    "text": [
+     "Give the workshop a corner where it is especially nice to work - Light on Two Sides of Every Room (159), Workspace Enclosure (183);",
+     "You can use it piecemeal to generate the larger patterns for workspace like Flexible Office Space (146), Half-Private Office (152), and Home Workshop (157)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-191",
+    "number": 191,
+    "name": "The Shape of Indoor Space",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/The-Shape-of-Indoor-Space-(191)",
+    "said_by": [
+     "apl-157"
+    ],
+    "text": [
+     "perhaps a place to work in the sun on warm days - Sunny Place (161) For the shape of the workshop and its construction, start with The Shape of Indoor Space (191) ..."
+    ],
+    "places": [],
+    "both_here": []
+   }
+  ]
+ },
+ "terms": null,
+ "term_group": null,
+ "aliases_from_vocabulary": [],
+ "computed": {
+  "built": "2026-12-17T13:49:59",
+  "instance_hash": "f7fb4eaf08b6ee5c",
+  "counts": {
+   "instances": 1,
+   "places": 1,
+   "climate_classes": 1,
+   "climates": [
+    "Cfa"
+   ],
+   "places_without_climate": 0,
+   "cost_stated_for_instance": 0,
+   "running_cost_stated": 0,
+   "place_build_cost_stated": 0,
+   "claims": 1,
+   "claims_with_kind": 0,
+   "instances_with_no_claim": 0,
+   "seen_and_said": 1,
+   "seen_only": 0,
+   "said_only": 0,
+   "not_current": 0,
+   "follows": 1,
+   "departs": 0
+  },
+  "places": [
+   {
+    "film": "4fEeh-8OFT8",
+    "title": "An artist couple’s narrow Tokyo home",
+    "where": "Tokyo, Japan",
+    "country": "Japan",
+    "film_year": "2017",
+    "channel": "Kirsten Dirksen",
+    "derived": {
+     "climate": {
+      "koppen": "Cfa",
+      "name": "humid subtropical"
+     },
+     "rain_mm": 1432,
+     "zone": "9a",
+     "elevation_m": 27,
+     "from": "Tokyo, Japan",
+     "note": "Derived from the location the film discloses, not stated by the film."
+    },
+    "figures": {},
+    "claims_total": 29,
+    "claims_with_kind": 0,
+    "link": "?property=4fEeh-8OFT8"
+   }
+  ],
+  "instances": [
+   {
+    "id": "4fEeh-8OFT8/artist-practice",
+    "film": "4fEeh-8OFT8",
+    "feature": "artist-practice",
+    "title": "Miniature-art studio and gallery",
+    "place_title": "Resident artist’s gallery and workroom",
+    "part_of": null,
+    "phase": "current",
+    "category": "Life",
+    "terms": [
+     "workshop"
+    ],
+    "evidence_status": "visual_and_spoken",
+    "seen_or_said": "seen and said",
+    "description": "The resident artist uses the lower gatehouse as both her studio and a gallery, making work at the rear and displaying small pieces on the surrounding shelves. She traces her interest in miniature objects to a fondness for small things since childhood, so the compact space suits the scale of her work.",
+    "unknown": "The resident’s name, sales arrangements and media are not supplied.",
+    "thumbnail": "review/4fEeh-8OFT8/sample-0036.jpg",
+    "moments": {
+     "frames": [
+      92.5,
+      110.0,
+      121.0
+     ],
+     "spoken": [
+      [
+       71.96,
+       115.5
+      ]
+     ]
+    },
+    "claims": [
+     {
+      "id": "studio-use",
+      "text": "Lower gatehouse serves as the resident’s studio and gallery.",
+      "by": "unnamed speaker",
+      "at": 71.96,
+      "about": "artist-practice",
+      "scope": "feature",
+      "doubt": "The captions do not label the voices during the gallery introduction; the later first-person workspace statement is from an unnamed resident.",
+      "text_source": "automatic captions"
+     }
+    ],
+    "figures": [],
+    "kinded": {},
+    "parts_counted": [
+     "paint-workbench",
+     "miniature-rabbits"
+    ],
+    "assignment": {
+     "fit": "strong",
+     "stance": "follows",
+     "basis": [
+      {
+       "claim": {
+        "id": "studio-use",
+        "text": "Lower gatehouse serves as the resident’s studio and gallery.",
+        "by": "unnamed speaker",
+        "at": 71.96,
+        "about": "artist-practice",
+        "scope": "feature",
+        "doubt": "The captions do not label the voices during the gallery introduction; the later first-person workspace statement is from an unnamed resident.",
+        "text_source": "automatic captions"
+       }
+      }
+     ],
+     "why": "The artist works and shows her work in a studio at the street front of the home.",
+     "source": "gold-mapping"
+    }
+   }
+  ]
+ },
+ "checks": []
+}

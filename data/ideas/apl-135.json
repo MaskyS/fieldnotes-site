@@ -1,0 +1,530 @@
+{
+ "id": "apl-135",
+ "kind": "pattern",
+ "title": "Tapestry of Light and Dark",
+ "pattern": {
+  "id": "apl-135",
+  "number": 135,
+  "name": "Tapestry of Light and Dark",
+  "band": "buildings",
+  "section": "Light and Space",
+  "confidence": "medium",
+  "page": 644,
+  "problem": "In a building with uniform light level, there are few “places” which function as effective settings for human events. This happens because, to a large extent, the places which make effective settings are defined by light.",
+  "solution": "Create alternating areas of light and dark throughout the building, in such a way that people naturally walk toward the light, whenever they are going to important places: seats, entrances, stairs, passages, places of special beauty, and make other areas darker, to increase the contrast.",
+  "url": "https://patternlanguage.cc/Patterns/Tapestry-of-Light-and-Dark-(135)",
+  "attribution": "Christopher Alexander, Sara Ishikawa, Murray Silverstein et al., A Pattern Language: Towns, Buildings, Construction (Oxford University Press, 1977); text via patternlanguage.cc, under its LICENSE",
+  "licence": "non-commercial, attribution",
+  "gloss": null,
+  "cite": "Christopher Alexander, Sara Ishikawa, Murray Silverstein et al., A Pattern Language: Towns, Buildings, Construction (Oxford University Press, 1977)",
+  "via": "https://patternlanguage.cc",
+  "licence_url": "https://patternlanguage.cc/LICENSE",
+  "orientation": false
+ },
+ "neighbours": {
+  "above": [
+   {
+    "id": "apl-112",
+    "number": 112,
+    "name": "Entrance Transition",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Entrance-Transition-(112)",
+    "said_by": [
+     "apl-112"
+    ],
+    "text": [
+     "and emphasize the change of light - Tapestry of Light and Dark (135), Trellised Walk (174)."
+    ],
+    "places": [
+     {
+      "film": "QHpo46tawBs",
+      "title": "Milagro Cohousing, Tucson",
+      "features": [
+       "beth-deep-porch"
+      ]
+     },
+     {
+      "film": "hiSjH9bk6bI",
+      "title": "Sara and Jérémie’s Panjab houseboat",
+      "features": [
+       "gangway"
+      ]
+     },
+     {
+      "film": "4fEeh-8OFT8",
+      "title": "An artist couple’s narrow Tokyo home",
+      "features": [
+       "gatehouse-building",
+       "courtyard-planting"
+      ]
+     },
+     {
+      "film": "RNbPNnAx9xE",
+      "title": "Steve Mallinger’s timber pavilion home",
+      "features": [
+       "pivot-entry"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-133",
+    "number": 133,
+    "name": "Staircase as a Stage",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Staircase-as-a-Stage-(133)",
+    "said_by": [
+     "apl-133",
+     "apl-135"
+    ],
+    "text": [
+     "provide a window or a view half-way up the stair, both to light the stair and to create a natural focus of attention - Zen View (134), Tapestry of Light and Dark (135);",
+     "passages, entrances, stairs arc given their rough position by The Flow Through Rooms (131), Short Passages (132), Staircase as a Stage (133), Zen View (134)."
+    ],
+    "places": [
+     {
+      "film": "koKg8Hgz-mE",
+      "title": "Michel and Gaelle’s split-level Paris apartment",
+      "features": [
+       "circulation"
+      ]
+     }
+    ],
+    "both_here": [
+     {
+      "film": "koKg8Hgz-mE",
+      "title": "Michel and Gaelle’s split-level Paris apartment"
+     }
+    ]
+   },
+   {
+    "id": "apl-134",
+    "number": 134,
+    "name": "Zen View",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Zen-View-(134)",
+    "said_by": [
+     "apl-134",
+     "apl-135"
+    ],
+    "text": [
+     "Put in the windows to complete the indirectness of the view - Natural Doors and Windows (221) place them to help the Tapestry of Light and Dark (135) and build a seat from which a person can enjoy the view - Window Place (180).",
+     "passages, entrances, stairs arc given their rough position by The Flow Through Rooms (131), Short Passages (132), Staircase as a Stage (133), Zen View (134)."
+    ],
+    "places": [
+     {
+      "film": "P1HCZA-BW9I",
+      "title": "A family’s Eaglemont brick home",
+      "features": [
+       "views"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-97",
+    "number": 97,
+    "name": "Shielded Parking",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Shielded-Parking-(97)",
+    "said_by": [
+     "apl-97"
+    ],
+    "text": [
+     "In covered parking structures, use a huge shaft of daylight as a natural direction which tells people where to walk to leave the parking - Tapestry of Light and Dark (135) ;"
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-101",
+    "number": 101,
+    "name": "Building Thoroughfare",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Building-Thoroughfare-(101)",
+    "said_by": [
+     "apl-101"
+    ],
+    "text": [
+     "Place entrances, reception points, and seats to form the pockets of activity under the lower ceilings at the edges Family of Entrances (102), Activity Pockets (124), Reception Welcomes You (149), Window Place (180), Ceiling Height Variety (190), and give these places strong natural light - Tapestry of Light and Dark (135)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-130",
+    "number": 130,
+    "name": "Entrance Room",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Entrance-Room-(130)",
+    "said_by": [
+     "apl-130"
+    ],
+    "text": [
+     "As for the indoor part of the entrance room, above all, make sure that it is filled with light from two or even three sides, so that the first impression of the building is of light - Tapestry of Light and Dark (135), Light on Two Sides of Every Room (159)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-131",
+    "number": 131,
+    "name": "The Flow Through Rooms",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/The-Flow-Through-Rooms-(131)",
+    "said_by": [
+     "apl-131",
+     "apl-135"
+    ],
+    "text": [
+     "Always make sure that these rooms for movement have plenty of light in them and perhaps a view - Zen View (134), Tapestry of Light and Dark (135), and Light on Two Sides of Every Room (159).",
+     "passages, entrances, stairs arc given their rough position by The Flow Through Rooms (131), Short Passages (132), Staircase as a Stage (133), Zen View (134)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-132",
+    "number": 132,
+    "name": "Short Passages",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Short-Passages-(132)",
+    "said_by": [
+     "apl-135"
+    ],
+    "text": [
+     "passages, entrances, stairs arc given their rough position by The Flow Through Rooms (131), Short Passages (132), Staircase as a Stage (133), Zen View (134)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-149",
+    "number": 149,
+    "name": "Reception Welcomes You",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Reception-Welcomes-You-(149)",
+    "said_by": [
+     "apl-149"
+    ],
+    "text": [
+     "Make sure that the reception point itself is lighter than surrounding areas - Tapestry of Light and Dark (135)."
+    ],
+    "places": [],
+    "both_here": []
+   }
+  ],
+  "below": [
+   {
+    "id": "apl-194",
+    "number": 194,
+    "name": "Interior Windows",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Interior-Windows-(194)",
+    "said_by": [
+     "apl-194"
+    ],
+    "text": [
+     "For instance, between passages and rooms or between adjacent living rooms, or between adjacent work rooms - Building Thoroughfare (101), Entrance Room (130), The Flow Through Rooms (131), Short Passages (132), Tapestry of Light and Dark (135), Sequence of Sitting Spaces (142), Half-Open Wall (193)."
+    ],
+    "places": [
+     {
+      "film": "2twuMtzLv10",
+      "title": "Margo’s self-built shed home",
+      "features": [
+       "borrowed-light"
+      ]
+     },
+     {
+      "film": "koKg8Hgz-mE",
+      "title": "Michel and Gaelle’s split-level Paris apartment",
+      "features": [
+       "shower-glazing"
+      ]
+     },
+     {
+      "film": "hiSjH9bk6bI",
+      "title": "Sara and Jérémie’s Panjab houseboat",
+      "features": [
+       "glass-floor"
+      ]
+     }
+    ],
+    "both_here": [
+     {
+      "film": "koKg8Hgz-mE",
+      "title": "Michel and Gaelle’s split-level Paris apartment"
+     }
+    ]
+   },
+   {
+    "id": "apl-180",
+    "number": 180,
+    "name": "Window Place",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Window-Place-(180)",
+    "said_by": [
+     "apl-135"
+    ],
+    "text": [
+     "Where the light to walk toward is natural light, build seats and alcoves in those windows which attract the movement - Window Place (180)."
+    ],
+    "places": [
+     {
+      "film": "koKg8Hgz-mE",
+      "title": "Michel and Gaelle’s split-level Paris apartment",
+      "features": [
+       "living-landing"
+      ]
+     }
+    ],
+    "both_here": [
+     {
+      "film": "koKg8Hgz-mE",
+      "title": "Michel and Gaelle’s split-level Paris apartment"
+     }
+    ]
+   },
+   {
+    "id": "apl-196",
+    "number": 196,
+    "name": "Corner Doors",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Corner-Doors-(196)",
+    "said_by": [
+     "apl-196"
+    ],
+    "text": [
+     "and you can use it to create Tapestry of Light and Dark (135), since every door, if glazed and near a window, will create a natural pool of light which people gravitate toward."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-237",
+    "number": 237,
+    "name": "Solid Doors with Glass",
+    "band": "construction",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Solid-Doors-with-Glass-(237)",
+    "said_by": [
+     "apl-237"
+    ],
+    "text": [
+     "It also helps to finish Tapestry of Light and Dark (135) and Interior Windows (194), since it requires glazing in the doors, and can help to create daylight in the darker parts of indoor places."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-250",
+    "number": 250,
+    "name": "Warm Colors",
+    "band": "construction",
+    "generic": true,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Warm-Colors-(250)",
+    "said_by": [
+     "apl-135"
+    ],
+    "text": [
+     "If you use skylights, then make the surfaces around the skylight warm in color - Warm Colors (250);"
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-252",
+    "number": 252,
+    "name": "Pools of Light",
+    "band": "construction",
+    "generic": true,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Pools-of-Light-(252)",
+    "said_by": [
+     "apl-135"
+    ],
+    "text": [
+     "At night make pools of incandescent light which guide the movement - Pools of Light (252) ..."
+    ],
+    "places": [],
+    "both_here": []
+   }
+  ]
+ },
+ "terms": null,
+ "term_group": null,
+ "aliases_from_vocabulary": [],
+ "computed": {
+  "built": "2026-12-17T13:49:59",
+  "instance_hash": "636374737470b8e2",
+  "counts": {
+   "instances": 1,
+   "places": 1,
+   "climate_classes": 1,
+   "climates": [
+    "Cfb"
+   ],
+   "places_without_climate": 0,
+   "cost_stated_for_instance": 0,
+   "running_cost_stated": 0,
+   "place_build_cost_stated": 0,
+   "claims": 2,
+   "claims_with_kind": 2,
+   "instances_with_no_claim": 0,
+   "seen_and_said": 1,
+   "seen_only": 0,
+   "said_only": 0,
+   "not_current": 0,
+   "follows": 1,
+   "departs": 0
+  },
+  "places": [
+   {
+    "film": "koKg8Hgz-mE",
+    "title": "Michel and Gaelle’s split-level Paris apartment",
+    "where": "Montparnasse, France",
+    "country": "France",
+    "film_year": "2016",
+    "channel": "Kirsten Dirksen",
+    "derived": {
+     "climate": {
+      "koppen": "Cfb",
+      "name": "temperate oceanic"
+     },
+     "rain_mm": 632,
+     "zone": "8b",
+     "elevation_m": 59,
+     "from": "Montparnasse, Paris, Ile-de-France, Metropolitan France, 75006, France",
+     "note": "Derived from the location the film discloses, not stated by the film."
+    },
+    "figures": {},
+    "claims_total": 78,
+    "claims_with_kind": 78,
+    "link": "?property=koKg8Hgz-mE"
+   }
+  ],
+  "instances": [
+   {
+    "id": "koKg8Hgz-mE/floor-setback",
+    "film": "koKg8Hgz-mE",
+    "feature": "floor-setback",
+    "title": "Stepped floor edge admitting kitchen daylight",
+    "place_title": "Converted concierge apartment and cellar",
+    "part_of": {
+     "id": "daylight",
+     "title": "One window shared across living levels"
+    },
+    "phase": "current",
+    "category": "Structure",
+    "terms": [
+     "floor"
+    ],
+    "evidence_status": "visual_and_spoken",
+    "seen_or_said": "seen and said",
+    "description": "Jérôme Vinçon set back the living-room floor at the kitchen so daylight from the tall window could continue down into the lower space. Placing the kitchen below the sitting area also gives the cook a view toward the window, which Jérôme valued as much as the light itself.",
+    "unknown": "No measured comparison against the earlier layout is given.",
+    "thumbnail": "review/koKg8Hgz-mE/sample-0101.jpg",
+    "moments": {
+     "frames": [
+      288.5,
+      323.0,
+      953.0
+     ],
+     "spoken": [
+      [
+       275.28,
+       317.4
+      ]
+     ]
+    },
+    "claims": [
+     {
+      "id": "k-05",
+      "text": "The kitchen is below the living space because this gives a beautiful view toward the window.",
+      "by": "Jérôme Vinçon",
+      "at": 145.84,
+      "about": "floor-setback",
+      "scope": "feature",
+      "kind": "reason",
+      "kind_group": "why",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "k-09",
+      "text": "Because the tall window let daylight penetrate deeply, Jérôme offset the floor to let the light continue downward.",
+      "by": "Jérôme Vinçon",
+      "at": 268.36,
+      "about": "floor-setback",
+      "scope": "feature",
+      "kind": "reason",
+      "kind_group": "why",
+      "text_source": "automatic captions"
+     }
+    ],
+    "figures": [],
+    "kinded": {
+     "why": [
+      "k-05",
+      "k-09"
+     ]
+    },
+    "parts_counted": [],
+    "assignment": {
+     "fit": "strong",
+     "stance": "follows",
+     "basis": [
+      {
+       "claim": {
+        "id": "kitchen-setback-distance",
+        "text": "Kitchen work area is almost 5 meters [16.4 feet] inboard.",
+        "by": "Jérôme Vinçon",
+        "at": 317.4,
+        "about": "daylight",
+        "scope": "other",
+        "kind": "fact",
+        "kind_group": "what",
+        "quantity": {
+         "value": 5,
+         "unit": "m",
+         "of": "length"
+        },
+        "text_source": "automatic captions"
+       }
+      }
+     ],
+     "why": "The platform edge steps back so light reaches a kitchen almost 5 m from the window.",
+     "source": "gold-mapping"
+    }
+   }
+  ]
+ },
+ "checks": []
+}

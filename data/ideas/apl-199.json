@@ -1,0 +1,684 @@
+{
+ "id": "apl-199",
+ "kind": "pattern",
+ "title": "Sunny Counter",
+ "pattern": {
+  "id": "apl-199",
+  "number": 199,
+  "name": "Sunny Counter",
+  "band": "buildings",
+  "section": "Thick Walls",
+  "confidence": "medium",
+  "page": 916,
+  "problem": "Dark, gloomy kitchens are depressing. The kitchen needs the sun more than the other rooms, not less.",
+  "solution": "Place the main part of the kitchen counter on the south and southeast side of the kitchen, with big windows around it, so that sun can flood in and fill the kitchen with yellow light both morning and afternoon.",
+  "url": "https://patternlanguage.cc/Patterns/Sunny-Counter-(199)",
+  "attribution": "Christopher Alexander, Sara Ishikawa, Murray Silverstein et al., A Pattern Language: Towns, Buildings, Construction (Oxford University Press, 1977); text via patternlanguage.cc, under its LICENSE",
+  "licence": "non-commercial, attribution",
+  "gloss": null,
+  "cite": "Christopher Alexander, Sara Ishikawa, Murray Silverstein et al., A Pattern Language: Towns, Buildings, Construction (Oxford University Press, 1977)",
+  "via": "https://patternlanguage.cc",
+  "licence_url": "https://patternlanguage.cc/LICENSE",
+  "orientation": true
+ },
+ "neighbours": {
+  "above": [
+   {
+    "id": "apl-128",
+    "number": 128,
+    "name": "Indoor Sunlight",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Indoor-Sunlight-(128)",
+    "said_by": [
+     "apl-128",
+     "apl-199"
+    ],
+    "text": [
+     "Where there is a kitchen, try to put its work counter toward the sun - Sunny Counter (199);",
+     "Indoor Sunlight (128) makes sure of sunshine in the kitchen."
+    ],
+    "places": [
+     {
+      "film": "swrez2ZA0cc",
+      "title": "Morris homestead",
+      "features": [
+       "south-glazing",
+       "earth-home"
+      ]
+     },
+     {
+      "film": "aucsiGWbEyU",
+      "title": "Mathieu Munsch's earth-and-straw house",
+      "features": [
+       "solar-shading"
+      ]
+     },
+     {
+      "film": "QHpo46tawBs",
+      "title": "Milagro Cohousing, Tucson",
+      "features": [
+       "beth-passive-solar"
+      ]
+     },
+     {
+      "film": "efI77fzBgvg",
+      "title": "Greater World’s Earthship community",
+      "features": [
+       "duke-solar-glazing"
+      ]
+     },
+     {
+      "film": "koKg8Hgz-mE",
+      "title": "Michel and Gaelle’s split-level Paris apartment",
+      "features": [
+       "daylight"
+      ]
+     }
+    ],
+    "both_here": [
+     {
+      "film": "koKg8Hgz-mE",
+      "title": "Michel and Gaelle’s split-level Paris apartment"
+     }
+    ]
+   },
+   {
+    "id": "apl-139",
+    "number": 139,
+    "name": "Farmhouse Kitchen",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Farmhouse-Kitchen-(139)",
+    "said_by": [
+     "apl-139",
+     "apl-199"
+    ],
+    "text": [
+     "When you place the kitchen counters later, make them really long and generous and toward the south to get the light - Cooking Layout (184), Sunny Counter (199);",
+     "Farmhouse Kitchen (139) and Cooking Layout (184) give the overall design of the kitchen, and its workspace."
+    ],
+    "places": [
+     {
+      "film": "QHpo46tawBs",
+      "title": "Milagro Cohousing, Tucson",
+      "features": [
+       "founders-open-living"
+      ]
+     },
+     {
+      "film": "hiSjH9bk6bI",
+      "title": "Sara and Jérémie’s Panjab houseboat",
+      "features": [
+       "kitchen-hospitality"
+      ]
+     },
+     {
+      "film": "4fEeh-8OFT8",
+      "title": "An artist couple’s narrow Tokyo home",
+      "features": [
+       "living-kitchen"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-184",
+    "number": 184,
+    "name": "Cooking Layout",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Cooking-Layout-(184)",
+    "said_by": [
+     "apl-184",
+     "apl-199"
+    ],
+    "text": [
+     "Place the most important part of the working surface in the sunlight - Sunny Counter (199);",
+     "Farmhouse Kitchen (139) and Cooking Layout (184) give the overall design of the kitchen, and its workspace."
+    ],
+    "places": [
+     {
+      "film": "koKg8Hgz-mE",
+      "title": "Michel and Gaelle’s split-level Paris apartment",
+      "features": [
+       "chef-kitchen"
+      ]
+     }
+    ],
+    "both_here": [
+     {
+      "film": "koKg8Hgz-mE",
+      "title": "Michel and Gaelle’s split-level Paris apartment"
+     }
+    ]
+   },
+   {
+    "id": "apl-197",
+    "number": 197,
+    "name": "Thick Walls",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Thick-Walls-(197)",
+    "said_by": [
+     "apl-197"
+    ],
+    "text": [
+     "Get the detailed position of the various things within the wall from the patterns which define them: Window Place (180), Closets Between Rooms (198), Sunny Counter (199), Waist-High Shelf (201), Built-in Seats (202), Child Caves (203), Secret Place (204) ..."
+    ],
+    "places": [],
+    "both_here": []
+   }
+  ],
+  "below": [
+   {
+    "id": "apl-192",
+    "number": 192,
+    "name": "Windows Overlooking Life",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Windows-Overlooking-Life-(192)",
+    "said_by": [
+     "apl-199"
+    ],
+    "text": [
+     "Give the windows a view toward a garden or the area where children play - Windows Overlooking Life (192)."
+    ],
+    "places": [
+     {
+      "film": "QHpo46tawBs",
+      "title": "Milagro Cohousing, Tucson",
+      "features": [
+       "beth-kitchen-windows"
+      ]
+     },
+     {
+      "film": "h5L6TZdy_y0",
+      "title": "Dave Orton’s transforming Transit campervan",
+      "features": [
+       "galley"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-200",
+    "number": 200,
+    "name": "Open Shelves",
+    "band": "buildings",
+    "generic": true,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Open-Shelves-(200)",
+    "said_by": [
+     "apl-199"
+    ],
+    "text": [
+     "If storage space is tight, you can build open shelves for bowls and plates and plants right across the windows and still let in the sun - Open Shelves (200)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-211",
+    "number": 211,
+    "name": "Thickening the Outer Walls",
+    "band": "construction",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Thickening-the-Outer-Walls-(211)",
+    "said_by": [
+     "apl-199",
+     "apl-211"
+    ],
+    "text": [
+     "Build the counter as a special part of the room, integral with the building structure, able to take many modifications later - Thickening the Outer Walls (211).",
+     "It also happens, that in a sensibly made building every floor is surrounded, at various places, by small alcoves, window seats, niches, and counters which form \"thick walls\" around the outside edge of rooms - Window Place (180), Thick Walls (197), Sunny Counter (199), Built-in Seats (202), Child Caves (203), Secret Place (204)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-250",
+    "number": 250,
+    "name": "Warm Colors",
+    "band": "construction",
+    "generic": true,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Warm-Colors-(250)",
+    "said_by": [
+     "apl-199"
+    ],
+    "text": [
+     "Use Warm Colors (250) around the window to soften and warm the sunlight."
+    ],
+    "places": [],
+    "both_here": []
+   }
+  ]
+ },
+ "terms": null,
+ "term_group": null,
+ "aliases_from_vocabulary": [],
+ "computed": {
+  "built": "2026-12-17T13:49:59",
+  "instance_hash": "cc9a88dcda7850a6",
+  "counts": {
+   "instances": 1,
+   "places": 1,
+   "climate_classes": 1,
+   "climates": [
+    "Cfb"
+   ],
+   "places_without_climate": 0,
+   "cost_stated_for_instance": 0,
+   "running_cost_stated": 0,
+   "place_build_cost_stated": 0,
+   "claims": 19,
+   "claims_with_kind": 19,
+   "instances_with_no_claim": 0,
+   "seen_and_said": 1,
+   "seen_only": 0,
+   "said_only": 0,
+   "not_current": 0,
+   "follows": 1,
+   "departs": 0
+  },
+  "places": [
+   {
+    "film": "koKg8Hgz-mE",
+    "title": "Michel and Gaelle’s split-level Paris apartment",
+    "where": "Montparnasse, France",
+    "country": "France",
+    "film_year": "2016",
+    "channel": "Kirsten Dirksen",
+    "derived": {
+     "climate": {
+      "koppen": "Cfb",
+      "name": "temperate oceanic"
+     },
+     "rain_mm": 632,
+     "zone": "8b",
+     "elevation_m": 59,
+     "from": "Montparnasse, Paris, Ile-de-France, Metropolitan France, 75006, France",
+     "note": "Derived from the location the film discloses, not stated by the film."
+    },
+    "figures": {},
+    "claims_total": 78,
+    "claims_with_kind": 78,
+    "link": "?property=koKg8Hgz-mE"
+   }
+  ],
+  "instances": [
+   {
+    "id": "koKg8Hgz-mE/chef-kitchen",
+    "film": "koKg8Hgz-mE",
+    "feature": "chef-kitchen",
+    "title": "Bespoke kitchenette for a professional chef",
+    "place_title": "Lower kitchen level",
+    "part_of": null,
+    "phase": "current",
+    "category": "Food",
+    "terms": [
+     "kitchen",
+     "steel",
+     "timber"
+    ],
+    "evidence_status": "visual_and_spoken",
+    "seen_or_said": "seen and said",
+    "description": "The 32-square-foot [2.97-square-meter] kitchenette was designed around both the apartment’s dimensions and Michel Craca’s needs as a professional chef. Jérôme Vinçon combined a deep restaurant-style sink, extraction, appliance sockets and fitted storage with a cupboard door that adds preparation space when lowered. Michel wanted to cook good food despite the limited space; Jérôme recounts that Michel made lièvre à la royale here, a demanding hare dish.",
+    "unknown": "Cooking performance, daily workflow, ventilation rate and electrical capacity are not tested.",
+    "thumbnail": "review/koKg8Hgz-mE/sample-0216.jpg",
+    "moments": {
+     "frames": [
+      323.0,
+      408.0,
+      598.5
+     ],
+     "spoken": [
+      [
+       321.92,
+       343.0
+      ],
+      [
+       555.0,
+       610.75
+      ]
+     ]
+    },
+    "claims": [
+     {
+      "id": "original-orientation",
+      "text": "The original kitchen had its back to the light.",
+      "by": "Jérôme Vinçon",
+      "at": 307.0,
+      "about": "old-kitchen-orientation",
+      "scope": "part",
+      "kind": "fact",
+      "kind_group": "what",
+      "doubt": "The film subtitle says the kitchen had its back to the light, while the machine translation obscures that direction.",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "chef",
+      "text": "Michel is a professional chef.",
+      "by": "Jérôme Vinçon",
+      "at": 321.919,
+      "about": "chef-kitchen",
+      "scope": "feature",
+      "kind": "household",
+      "kind_group": "living",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "k-11",
+      "text": "Michel wanted to cook good food in the small kitchen, so it includes professional features.",
+      "by": "Jérôme Vinçon",
+      "at": 331.96,
+      "about": "chef-kitchen",
+      "scope": "feature",
+      "kind": "reason",
+      "kind_group": "why",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "socket-use",
+      "text": "Food processors can plug into the worktop sockets.",
+      "by": "Jérôme Vinçon",
+      "at": 338.44,
+      "about": "worktop-sockets",
+      "scope": "part",
+      "kind": "reason",
+      "kind_group": "why",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "hood-extraction",
+      "text": "The hood extracts air instead of recirculating it.",
+      "by": "Jérôme Vinçon",
+      "at": 367.919,
+      "about": "extractor",
+      "scope": "part",
+      "kind": "method",
+      "kind_group": "how",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "k-13",
+      "text": "Jérôme wanted the sink to be a beautiful object because it is visible from the living room.",
+      "by": "Jérôme Vinçon",
+      "at": 410.0,
+      "about": "steel-worktop",
+      "scope": "part",
+      "kind": "reason",
+      "kind_group": "why",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "k-14",
+      "text": "Because preparation space was limited, Jérôme and Michel devised a cupboard door that folds into an additional work surface.",
+      "by": "Jérôme Vinçon",
+      "at": 419.68,
+      "about": "fold-down-worktop",
+      "scope": "part",
+      "kind": "reason",
+      "kind_group": "why",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "k-15",
+      "text": "Jérôme is unsure whether the accessory rail system they found was American or French.",
+      "by": "Jérôme Vinçon",
+      "at": 443.84,
+      "about": "rail-storage",
+      "scope": "part",
+      "kind": "sourcing",
+      "kind_group": "relied on",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "rail-origin",
+      "text": "The accessory rail system may be American.",
+      "by": "Jérôme Vinçon",
+      "at": 446.639,
+      "about": "rail-storage",
+      "scope": "part",
+      "kind": "sourcing",
+      "kind_group": "relied on",
+      "doubt": "The speaker expresses uncertainty about origin and the machine transcript additionally offers French; no origin is resolved.",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "k-16",
+      "text": "They stored plates vertically instead of horizontally and had slots cut to fit them because storage space was limited.",
+      "by": "Jérôme Vinçon",
+      "at": 460.639,
+      "about": "plate-slots",
+      "scope": "part",
+      "kind": "alternative",
+      "kind_group": "why",
+      "doubt": "The caption calls the cut shelf or slots “the drain”.",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "cupboard-depth",
+      "text": "Kitchen cupboard depth is 20 centimeters [7.87 inches].",
+      "by": "Jérôme Vinçon",
+      "at": 481.44,
+      "about": "dedicated-shelves",
+      "scope": "part",
+      "kind": "fact",
+      "kind_group": "what",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "microwave-depth",
+      "text": "Microwave depth is 20 centimeters [7.87 inches].",
+      "by": "Jérôme Vinçon",
+      "at": 489.28,
+      "about": "microwave",
+      "scope": "part",
+      "kind": "fact",
+      "kind_group": "what",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "k-17",
+      "text": "A flat, 20 cm deep microwave was the apartment’s most complicated item to find.",
+      "by": "Jérôme Vinçon",
+      "at": 493.68,
+      "about": "microwave",
+      "scope": "part",
+      "kind": "lesson",
+      "kind_group": "living",
+      "quantity": {
+       "value": 20,
+       "unit": "cm",
+       "of": "length"
+      },
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "microwave-components",
+      "text": "Microwave components sit above and beside, rather than behind.",
+      "by": "Jérôme Vinçon",
+      "at": 505.639,
+      "about": "microwave",
+      "scope": "part",
+      "kind": "method",
+      "kind_group": "how",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "k-18",
+      "text": "The microwave search took so long because its back had to be flat, without extra thickness for ventilation.",
+      "by": "Jérôme Vinçon",
+      "at": 512.279,
+      "about": "microwave",
+      "scope": "part",
+      "kind": "reason",
+      "kind_group": "why",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "k-19",
+      "text": "Each shelf is dedicated to a particular item, including spaces for sliding in wine bottles.",
+      "by": "Jérôme Vinçon",
+      "at": 524.6,
+      "about": "dedicated-shelves",
+      "scope": "part",
+      "kind": "method",
+      "kind_group": "how",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "k-21",
+      "text": "Instead of a standard kitchen, they designed one to the apartment’s dimensions and the needs of a chef.",
+      "by": "Jérôme Vinçon",
+      "at": 572.0,
+      "about": "chef-kitchen",
+      "scope": "feature",
+      "kind": "alternative",
+      "kind_group": "why",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "complex-dish",
+      "text": "Michel cooked lièvre à la royale in this kitchen.",
+      "by": "Jérôme Vinçon",
+      "at": 599.6,
+      "about": "chef-kitchen",
+      "scope": "feature",
+      "kind": "household",
+      "kind_group": "living",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "kitchen-area",
+      "text": "Kitchen occupies 32 square feet [2.97 square meters].",
+      "by": "Kirsten Dirksen",
+      "at": null,
+      "about": "chef-kitchen",
+      "scope": "feature",
+      "kind": "fact",
+      "kind_group": "what",
+      "quantity": {
+       "value": 32,
+       "unit": "ft2",
+       "of": "component area"
+      }
+     }
+    ],
+    "figures": [
+     {
+      "id": "k-17",
+      "text": "A flat, 20 cm deep microwave was the apartment’s most complicated item to find.",
+      "by": "Jérôme Vinçon",
+      "at": 493.68,
+      "about": "microwave",
+      "scope": "part",
+      "kind": "lesson",
+      "kind_group": "living",
+      "quantity": {
+       "value": 20,
+       "unit": "cm",
+       "of": "length"
+      },
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "kitchen-area",
+      "text": "Kitchen occupies 32 square feet [2.97 square meters].",
+      "by": "Kirsten Dirksen",
+      "at": null,
+      "about": "chef-kitchen",
+      "scope": "feature",
+      "kind": "fact",
+      "kind_group": "what",
+      "quantity": {
+       "value": 32,
+       "unit": "ft2",
+       "of": "component area"
+      }
+     }
+    ],
+    "kinded": {
+     "how": [
+      "hood-extraction",
+      "microwave-components",
+      "k-19"
+     ],
+     "living": [
+      "chef",
+      "k-17",
+      "complex-dish"
+     ],
+     "relied on": [
+      "k-15",
+      "rail-origin"
+     ],
+     "what": [
+      "original-orientation",
+      "cupboard-depth",
+      "microwave-depth",
+      "kitchen-area"
+     ],
+     "why": [
+      "k-11",
+      "socket-use",
+      "k-13",
+      "k-14",
+      "k-16",
+      "k-18",
+      "k-21"
+     ]
+    },
+    "parts_counted": [
+     "old-kitchen-orientation",
+     "steel-worktop",
+     "black-hob",
+     "inset-pans",
+     "worktop-sockets",
+     "extractor",
+     "bin",
+     "fold-down-worktop",
+     "rail-storage",
+     "plate-slots",
+     "microwave",
+     "dedicated-shelves",
+     "cold-storage",
+     "coffee-station"
+    ],
+    "assignment": {
+     "fit": "strong",
+     "stance": "follows",
+     "basis": [
+      {
+       "claim": {
+        "id": "original-orientation",
+        "text": "The original kitchen had its back to the light.",
+        "by": "Jérôme Vinçon",
+        "at": 307.0,
+        "about": "old-kitchen-orientation",
+        "scope": "other",
+        "kind": "fact",
+        "kind_group": "what",
+        "doubt": "The film subtitle says the kitchen had its back to the light, while the machine translation obscures that direction.",
+        "text_source": "automatic captions"
+       }
+      }
+     ],
+     "why": "The new kitchen turns the worktop to face the light that the old kitchen had its back to.",
+     "source": "gold-mapping"
+    }
+   }
+  ]
+ },
+ "checks": []
+}

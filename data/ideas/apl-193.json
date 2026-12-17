@@ -1,0 +1,608 @@
+{
+ "id": "apl-193",
+ "kind": "pattern",
+ "title": "Half-Open Wall",
+ "pattern": {
+  "id": "apl-193",
+  "number": 193,
+  "name": "Half-Open Wall",
+  "band": "buildings",
+  "section": "Shaping the Rooms",
+  "confidence": "medium",
+  "page": 893,
+  "problem": "Rooms which are too closed prevent the natural flow of social occasions, and the natural process of transition from one social moment to another. And rooms which are too open will not support the differentiation of events which social life requires.",
+  "solution": "Adjust the walls, opening, and windows in each indoor space until you reach the right balance between open, flowing space and closed cell-like space. Do not take it for granted that each space is a room; nor, on the other hand, that all spaces must flow into each other. The right balance will always lie between these extremes: no one room entirely enclosed; and no space totally connected to another. Use combinations of columns, half-open walls, porches, indoor windows, sliding doors, low sills, french doors, sitting walls, and so on, to hit the right balance.",
+  "url": "https://patternlanguage.cc/Patterns/Half-Open-Wall-(193)",
+  "attribution": "Christopher Alexander, Sara Ishikawa, Murray Silverstein et al., A Pattern Language: Towns, Buildings, Construction (Oxford University Press, 1977); text via patternlanguage.cc, under its LICENSE",
+  "licence": "non-commercial, attribution",
+  "gloss": null,
+  "cite": "Christopher Alexander, Sara Ishikawa, Murray Silverstein et al., A Pattern Language: Towns, Buildings, Construction (Oxford University Press, 1977)",
+  "via": "https://patternlanguage.cc",
+  "licence_url": "https://patternlanguage.cc/LICENSE",
+  "orientation": false
+ },
+ "neighbours": {
+  "above": [
+   {
+    "id": "apl-140",
+    "number": 140,
+    "name": "Private Terrace on the Street",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Private-Terrace-on-the-Street-(140)",
+    "said_by": [
+     "apl-140"
+    ],
+    "text": [
+     "in other cases, where you want more privacy, you can build a full garden wall, with openings in it, almost like windows, which make the connection with the street - Garden Wall (173), Half-Open Wall (193)."
+    ],
+    "places": [
+     {
+      "film": "QHpo46tawBs",
+      "title": "Milagro Cohousing, Tucson",
+      "features": [
+       "facing-porches"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-167",
+    "number": 167,
+    "name": "Six-Foot Balcony",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Six-Foot-Balcony-(167)",
+    "said_by": [
+     "apl-167",
+     "apl-193"
+    ],
+    "text": [
+     "Enclose the balcony with a low wall - Sitting Wall (243), heavy columns - Column Place (226), and half-open walls or screens - Half-Open Wall (193).",
+     "Wherever there are Half-Private Office (152), Six-Foot Balcony (167), Alcoves (179), Sitting Circle (185), Bed Alcove (188), Building Thoroughfare (101), Arcades (119), or The Flow Through Rooms (131), the spaces must be given a subtle balance of enclosure and openness by partly opening up the walls or keeping them half-open."
+    ],
+    "places": [
+     {
+      "film": "30ghnDOFbNQ",
+      "title": "Marie and Charles’s greenhouse-enclosed summer house",
+      "features": [
+       "sheltered-balcony"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-173",
+    "number": 173,
+    "name": "Garden Wall",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Garden-Wall-(173)",
+    "said_by": [
+     "apl-173"
+    ],
+    "text": [
+     "but pierce it with balustrades and windows to make connections between garden and street, or garden and garden - Private Terrace on the Street (140), Trellised Walk (174), Half-Open Wall (193), and above all, give it openings to make views into other larger and more distant spaces - Hierarchy of Open Space (114), Zen View (134) ..."
+    ],
+    "places": [
+     {
+      "film": "QHpo46tawBs",
+      "title": "Milagro Cohousing, Tucson",
+      "features": [
+       "ocotillo-fence"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-188",
+    "number": 188,
+    "name": "Bed Alcove",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Bed-Alcove-(188)",
+    "said_by": [
+     "apl-188",
+     "apl-193"
+    ],
+    "text": [
+     "Perhaps Half-Open Wall (193) will help to give the alcove the right enclosure.",
+     "Wherever there are Half-Private Office (152), Six-Foot Balcony (167), Alcoves (179), Sitting Circle (185), Bed Alcove (188), Building Thoroughfare (101), Arcades (119), or The Flow Through Rooms (131), the spaces must be given a subtle balance of enclosure and openness by partly opening up the walls or keeping them half-open."
+    ],
+    "places": [
+     {
+      "film": "hiSjH9bk6bI",
+      "title": "Sara and Jérémie’s Panjab houseboat",
+      "features": [
+       "studio-sleeping"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-101",
+    "number": 101,
+    "name": "Building Thoroughfare",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Building-Thoroughfare-(101)",
+    "said_by": [
+     "apl-193"
+    ],
+    "text": [
+     "Wherever there are Half-Private Office (152), Six-Foot Balcony (167), Alcoves (179), Sitting Circle (185), Bed Alcove (188), Building Thoroughfare (101), Arcades (119), or The Flow Through Rooms (131), the spaces must be given a subtle balance of enclosure and openness by partly opening up the walls or keeping them half-open."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-119",
+    "number": 119,
+    "name": "Arcades",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Arcades-(119)",
+    "said_by": [
+     "apl-119",
+     "apl-193"
+    ],
+    "text": [
+     "and make the openings between columns narrow and low - Low Doorway (224), Column Connections (227) either by arching them or by making deep beams or with lattice work - so that the inside feels enclosed - Building Edge (160), Half-Open Wall (193).",
+     "Wherever there are Half-Private Office (152), Six-Foot Balcony (167), Alcoves (179), Sitting Circle (185), Bed Alcove (188), Building Thoroughfare (101), Arcades (119), or The Flow Through Rooms (131), the spaces must be given a subtle balance of enclosure and openness by partly opening up the walls or keeping them half-open."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-131",
+    "number": 131,
+    "name": "The Flow Through Rooms",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/The-Flow-Through-Rooms-(131)",
+    "said_by": [
+     "apl-193"
+    ],
+    "text": [
+     "Wherever there are Half-Private Office (152), Six-Foot Balcony (167), Alcoves (179), Sitting Circle (185), Bed Alcove (188), Building Thoroughfare (101), Arcades (119), or The Flow Through Rooms (131), the spaces must be given a subtle balance of enclosure and openness by partly opening up the walls or keeping them half-open."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-152",
+    "number": 152,
+    "name": "Half-Private Office",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Half-Private-Office-(152)",
+    "said_by": [
+     "apl-193"
+    ],
+    "text": [
+     "Wherever there are Half-Private Office (152), Six-Foot Balcony (167), Alcoves (179), Sitting Circle (185), Bed Alcove (188), Building Thoroughfare (101), Arcades (119), or The Flow Through Rooms (131), the spaces must be given a subtle balance of enclosure and openness by partly opening up the walls or keeping them half-open."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-166",
+    "number": 166,
+    "name": "Gallery Surround",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Gallery-Surround-(166)",
+    "said_by": [
+     "apl-166"
+    ],
+    "text": [
+     "make the spaces deep enough to be really useful - Six-Foot Balcony (167) - with columns heavy enough to provide at least partial enclosure - Half-Open Wall (193), Column Place (226) ..."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-179",
+    "number": 179,
+    "name": "Alcoves",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Alcoves-(179)",
+    "said_by": [
+     "apl-179",
+     "apl-193"
+    ],
+    "text": [
+     "make a partial boundary between the alcove and the common room by using low walls and thick columns - Half-Open Wall (193), Column Place (226);",
+     "Wherever there are Half-Private Office (152), Six-Foot Balcony (167), Alcoves (179), Sitting Circle (185), Bed Alcove (188), Building Thoroughfare (101), Arcades (119), or The Flow Through Rooms (131), the spaces must be given a subtle balance of enclosure and openness by partly opening up the walls or keeping them half-open."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-183",
+    "number": 183,
+    "name": "Workspace Enclosure",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Workspace-Enclosure-(183)",
+    "said_by": [
+     "apl-183"
+    ],
+    "text": [
+     "surround the space with thick walls which contain shelves and storage space - Half-Open Wall (193), Thick Walls (197), Open Shelves (200), Waist-High Shelf (201);"
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-185",
+    "number": 185,
+    "name": "Sitting Circle",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Sitting-Circle-(185)",
+    "said_by": [
+     "apl-185",
+     "apl-193"
+    ],
+    "text": [
+     "Use a fire, and columns, and half-open walls to form the shape of the circle - The Fire (181), The Shape of Indoor Space (191), Half-Open Wall (193);",
+     "Wherever there are Half-Private Office (152), Six-Foot Balcony (167), Alcoves (179), Sitting Circle (185), Bed Alcove (188), Building Thoroughfare (101), Arcades (119), or The Flow Through Rooms (131), the spaces must be given a subtle balance of enclosure and openness by partly opening up the walls or keeping them half-open."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-191",
+    "number": 191,
+    "name": "The Shape of Indoor Space",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/The-Shape-of-Indoor-Space-(191)",
+    "said_by": [
+     "apl-191",
+     "apl-193"
+    ],
+    "text": [
+     "and where it is appropriate, make them Half-Open Wall (193).",
+     "The Shape of Indoor Space (191) defines the shapes of rooms and minor rooms."
+    ],
+    "places": [],
+    "both_here": []
+   }
+  ],
+  "below": [
+   {
+    "id": "apl-194",
+    "number": 194,
+    "name": "Interior Windows",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Interior-Windows-(194)",
+    "said_by": [
+     "apl-193",
+     "apl-194"
+    ],
+    "text": [
+     "Concentrate the solids and the openings, so that there are essentially a large number of smallish openings, each framed by thick columns, waist high shelves, deep soffits, and arches or braces in the corners with ornament where solids and openings meet - Interior Windows (194), Columns at the Corners (212), Column Place (226), Column Connections (227), Small Panes (239), Ornament (249) ...",
+     "For instance, between passages and rooms or between adjacent living rooms, or between adjacent work rooms - Building Thoroughfare (101), Entrance Room (130), The Flow Through Rooms (131), Short Passages (132), Tapestry of Light and Dark (135), Sequence of Sitting Spaces (142), Half-Open Wall (193)."
+    ],
+    "places": [
+     {
+      "film": "2twuMtzLv10",
+      "title": "Margo’s self-built shed home",
+      "features": [
+       "borrowed-light"
+      ]
+     },
+     {
+      "film": "koKg8Hgz-mE",
+      "title": "Michel and Gaelle’s split-level Paris apartment",
+      "features": [
+       "shower-glazing"
+      ]
+     },
+     {
+      "film": "hiSjH9bk6bI",
+      "title": "Sara and Jérémie’s Panjab houseboat",
+      "features": [
+       "glass-floor"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-179",
+    "number": 179,
+    "name": "Alcoves",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Alcoves-(179)",
+    "said_by": [
+     "apl-193"
+    ],
+    "text": [
+     "Wherever a small space is in a larger space, yet slightly separate from it, make the wall between the two about half-open and half-solid - Alcoves (179), Workspace Enclosure (183)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-183",
+    "number": 183,
+    "name": "Workspace Enclosure",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Workspace-Enclosure-(183)",
+    "said_by": [
+     "apl-193"
+    ],
+    "text": [
+     "Wherever a small space is in a larger space, yet slightly separate from it, make the wall between the two about half-open and half-solid - Alcoves (179), Workspace Enclosure (183)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-212",
+    "number": 212,
+    "name": "Columns at the Corners",
+    "band": "construction",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Columns-at-the-Corners-(212)",
+    "said_by": [
+     "apl-193"
+    ],
+    "text": [
+     "Concentrate the solids and the openings, so that there are essentially a large number of smallish openings, each framed by thick columns, waist high shelves, deep soffits, and arches or braces in the corners with ornament where solids and openings meet - Interior Windows (194), Columns at the Corners (212), Column Place (226), Column Connections (227), Small Panes (239), Ornament (249) ..."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-226",
+    "number": 226,
+    "name": "Column Place",
+    "band": "construction",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Column-Place-(226)",
+    "said_by": [
+     "apl-193"
+    ],
+    "text": [
+     "Concentrate the solids and the openings, so that there are essentially a large number of smallish openings, each framed by thick columns, waist high shelves, deep soffits, and arches or braces in the corners with ornament where solids and openings meet - Interior Windows (194), Columns at the Corners (212), Column Place (226), Column Connections (227), Small Panes (239), Ornament (249) ..."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-227",
+    "number": 227,
+    "name": "Column Connections",
+    "band": "construction",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Column-Connections-(227)",
+    "said_by": [
+     "apl-193"
+    ],
+    "text": [
+     "Concentrate the solids and the openings, so that there are essentially a large number of smallish openings, each framed by thick columns, waist high shelves, deep soffits, and arches or braces in the corners with ornament where solids and openings meet - Interior Windows (194), Columns at the Corners (212), Column Place (226), Column Connections (227), Small Panes (239), Ornament (249) ..."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-239",
+    "number": 239,
+    "name": "Small Panes",
+    "band": "construction",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Small-Panes-(239)",
+    "said_by": [
+     "apl-193"
+    ],
+    "text": [
+     "Concentrate the solids and the openings, so that there are essentially a large number of smallish openings, each framed by thick columns, waist high shelves, deep soffits, and arches or braces in the corners with ornament where solids and openings meet - Interior Windows (194), Columns at the Corners (212), Column Place (226), Column Connections (227), Small Panes (239), Ornament (249) ..."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-249",
+    "number": 249,
+    "name": "Ornament",
+    "band": "construction",
+    "generic": true,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Ornament-(249)",
+    "said_by": [
+     "apl-193"
+    ],
+    "text": [
+     "Concentrate the solids and the openings, so that there are essentially a large number of smallish openings, each framed by thick columns, waist high shelves, deep soffits, and arches or braces in the corners with ornament where solids and openings meet - Interior Windows (194), Columns at the Corners (212), Column Place (226), Column Connections (227), Small Panes (239), Ornament (249) ..."
+    ],
+    "places": [],
+    "both_here": []
+   }
+  ]
+ },
+ "terms": null,
+ "term_group": null,
+ "aliases_from_vocabulary": [],
+ "computed": {
+  "built": "2026-12-17T13:49:59",
+  "instance_hash": "6c1aa1b15368cff2",
+  "counts": {
+   "instances": 1,
+   "places": 1,
+   "climate_classes": 1,
+   "climates": [
+    "Cfb"
+   ],
+   "places_without_climate": 0,
+   "cost_stated_for_instance": 0,
+   "running_cost_stated": 0,
+   "place_build_cost_stated": 0,
+   "claims": 1,
+   "claims_with_kind": 0,
+   "instances_with_no_claim": 0,
+   "seen_and_said": 1,
+   "seen_only": 0,
+   "said_only": 0,
+   "not_current": 0,
+   "follows": 1,
+   "departs": 0
+  },
+  "places": [
+   {
+    "film": "OQbOrk0_3x4",
+    "title": "Matt and Cristina’s rainforest home",
+    "where": "Hawaii, Island of Hawaiʻi, Puna, United States",
+    "country": "United States",
+    "film_year": "2023",
+    "channel": "Kirsten Dirksen",
+    "derived": {
+     "climate": {
+      "koppen": "Cfb",
+      "name": "temperate oceanic"
+     },
+     "rain_mm": 2840,
+     "zone": "12a",
+     "elevation_m": 696,
+     "from": "Fern Forest, Hawaiʻi County, Hawaii, United States",
+     "note": "Derived from the location the film discloses, not stated by the film."
+    },
+    "figures": {
+     "land price": [
+      {
+       "id": "nearby-price",
+       "text": "Nearby lots cost roughly $177,000",
+       "by": "unnamed speaker",
+       "at": 161.8,
+       "about": null,
+       "scope": "place",
+       "doubt": "The automatic caption reads “177,000”; this may be a garbled price, and the speaker is not identified.",
+       "quantity": {
+        "value": 177000,
+        "unit": "USD",
+        "of": "land price",
+        "approx": true
+       },
+       "text_source": "automatic captions"
+      }
+     ],
+     "other": [
+      {
+       "id": "nearby-area",
+       "text": "The quoted nearby lots measure three acres",
+       "by": "unnamed speaker",
+       "at": 163.2,
+       "about": null,
+       "scope": "place",
+       "doubt": "The captions do not identify the speaker of this local-price comparison.",
+       "quantity": {
+        "value": 3,
+        "unit": "acre",
+        "of": "other"
+       },
+       "text_source": "automatic captions"
+      }
+     ]
+    },
+    "claims_total": 64,
+    "claims_with_kind": 0,
+    "link": "?property=OQbOrk0_3x4"
+   }
+  ],
+  "instances": [
+   {
+    "id": "OQbOrk0_3x4/art-partition",
+    "film": "OQbOrk0_3x4",
+    "feature": "art-partition",
+    "title": "Partial-height partition with open passages",
+    "place_title": "Matt and Cristina’s house",
+    "part_of": {
+     "id": "polygonal-house",
+     "title": "Self-built polygonal timber house"
+    },
+    "phase": "current",
+    "category": "Structure",
+    "terms": [
+     "partition"
+    ],
+    "evidence_status": "visual_and_spoken",
+    "seen_or_said": "seen and said",
+    "description": "A partition separates the bed area from the living area while leaving passages and the space above it open. Matt wanted enough wall surface to bring in artwork stored at his parents' house, and Cristina finds that the wall also makes the two sides feel like distinct rooms.",
+    "unknown": "The partition’s hidden construction and acoustic performance are not established.",
+    "thumbnail": "review/OQbOrk0_3x4/sample-0218.jpg",
+    "moments": {
+     "frames": [
+      605.5,
+      641.5,
+      644.5
+     ],
+     "spoken": [
+      [
+       618.48,
+       647.52
+      ]
+     ]
+    },
+    "claims": [
+     {
+      "id": "art-wall-reason",
+      "text": "They kept a dividing wall to display their art",
+      "by": "Matt Holton",
+      "at": 629.399,
+      "about": "art-partition",
+      "scope": "feature",
+      "text_source": "automatic captions"
+     }
+    ],
+    "figures": [],
+    "kinded": {},
+    "parts_counted": [],
+    "assignment": {
+     "fit": "strong",
+     "stance": "follows",
+     "basis": [
+      {
+       "at": 618,
+       "end": 648,
+       "words": "decided to make it almost just like one big room right like because there's no it feels open and this is permanently open yeah yeah originally we going to have this wall but I was like we have too much art at my parents house in Kola I was like we have to have walls for art but it does it's nice to have the wall I think it makes it feel like you have sort of a bed space a bedroom space and then you feel like living room like it really does feel like two different spaces and then we were able to add on this little the toilet actually so"
+      }
+     ],
+     "why": "A part-height wall with open passages gives a bed space and a living space that read as two rooms while staying open to each other.",
+     "source": "gold-mapping"
+    }
+   }
+  ]
+ },
+ "checks": []
+}

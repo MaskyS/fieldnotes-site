@@ -1,0 +1,597 @@
+{
+ "id": "apl-118",
+ "kind": "pattern",
+ "title": "Roof Garden",
+ "pattern": {
+  "id": "apl-118",
+  "number": 118,
+  "name": "Roof Garden",
+  "band": "buildings",
+  "section": "Building Layout",
+  "confidence": "medium",
+  "page": 575,
+  "problem": "A vast part of the earth’s surface, in a town, consists of roofs. Couple this with the fact that the total area of a town which can be exposed to the sun is finite, and you will realize that it is natural, and indeed essential, to make roofs which take advantage of the sun and air.",
+  "solution": "Make parts of almost every roof system usable as roof gardens. Make those parts flat, perhaps terraced for planting, with places to sit and sleep, private places. Place the roof gardens at various stories, and always make it possible to walk directly out onto the roof garden from some lived-in part of the building.",
+  "url": "https://patternlanguage.cc/Patterns/Roof-Garden-(118)",
+  "attribution": "Christopher Alexander, Sara Ishikawa, Murray Silverstein et al., A Pattern Language: Towns, Buildings, Construction (Oxford University Press, 1977); text via patternlanguage.cc, under its LICENSE",
+  "licence": "non-commercial, attribution",
+  "gloss": null,
+  "cite": "Christopher Alexander, Sara Ishikawa, Murray Silverstein et al., A Pattern Language: Towns, Buildings, Construction (Oxford University Press, 1977)",
+  "via": "https://patternlanguage.cc",
+  "licence_url": "https://patternlanguage.cc/LICENSE",
+  "orientation": false
+ },
+ "neighbours": {
+  "above": [
+   {
+    "id": "apl-39",
+    "number": 39,
+    "name": "Housing Hill",
+    "band": "towns",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Housing-Hill-(39)",
+    "said_by": [
+     "apl-39"
+    ],
+    "text": [
+     "Since each terrace overlaps the one below it, each house has its garden on the house below Roof Garden (118)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-96",
+    "number": 96,
+    "name": "Number of Stories",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Number-of-Stories-(96)",
+    "said_by": [
+     "apl-96"
+    ],
+    "text": [
+     "If the density is so high all around, that it is quite impossible to leave 50 per cent of the site open (as might be true in central London or New York), then cover the ground floor completely, but devote at least 50 per cent of the upper floors to open gardens - Roof Garden (118)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-106",
+    "number": 106,
+    "name": "Positive Outdoor Space",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Positive-Outdoor-Space-(106)",
+    "said_by": [
+     "apl-106"
+    ],
+    "text": [
+     "Apply this pattern to Courtyards Which Live (115), Roof Garden (118), Path Shape (121), Outdoor Room (163), Garden Growing Wild (172) ..."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-107",
+    "number": 107,
+    "name": "Wings of Light",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Wings-of-Light-(107)",
+    "said_by": [
+     "apl-118"
+    ],
+    "text": [
+     "If they are correctly placed, they will most often form the ends of Wings of Light (107) at different stories and will, therefore, automatically help to complete the overall Cascade of Roofs (116)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-111",
+    "number": 111,
+    "name": "Half-Hidden Garden",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Half-Hidden-Garden-(111)",
+    "said_by": [
+     "apl-111"
+    ],
+    "text": [
+     "Half-hidden gardens may be Courtyards Which Live (115), Roof Garden (118), or a Private Terrace on the Street (140) ..."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-116",
+    "number": 116,
+    "name": "Cascade of Roofs",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Cascade-of-Roofs-(116)",
+    "said_by": [
+     "apl-116",
+     "apl-118"
+    ],
+    "text": [
+     "Make the roofs a combination of steeply pitched or domed, and flat shapes - Sheltering Roof (117), Roof Garden (118).",
+     "If they are correctly placed, they will most often form the ends of Wings of Light (107) at different stories and will, therefore, automatically help to complete the overall Cascade of Roofs (116)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-117",
+    "number": 117,
+    "name": "Sheltering Roof",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Sheltering-Roof-(117)",
+    "said_by": [
+     "apl-117",
+     "apl-118"
+    ],
+    "text": [
+     "Build the roof flat, not sloped, only where people can get out to it to use it as a garden - Roof Garden (118);",
+     "in between the sloping roofs created by Sheltering Roof (117), the roofs are flat where people can walk out on them."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-158",
+    "number": 158,
+    "name": "Open Stairs",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Open-Stairs-(158)",
+    "said_by": [
+     "apl-158"
+    ],
+    "text": [
+     "make the landings and the top of the stair, where it reaches the roof, into gardens where things can grow and where people can sit in the sun - Roof Garden (118), Sunny Place (161)."
+    ],
+    "places": [],
+    "both_here": []
+   }
+  ],
+  "below": [
+   {
+    "id": "apl-163",
+    "number": 163,
+    "name": "Outdoor Room",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Outdoor-Room-(163)",
+    "said_by": [
+     "apl-118"
+    ],
+    "text": [
+     "Treat each individual garden much the way as any other garden, with flowers, vegetables, outdoor rooms, canvas awnings, climbing plants - Outdoor Room (163), Vegetable Garden (177), Raised Flowers (245), Climbing Plants (246) ..."
+    ],
+    "places": [
+     {
+      "film": "LZ6u1AXCefQ",
+      "title": "Jason & Sunni’s cordwood home",
+      "features": [
+       "screened-porch"
+      ]
+     },
+     {
+      "film": "QHpo46tawBs",
+      "title": "Milagro Cohousing, Tucson",
+      "features": [
+       "porch-lattice"
+      ]
+     },
+     {
+      "film": "hiSjH9bk6bI",
+      "title": "Sara and Jérémie’s Panjab houseboat",
+      "features": [
+       "outdoor-living"
+      ]
+     },
+     {
+      "film": "RNbPNnAx9xE",
+      "title": "Steve Mallinger’s timber pavilion home",
+      "features": [
+       "outdoor-entertaining"
+      ]
+     },
+     {
+      "film": "OQbOrk0_3x4",
+      "title": "Matt and Cristina’s rainforest home",
+      "features": [
+       "outdoor-cooking"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-177",
+    "number": 177,
+    "name": "Vegetable Garden",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Vegetable-Garden-(177)",
+    "said_by": [
+     "apl-118"
+    ],
+    "text": [
+     "Treat each individual garden much the way as any other garden, with flowers, vegetables, outdoor rooms, canvas awnings, climbing plants - Outdoor Room (163), Vegetable Garden (177), Raised Flowers (245), Climbing Plants (246) ..."
+    ],
+    "places": [
+     {
+      "film": "swrez2ZA0cc",
+      "title": "Morris homestead",
+      "features": [
+       "garden-terraces"
+      ]
+     },
+     {
+      "film": "aucsiGWbEyU",
+      "title": "Mathieu Munsch's earth-and-straw house",
+      "features": [
+       "garden-orchard"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-140",
+    "number": 140,
+    "name": "Private Terrace on the Street",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Private-Terrace-on-the-Street-(140)",
+    "said_by": [
+     "apl-118"
+    ],
+    "text": [
+     "Some roof gardens may be like balconies or galleries or terraces - Private Terrace on the Street (140), Gallery Surround (166), Six-Foot Balcony (167)."
+    ],
+    "places": [
+     {
+      "film": "QHpo46tawBs",
+      "title": "Milagro Cohousing, Tucson",
+      "features": [
+       "facing-porches"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-167",
+    "number": 167,
+    "name": "Six-Foot Balcony",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Six-Foot-Balcony-(167)",
+    "said_by": [
+     "apl-118"
+    ],
+    "text": [
+     "Some roof gardens may be like balconies or galleries or terraces - Private Terrace on the Street (140), Gallery Surround (166), Six-Foot Balcony (167)."
+    ],
+    "places": [
+     {
+      "film": "30ghnDOFbNQ",
+      "title": "Marie and Charles’s greenhouse-enclosed summer house",
+      "features": [
+       "sheltered-balcony"
+      ]
+     }
+    ],
+    "both_here": [
+     {
+      "film": "30ghnDOFbNQ",
+      "title": "Marie and Charles’s greenhouse-enclosed summer house"
+     }
+    ]
+   },
+   {
+    "id": "apl-107",
+    "number": 107,
+    "name": "Wings of Light",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Wings-of-Light-(107)",
+    "said_by": [
+     "apl-118"
+    ],
+    "text": [
+     "Remember to try and put the roof gardens at the open ends of Wings of Light (107) so as not to take the daylight away from lower stories."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-161",
+    "number": 161,
+    "name": "Sunny Place",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Sunny-Place-(161)",
+    "said_by": [
+     "apl-118"
+    ],
+    "text": [
+     "In any case, place the roof garden so that it is sheltered from the wind - Sunny Place (161), and give part of the roof some extra kind of shelter - perhaps a canvas awning - so that people can stay on the roof but keep out of the hot sun - Canvas Roofs (244)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-166",
+    "number": 166,
+    "name": "Gallery Surround",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Gallery-Surround-(166)",
+    "said_by": [
+     "apl-118",
+     "apl-166"
+    ],
+    "text": [
+     "Some roof gardens may be like balconies or galleries or terraces - Private Terrace on the Street (140), Gallery Surround (166), Six-Foot Balcony (167).",
+     "It complements Roof Garden (118) and Arcades (119) and helps to enliven the Pedestrian Street (100)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-209",
+    "number": 209,
+    "name": "Roof Layout",
+    "band": "construction",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Roof-Layout-(209)",
+    "said_by": [
+     "apl-209"
+    ],
+    "text": [
+     "and you know exactly where the roof is flat to form roof gardens next to rooms at different floors - Roof Garden (118)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-220",
+    "number": 220,
+    "name": "Roof Vaults",
+    "band": "construction",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Roof-Vaults-(220)",
+    "said_by": [
+     "apl-220"
+    ],
+    "text": [
+     "if the roof is a flat Roof Garden (118), it can be built just like any Floor-Ceiling Vaults (219)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-232",
+    "number": 232,
+    "name": "Roof Caps",
+    "band": "construction",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Roof-Caps-(232)",
+    "said_by": [
+     "apl-232"
+    ],
+    "text": [
+     "and this pattern finishes the Roof Garden (118) or the Roof Vaults (220)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-244",
+    "number": 244,
+    "name": "Canvas Roofs",
+    "band": "construction",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Canvas-Roofs-(244)",
+    "said_by": [
+     "apl-118",
+     "apl-244"
+    ],
+    "text": [
+     "In any case, place the roof garden so that it is sheltered from the wind - Sunny Place (161), and give part of the roof some extra kind of shelter - perhaps a canvas awning - so that people can stay on the roof but keep out of the hot sun - Canvas Roofs (244).",
+     "around every building there are Roof Garden (118), Arcades (119), Private Terrace on the Street (140), Outdoor Room (163), Gallery Surround (166), Trellised Walk (174), and Window Place (180), even Small Parking Lots (103), which all become more subtle and more beautiful with canvas roofs and awnings."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-245",
+    "number": 245,
+    "name": "Raised Flowers",
+    "band": "construction",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Raised-Flowers-(245)",
+    "said_by": [
+     "apl-118"
+    ],
+    "text": [
+     "Treat each individual garden much the way as any other garden, with flowers, vegetables, outdoor rooms, canvas awnings, climbing plants - Outdoor Room (163), Vegetable Garden (177), Raised Flowers (245), Climbing Plants (246) ..."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-246",
+    "number": 246,
+    "name": "Climbing Plants",
+    "band": "construction",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Climbing-Plants-(246)",
+    "said_by": [
+     "apl-118"
+    ],
+    "text": [
+     "Treat each individual garden much the way as any other garden, with flowers, vegetables, outdoor rooms, canvas awnings, climbing plants - Outdoor Room (163), Vegetable Garden (177), Raised Flowers (245), Climbing Plants (246) ..."
+    ],
+    "places": [],
+    "both_here": []
+   }
+  ]
+ },
+ "terms": null,
+ "term_group": null,
+ "aliases_from_vocabulary": [],
+ "computed": {
+  "built": "2026-12-17T13:49:59",
+  "instance_hash": "61219dac1fd65abb",
+  "counts": {
+   "instances": 1,
+   "places": 1,
+   "climate_classes": 1,
+   "climates": [
+    "Dfb"
+   ],
+   "places_without_climate": 0,
+   "cost_stated_for_instance": 0,
+   "running_cost_stated": 0,
+   "place_build_cost_stated": 0,
+   "claims": 1,
+   "claims_with_kind": 0,
+   "instances_with_no_claim": 0,
+   "seen_and_said": 1,
+   "seen_only": 0,
+   "said_only": 0,
+   "not_current": 0,
+   "follows": 1,
+   "departs": 0
+  },
+  "places": [
+   {
+    "film": "30ghnDOFbNQ",
+    "title": "Marie and Charles’s greenhouse-enclosed summer house",
+    "where": "Stockholm archipelago, Sweden",
+    "country": "Sweden",
+    "film_year": "2015",
+    "channel": "Kirsten Dirksen",
+    "derived": {
+     "climate": {
+      "koppen": "Dfb",
+      "name": "warm-summer humid continental"
+     },
+     "rain_mm": 590,
+     "zone": "7b",
+     "elevation_m": 23,
+     "from": "Stockholm, Stockholm Municipality, Stockholm County, 111 29, Sweden",
+     "note": "Derived from the location the film discloses, not stated by the film."
+    },
+    "figures": {},
+    "claims_total": 60,
+    "claims_with_kind": 0,
+    "link": "?property=30ghnDOFbNQ"
+   }
+  ],
+  "instances": [
+   {
+    "id": "30ghnDOFbNQ/roof-terrace",
+    "film": "30ghnDOFbNQ",
+    "feature": "roof-terrace",
+    "title": "Glass-covered roof terrace for family use",
+    "place_title": "Roof terrace inside the greenhouse",
+    "part_of": null,
+    "phase": "current",
+    "category": "Life",
+    "terms": [
+     "roof terrace"
+    ],
+    "evidence_status": "visual_and_spoken",
+    "seen_or_said": "seen and said",
+    "description": "Removing the house roof created an extra living area protected by the greenhouse glazing. Marie uses the terrace for family play and relaxation, particularly in spring and autumn, with space for their child to swing and ride a bicycle.",
+    "unknown": "Usable area, floor construction and permitted loads are not disclosed.",
+    "thumbnail": "review/30ghnDOFbNQ/sample-0051.jpg",
+    "moments": {
+     "frames": [
+      217.5,
+      333.0,
+      1052.0
+     ],
+     "spoken": [
+      [
+       186.56,
+       214.72
+      ],
+      [
+       216.68,
+       244.56
+      ]
+     ]
+    },
+    "claims": [
+     {
+      "id": "roof-taken-off",
+      "text": "Removing the house roof created an additional living terrace.",
+      "by": "Marie Granmar",
+      "at": 186.56,
+      "about": "roof-removal",
+      "scope": "part",
+      "text_source": "automatic captions"
+     }
+    ],
+    "figures": [],
+    "kinded": {},
+    "parts_counted": [
+     "roof-removal",
+     "metal-stair",
+     "rope-swing",
+     "terrace-play-equipment",
+     "terrace-seating"
+    ],
+    "assignment": {
+     "fit": "strong",
+     "stance": "follows",
+     "basis": [
+      {
+       "claim": {
+        "id": "roof-taken-off",
+        "text": "Removing the house roof created an additional living terrace.",
+        "by": "Marie Granmar",
+        "at": 186.56,
+        "about": "roof-removal",
+        "scope": "other",
+        "text_source": "automatic captions"
+       }
+      }
+     ],
+     "why": "Taking off the old roof made a terrace on top of the house for play and rest.",
+     "source": "gold-mapping"
+    }
+   }
+  ]
+ },
+ "checks": []
+}

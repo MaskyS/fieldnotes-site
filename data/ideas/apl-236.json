@@ -1,0 +1,570 @@
+{
+ "id": "apl-236",
+ "kind": "pattern",
+ "title": "Windows Which Open Wide",
+ "pattern": {
+  "id": "apl-236",
+  "number": 236,
+  "name": "Windows Which Open Wide",
+  "band": "construction",
+  "section": "Interior Details",
+  "confidence": "medium",
+  "page": 1100,
+  "problem": "Many buildings nowadays have no opening windows at all; and many of the opening windows that people do build, don’t do the job that opening windows ought to do.",
+  "solution": "Decide which of the windows will be opening windows. Pick those which are easy to get to, and choose the ones which open onto flowers you want to smell, paths where you might want to talk, and natural breezes. Then put in side-hung casements that open outward. Here and there, go all the way and build full French windows.",
+  "url": "https://patternlanguage.cc/Patterns/Windows-Which-Open-Wide-(236)",
+  "attribution": "Christopher Alexander, Sara Ishikawa, Murray Silverstein et al., A Pattern Language: Towns, Buildings, Construction (Oxford University Press, 1977); text via patternlanguage.cc, under its LICENSE",
+  "licence": "non-commercial, attribution",
+  "gloss": null,
+  "cite": "Christopher Alexander, Sara Ishikawa, Murray Silverstein et al., A Pattern Language: Towns, Buildings, Construction (Oxford University Press, 1977)",
+  "via": "https://patternlanguage.cc",
+  "licence_url": "https://patternlanguage.cc/LICENSE",
+  "orientation": false
+ },
+ "neighbours": {
+  "above": [
+   {
+    "id": "apl-128",
+    "number": 128,
+    "name": "Indoor Sunlight",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Indoor-Sunlight-(128)",
+    "said_by": [
+     "apl-128"
+    ],
+    "text": [
+     "When you can, open up these indoor sunny rooms to the outdoors, and build a sunny place and outdoor rooms directly outside - Sunny Place (161), Outdoor Room (163), Windows Which Open Wide (236)."
+    ],
+    "places": [
+     {
+      "film": "swrez2ZA0cc",
+      "title": "Morris homestead",
+      "features": [
+       "south-glazing",
+       "earth-home"
+      ]
+     },
+     {
+      "film": "aucsiGWbEyU",
+      "title": "Mathieu Munsch's earth-and-straw house",
+      "features": [
+       "solar-shading"
+      ]
+     },
+     {
+      "film": "QHpo46tawBs",
+      "title": "Milagro Cohousing, Tucson",
+      "features": [
+       "beth-passive-solar"
+      ]
+     },
+     {
+      "film": "efI77fzBgvg",
+      "title": "Greater World’s Earthship community",
+      "features": [
+       "duke-solar-glazing"
+      ]
+     },
+     {
+      "film": "koKg8Hgz-mE",
+      "title": "Michel and Gaelle’s split-level Paris apartment",
+      "features": [
+       "daylight"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-192",
+    "number": 192,
+    "name": "Windows Overlooking Life",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Windows-Overlooking-Life-(192)",
+    "said_by": [
+     "apl-236"
+    ],
+    "text": [
+     "this pattern helps to complete Window Place (180), Windows Overlooking Life (192), and Natural Doors and Windows (221)."
+    ],
+    "places": [
+     {
+      "film": "QHpo46tawBs",
+      "title": "Milagro Cohousing, Tucson",
+      "features": [
+       "beth-kitchen-windows"
+      ]
+     },
+     {
+      "film": "h5L6TZdy_y0",
+      "title": "Dave Orton’s transforming Transit campervan",
+      "features": [
+       "galley"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-180",
+    "number": 180,
+    "name": "Window Place",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Window-Place-(180)",
+    "said_by": [
+     "apl-236"
+    ],
+    "text": [
+     "this pattern helps to complete Window Place (180), Windows Overlooking Life (192), and Natural Doors and Windows (221)."
+    ],
+    "places": [
+     {
+      "film": "koKg8Hgz-mE",
+      "title": "Michel and Gaelle’s split-level Paris apartment",
+      "features": [
+       "living-landing"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-164",
+    "number": 164,
+    "name": "Street Windows",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Street-Windows-(164)",
+    "said_by": [
+     "apl-164"
+    ],
+    "text": [
+     "make the windows open outward - Windows Which Open Wide (236);"
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-221",
+    "number": 221,
+    "name": "Natural Doors and Windows",
+    "band": "construction",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Natural-Doors-and-Windows-(221)",
+    "said_by": [
+     "apl-236"
+    ],
+    "text": [
+     "this pattern helps to complete Window Place (180), Windows Overlooking Life (192), and Natural Doors and Windows (221)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-222",
+    "number": 222,
+    "name": "Low Sill",
+    "band": "construction",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Low-Sill-(222)",
+    "said_by": [
+     "apl-222"
+    ],
+    "text": [
+     "Make the sill part of the frame, and make it wide enough to put things on - Waist-High Shelf (201), Frames as Thickened Edges (225), Windows Which Open Wide (236)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-225",
+    "number": 225,
+    "name": "Frames as Thickened Edges",
+    "band": "construction",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Frames-as-Thickened-Edges-(225)",
+    "said_by": [
+     "apl-225"
+    ],
+    "text": [
+     "the form of doors and windows which will fill the frame, is given by the later patterns - Windows Which Open Wide (236), Solid Doors with Glass (237), Small Panes (239) ..."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-231",
+    "number": 231,
+    "name": "Dormer Windows",
+    "band": "construction",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Dormer-Windows-(231)",
+    "said_by": [
+     "apl-231"
+    ],
+    "text": [
+     "Put Windows Which Open Wide (236) in them, and make Small Panes (239) ..."
+    ],
+    "places": [],
+    "both_here": []
+   }
+  ],
+  "below": [
+   {
+    "id": "apl-239",
+    "number": 239,
+    "name": "Small Panes",
+    "band": "construction",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Small-Panes-(239)",
+    "said_by": [
+     "apl-236",
+     "apl-239"
+    ],
+    "text": [
+     "Complete the subframe of the casement with Small Panes (239) ...",
+     "this pattern gives the glazing for the windows in Interior Windows (194), Natural Doors and Windows (221), Windows Which Open Wide (236), and Solid Doors with Glass (237)."
+    ],
+    "places": [],
+    "both_here": []
+   }
+  ]
+ },
+ "terms": null,
+ "term_group": null,
+ "aliases_from_vocabulary": [],
+ "computed": {
+  "built": "2026-12-17T13:49:59",
+  "instance_hash": "7829e58ced61ce8d",
+  "counts": {
+   "instances": 2,
+   "places": 2,
+   "climate_classes": 2,
+   "climates": [
+    "Cfa",
+    "Cfb"
+   ],
+   "places_without_climate": 0,
+   "cost_stated_for_instance": 0,
+   "running_cost_stated": 0,
+   "place_build_cost_stated": 0,
+   "claims": 2,
+   "claims_with_kind": 0,
+   "instances_with_no_claim": 1,
+   "seen_and_said": 2,
+   "seen_only": 0,
+   "said_only": 0,
+   "not_current": 0,
+   "follows": 2,
+   "departs": 0
+  },
+  "places": [
+   {
+    "film": "2twuMtzLv10",
+    "title": "Margo’s self-built shed home",
+    "where": "Central Virginia, United States",
+    "country": "United States",
+    "film_year": "2026",
+    "channel": "Tiny Home Tours",
+    "derived": {
+     "climate": {
+      "koppen": "Cfa",
+      "name": "humid subtropical"
+     },
+     "rain_mm": 1112,
+     "zone": "8a",
+     "elevation_m": null,
+     "from": "Virginia, United States",
+     "note": "Derived from the location the film discloses, not stated by the film."
+    },
+    "figures": {},
+    "claims_total": 45,
+    "claims_with_kind": 0,
+    "link": "?property=2twuMtzLv10"
+   },
+   {
+    "film": "OQbOrk0_3x4",
+    "title": "Matt and Cristina’s rainforest home",
+    "where": "Hawaii, Island of Hawaiʻi, Puna, United States",
+    "country": "United States",
+    "film_year": "2023",
+    "channel": "Kirsten Dirksen",
+    "derived": {
+     "climate": {
+      "koppen": "Cfb",
+      "name": "temperate oceanic"
+     },
+     "rain_mm": 2840,
+     "zone": "12a",
+     "elevation_m": 696,
+     "from": "Fern Forest, Hawaiʻi County, Hawaii, United States",
+     "note": "Derived from the location the film discloses, not stated by the film."
+    },
+    "figures": {
+     "land price": [
+      {
+       "id": "nearby-price",
+       "text": "Nearby lots cost roughly $177,000",
+       "by": "unnamed speaker",
+       "at": 161.8,
+       "about": null,
+       "scope": "place",
+       "doubt": "The automatic caption reads “177,000”; this may be a garbled price, and the speaker is not identified.",
+       "quantity": {
+        "value": 177000,
+        "unit": "USD",
+        "of": "land price",
+        "approx": true
+       },
+       "text_source": "automatic captions"
+      }
+     ],
+     "other": [
+      {
+       "id": "nearby-area",
+       "text": "The quoted nearby lots measure three acres",
+       "by": "unnamed speaker",
+       "at": 163.2,
+       "about": null,
+       "scope": "place",
+       "doubt": "The captions do not identify the speaker of this local-price comparison.",
+       "quantity": {
+        "value": 3,
+        "unit": "acre",
+        "of": "other"
+       },
+       "text_source": "automatic captions"
+      }
+     ]
+    },
+    "claims_total": 64,
+    "claims_with_kind": 0,
+    "link": "?property=OQbOrk0_3x4"
+   }
+  ],
+  "instances": [
+   {
+    "id": "2twuMtzLv10/tilt-turn-window",
+    "film": "2twuMtzLv10",
+    "feature": "tilt-turn-window",
+    "title": "Inward-opening tilt-and-turn lounge window",
+    "place_title": "Lounge, entry and wardrobe area",
+    "part_of": {
+     "id": "shed-house",
+     "title": "Self-finished shed tiny house"
+    },
+    "phase": "current",
+    "category": "Climate",
+    "terms": [
+     "window",
+     "natural ventilation"
+    ],
+    "evidence_status": "visual_and_spoken",
+    "seen_or_said": "seen and said",
+    "description": "The lounge's European-style window opens inward in two ways: it swings into the room or tilts inward at the top for ventilation. Margo values the natural light and the choice of opening modes.",
+    "unknown": "Dimensions, glazing specification, opening limit and escape suitability are not established.",
+    "thumbnail": "review/2twuMtzLv10/sample-0154.jpg",
+    "moments": {
+     "frames": [
+      823.0,
+      826.5,
+      829.5
+     ],
+     "spoken": [
+      [
+       811.2,
+       828.56
+      ]
+     ]
+    },
+    "claims": [],
+    "figures": [],
+    "kinded": {},
+    "parts_counted": [],
+    "assignment": {
+     "fit": "strong",
+     "stance": "follows",
+     "basis": [
+      {
+       "at": 811,
+       "end": 829,
+       "words": "wherever you need it to. And this window is one of [music] the elements that I really love about this space. It's a pretty unique style. It's a European style window, so it opens inward. It'll swing in, but then also it [music] can just open up at the top and kind of vent hinging that way as well. I definitely"
+      }
+     ],
+     "why": "She demonstrates the window swinging fully inward and values it for daylight and air.",
+     "source": "gold-mapping"
+    }
+   },
+   {
+    "id": "OQbOrk0_3x4/forest-windows",
+    "film": "OQbOrk0_3x4",
+    "feature": "forest-windows",
+    "title": "Operable windows for trade-wind ventilation",
+    "place_title": "Matt and Cristina’s house",
+    "part_of": {
+     "id": "polygonal-house",
+     "title": "Self-built polygonal timber house"
+    },
+    "phase": "current",
+    "category": "Climate",
+    "terms": [
+     "window",
+     "natural ventilation"
+    ],
+    "evidence_status": "visual_and_spoken",
+    "seen_or_said": "seen and said",
+    "description": "Matt positioned the operable windows to catch the trade winds and provide circulation through the house. Cristina recalls his insistence on generous openings to the surrounding forest, which help the interior feel open. In winter, Cristina closes the windows early to retain warmth accumulated during the day.",
+    "unknown": "Airflow, glazing specification and indoor temperatures are not measured.",
+    "thumbnail": "review/OQbOrk0_3x4/sample-0253.jpg",
+    "moments": {
+     "frames": [
+      389.5,
+      502.0,
+      712.5
+     ],
+     "spoken": [
+      [
+       495,
+       501.6
+      ],
+      [
+       526.12,
+       532.24
+      ],
+      [
+       703.48,
+       729.6
+      ]
+     ]
+    },
+    "claims": [
+     {
+      "id": "window-wind",
+      "text": "Windows were positioned for trade-wind circulation",
+      "by": "Matt Holton",
+      "at": 495,
+      "about": "forest-windows",
+      "scope": "feature",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "close-windows",
+      "text": "Closing windows early helps retain winter warmth",
+      "by": "Cristina Pineda",
+      "at": 526.12,
+      "about": "forest-windows",
+      "scope": "feature",
+      "text_source": "automatic captions"
+     }
+    ],
+    "figures": [],
+    "kinded": {},
+    "parts_counted": [
+     "small-fan",
+     "roof-vent-plan"
+    ],
+    "assignment": {
+     "fit": "strong",
+     "stance": "follows",
+     "basis": [
+      {
+       "claim": {
+        "id": "window-wind",
+        "text": "Windows were positioned for trade-wind circulation",
+        "by": "Matt Holton",
+        "at": 495,
+        "about": "forest-windows",
+        "scope": "feature",
+        "text_source": "automatic captions"
+       }
+      }
+     ],
+     "why": "Operable windows were placed to let the trade winds through the house, and are shut early on winter evenings.",
+     "source": "gold-mapping"
+    }
+   }
+  ]
+ },
+ "synthesis": {
+  "written_by": "codex",
+  "instance_hash": "544bec2160987ff9",
+  "sentences": [
+   {
+    "text": "Both homes use opening windows for ventilation, but one offers different ways to open a single lounge window while the other positions windows for circulation through the house.",
+    "cites": [
+     "2twuMtzLv10/tilt-turn-window",
+     "OQbOrk0_3x4/forest-windows"
+    ]
+   },
+   {
+    "text": "The reasons extend beyond airflow: Margo values daylight, while Cristina describes generous openings that make the interior feel open to the surrounding forest.",
+    "cites": [
+     "2twuMtzLv10/tilt-turn-window",
+     "OQbOrk0_3x4/forest-windows"
+    ]
+   }
+  ],
+  "stale": true,
+  "published": true,
+  "rejected": [],
+  "changed_rows": [
+   "2twuMtzLv10/tilt-turn-window",
+   "OQbOrk0_3x4/forest-windows"
+  ]
+ },
+ "aliases": [
+  {
+   "surface": "Opening round porthole above the river",
+   "candidates": [
+    "hiSjH9bk6bI/opening-porthole"
+   ],
+   "reason": "Jérémie swings open the round window and reaches through toward the river outside.",
+   "status": "proposed",
+   "titles": {
+    "hiSjH9bk6bI/opening-porthole": "Opening round porthole above the river, Sara and Jérémie’s Panjab houseboat"
+   }
+  }
+ ],
+ "lineage": [
+  {
+   "tradition": "European style",
+   "applies_to": [
+    "2twuMtzLv10/tilt-turn-window"
+   ],
+   "evidence": {
+    "film": "2twuMtzLv10",
+    "at": 817.2,
+    "quote": "It's a European style window, so it opens inward."
+   },
+   "status": "proposed"
+  }
+ ],
+ "gloss": {
+  "text": "An opening window can swing inward or open at the top to let air through.",
+  "evidence": {
+   "film": "2twuMtzLv10",
+   "at": 819.72,
+   "quote": "style window, so it opens inward. It'll swing in, but then also it [music] can just open up at the top and kind of vent"
+  },
+  "status": "proposed"
+ },
+ "checks": [
+  {
+   "rule": "stale",
+   "where": "synthesis",
+   "message": "written from instance set 544bec2160987ff9, current is 7829e58ced61ce8d"
+  }
+ ]
+}

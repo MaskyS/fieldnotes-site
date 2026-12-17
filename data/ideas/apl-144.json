@@ -1,0 +1,509 @@
+{
+ "id": "apl-144",
+ "kind": "pattern",
+ "title": "Bathing Room",
+ "pattern": {
+  "id": "apl-144",
+  "number": 144,
+  "name": "Bathing Room",
+  "band": "buildings",
+  "section": "Private Rooms",
+  "confidence": "medium",
+  "page": 681,
+  "problem": "“The motions we call bathing are mere ablutions which formerly preceded the bath. The place where they are performed, though adequate for the routine, does not deserve to be called a bathroom.” — Bernard Rudofsky",
+  "solution": "Concentrate the bathing room, toilets, showers, and basins of the house in a single tiled area. Locate this bathing room beside the couple’s realm—with private access—in a position halfway between the private secluded parts of the house and the common areas; if possible, give it access to the outdoors; perhaps a tiny balcony or walled garden. Put in a large bath—large enough for at least two people to get completely immersed in water; an efficiency shower and basins for the actual business of cleaning; and two or three racks for huge towels—one by the door, one by the shower, one by the sink.",
+  "url": "https://patternlanguage.cc/Patterns/Bathing-Room-(144)",
+  "attribution": "Christopher Alexander, Sara Ishikawa, Murray Silverstein et al., A Pattern Language: Towns, Buildings, Construction (Oxford University Press, 1977); text via patternlanguage.cc, under its LICENSE",
+  "licence": "non-commercial, attribution",
+  "gloss": null,
+  "cite": "Christopher Alexander, Sara Ishikawa, Murray Silverstein et al., A Pattern Language: Towns, Buildings, Construction (Oxford University Press, 1977)",
+  "via": "https://patternlanguage.cc",
+  "licence_url": "https://patternlanguage.cc/LICENSE",
+  "orientation": false
+ },
+ "neighbours": {
+  "above": [
+   {
+    "id": "apl-177",
+    "number": 177,
+    "name": "Vegetable Garden",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Vegetable-Garden-(177)",
+    "said_by": [
+     "apl-177"
+    ],
+    "text": [
+     "and if possible, try to use water from the sinks and drains to irrigate the soil - Bathing Room (144) ..."
+    ],
+    "places": [
+     {
+      "film": "swrez2ZA0cc",
+      "title": "Morris homestead",
+      "features": [
+       "garden-terraces"
+      ]
+     },
+     {
+      "film": "aucsiGWbEyU",
+      "title": "Mathieu Munsch's earth-and-straw house",
+      "features": [
+       "garden-orchard"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-78",
+    "number": 78,
+    "name": "House for One Person",
+    "band": "towns",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/House-for-One-Person-(78)",
+    "said_by": [
+     "apl-78"
+    ],
+    "text": [
+     "make the main room essentially a kind of farmhouse kitchen - Farmhouse Kitchen (139), with alcoves opening off it for sitting, working, bathing, sleeping, dressing - Bathing Room (144), Window Place (180), Workspace Enclosure (183), Bed Alcove (188), Dressing Rooms (189);"
+    ],
+    "places": [
+     {
+      "film": "2twuMtzLv10",
+      "title": "Margo’s self-built shed home",
+      "features": [
+       "shed-house"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-127",
+    "number": 127,
+    "name": "Intimacy Gradient",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Intimacy-Gradient-(127)",
+    "said_by": [
+     "apl-127",
+     "apl-144"
+    ],
+    "text": [
+     "Place bathing rooms and toilets half-way between the common areas and the private ones, so that people can reach them comfortably from both - Bathing Room (144);",
+     "It does it by changing the present character of bathing rooms completely: And its position is so clear, and so essential, that it will probably help to form the sleeping areas and public areas given by larger patterns: Intimacy Gradient (127), Common Areas at the Heart (129), Couple's Realm (136), Children's Realm (137), Sleeping to the East (138), Bed Cluster (143)."
+    ],
+    "places": [
+     {
+      "film": "RNbPNnAx9xE",
+      "title": "Steve Mallinger’s timber pavilion home",
+      "features": [
+       "main-living-dining"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-143",
+    "number": 143,
+    "name": "Bed Cluster",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Bed-Cluster-(143)",
+    "said_by": [
+     "apl-144"
+    ],
+    "text": [
+     "It does it by changing the present character of bathing rooms completely: And its position is so clear, and so essential, that it will probably help to form the sleeping areas and public areas given by larger patterns: Intimacy Gradient (127), Common Areas at the Heart (129), Couple's Realm (136), Children's Realm (137), Sleeping to the East (138), Bed Cluster (143)."
+    ],
+    "places": [
+     {
+      "film": "LZ6u1AXCefQ",
+      "title": "Jason & Sunni’s cordwood home",
+      "features": [
+       "grandchildren-room"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-178",
+    "number": 178,
+    "name": "Compost",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Compost-(178)",
+    "said_by": [
+     "apl-178"
+    ],
+    "text": [
+     "use organic soap - Bathing Room (144) ..."
+    ],
+    "places": [
+     {
+      "film": "30ghnDOFbNQ",
+      "title": "Marie and Charles’s greenhouse-enclosed summer house",
+      "features": [
+       "composting"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-72",
+    "number": 72,
+    "name": "Local Sports",
+    "band": "towns",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Local-Sports-(72)",
+    "said_by": [
+     "apl-72"
+    ],
+    "text": [
+     "Treat the sports places as a special class of recognizable simple buildings, which are open, easy to get into, with changing rooms and showers - Building Complex (95), Bathing Room (144);"
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-129",
+    "number": 129,
+    "name": "Common Areas at the Heart",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Common-Areas-at-the-Heart-(129)",
+    "said_by": [
+     "apl-144"
+    ],
+    "text": [
+     "It does it by changing the present character of bathing rooms completely: And its position is so clear, and so essential, that it will probably help to form the sleeping areas and public areas given by larger patterns: Intimacy Gradient (127), Common Areas at the Heart (129), Couple's Realm (136), Children's Realm (137), Sleeping to the East (138), Bed Cluster (143)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-136",
+    "number": 136,
+    "name": "Couple's Realm",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Couple's-Realm-(136)",
+    "said_by": [
+     "apl-136",
+     "apl-144"
+    ],
+    "text": [
+     "if possible, try to place the bathing room to open off the couple's realm - Bathing Room (144).",
+     "It does it by changing the present character of bathing rooms completely: And its position is so clear, and so essential, that it will probably help to form the sleeping areas and public areas given by larger patterns: Intimacy Gradient (127), Common Areas at the Heart (129), Couple's Realm (136), Children's Realm (137), Sleeping to the East (138), Bed Cluster (143)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-137",
+    "number": 137,
+    "name": "Children's Realm",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Children's-Realm-(137)",
+    "said_by": [
+     "apl-137",
+     "apl-144"
+    ],
+    "text": [
+     "Do the same for Bathing Room (144), and give it some connection to the children's beds.",
+     "It does it by changing the present character of bathing rooms completely: And its position is so clear, and so essential, that it will probably help to form the sleeping areas and public areas given by larger patterns: Intimacy Gradient (127), Common Areas at the Heart (129), Couple's Realm (136), Children's Realm (137), Sleeping to the East (138), Bed Cluster (143)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-138",
+    "number": 138,
+    "name": "Sleeping to the East",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Sleeping-to-the-East-(138)",
+    "said_by": [
+     "apl-144"
+    ],
+    "text": [
+     "It does it by changing the present character of bathing rooms completely: And its position is so clear, and so essential, that it will probably help to form the sleeping areas and public areas given by larger patterns: Intimacy Gradient (127), Common Areas at the Heart (129), Couple's Realm (136), Children's Realm (137), Sleeping to the East (138), Bed Cluster (143)."
+    ],
+    "places": [],
+    "both_here": []
+   }
+  ],
+  "below": [
+   {
+    "id": "apl-173",
+    "number": 173,
+    "name": "Garden Wall",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Garden-Wall-(173)",
+    "said_by": [
+     "apl-144"
+    ],
+    "text": [
+     "try to place the bathing room so that it opens out into a private part of the garden - Garden Wall (173), and perhaps even gives direct access to some local swimming pool - Still Water (71)."
+    ],
+    "places": [
+     {
+      "film": "QHpo46tawBs",
+      "title": "Milagro Cohousing, Tucson",
+      "features": [
+       "ocotillo-fence"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-178",
+    "number": 178,
+    "name": "Compost",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Compost-(178)",
+    "said_by": [
+     "apl-144"
+    ],
+    "text": [
+     "Line up the toilet with the compost chamber - Compost (178);"
+    ],
+    "places": [
+     {
+      "film": "30ghnDOFbNQ",
+      "title": "Marie and Charles’s greenhouse-enclosed summer house",
+      "features": [
+       "composting"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-189",
+    "number": 189,
+    "name": "Dressing Rooms",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Dressing-Rooms-(189)",
+    "said_by": [
+     "apl-189"
+    ],
+    "text": [
+     "These dressing spaces may also help to form the Bathing Room (144)."
+    ],
+    "places": [
+     {
+      "film": "hiSjH9bk6bI",
+      "title": "Sara and Jérémie’s Panjab houseboat",
+      "features": [
+       "dressing-storage"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-71",
+    "number": 71,
+    "name": "Still Water",
+    "band": "towns",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Still-Water-(71)",
+    "said_by": [
+     "apl-144"
+    ],
+    "text": [
+     "try to place the bathing room so that it opens out into a private part of the garden - Garden Wall (173), and perhaps even gives direct access to some local swimming pool - Still Water (71)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-159",
+    "number": 159,
+    "name": "Light on Two Sides of Every Room",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Light-on-Two-Sides-of-Every-Room-(159)",
+    "said_by": [
+     "apl-144"
+    ],
+    "text": [
+     "Above all, make sure that there is light, plenty of light - Light on Two Sides of Every Room (159) and Filtered Light (238);"
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-191",
+    "number": 191,
+    "name": "The Shape of Indoor Space",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/The-Shape-of-Indoor-Space-(191)",
+    "said_by": [
+     "apl-144"
+    ],
+    "text": [
+     "and for the detailed shape of the room and its construction, start with The Shape of Indoor Space (191) ..."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-238",
+    "number": 238,
+    "name": "Filtered Light",
+    "band": "construction",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Filtered-Light-(238)",
+    "said_by": [
+     "apl-144"
+    ],
+    "text": [
+     "Above all, make sure that there is light, plenty of light - Light on Two Sides of Every Room (159) and Filtered Light (238);"
+    ],
+    "places": [],
+    "both_here": []
+   }
+  ]
+ },
+ "terms": null,
+ "term_group": null,
+ "aliases_from_vocabulary": [],
+ "computed": {
+  "built": "2026-12-17T13:49:59",
+  "instance_hash": "18bf08aae5d26625",
+  "counts": {
+   "instances": 1,
+   "places": 1,
+   "climate_classes": 1,
+   "climates": [
+    "Cfa"
+   ],
+   "places_without_climate": 0,
+   "cost_stated_for_instance": 0,
+   "running_cost_stated": 0,
+   "place_build_cost_stated": 0,
+   "claims": 0,
+   "claims_with_kind": 0,
+   "instances_with_no_claim": 1,
+   "seen_and_said": 1,
+   "seen_only": 0,
+   "said_only": 0,
+   "not_current": 0,
+   "follows": 1,
+   "departs": 0
+  },
+  "places": [
+   {
+    "film": "4fEeh-8OFT8",
+    "title": "An artist couple’s narrow Tokyo home",
+    "where": "Tokyo, Japan",
+    "country": "Japan",
+    "film_year": "2017",
+    "channel": "Kirsten Dirksen",
+    "derived": {
+     "climate": {
+      "koppen": "Cfa",
+      "name": "humid subtropical"
+     },
+     "rain_mm": 1432,
+     "zone": "9a",
+     "elevation_m": 27,
+     "from": "Tokyo, Japan",
+     "note": "Derived from the location the film discloses, not stated by the film."
+    },
+    "figures": {},
+    "claims_total": 29,
+    "claims_with_kind": 0,
+    "link": "?property=4fEeh-8OFT8"
+   }
+  ],
+  "instances": [
+   {
+    "id": "4fEeh-8OFT8/bathroom-suite",
+    "film": "4fEeh-8OFT8",
+    "feature": "bathroom-suite",
+    "title": "Garden-facing lowered bathroom",
+    "place_title": "Lower garden-facing bathroom",
+    "part_of": {
+     "id": "main-dwelling",
+     "title": "Lowered-floor house behind the gatehouse"
+    },
+    "phase": "current",
+    "category": "Water",
+    "terms": [
+     "bathroom",
+     "bath",
+     "shower"
+    ],
+    "evidence_status": "visual_and_spoken",
+    "seen_or_said": "seen and said",
+    "description": "The bathroom occupies the lowered floor beside the garden, combining a basin, bath and shower area with a glass partition. Masahiro Harada describes its low position as making bathing feel like soaking in a hole in the ground, with the intimacy of an animal’s shelter.",
+    "unknown": "Water source, water heating and wastewater disposal are not shown.",
+    "thumbnail": "review/4fEeh-8OFT8/sample-0085.jpg",
+    "moments": {
+     "frames": [
+      272.5,
+      279.0,
+      338.0
+     ],
+     "spoken": [
+      [
+       262.96,
+       277.5
+      ]
+     ]
+    },
+    "claims": [],
+    "figures": [],
+    "kinded": {},
+    "parts_counted": [
+     "recessed-bathtub",
+     "shower-wet-floor",
+     "rope-wall-fitting"
+    ],
+    "assignment": {
+     "fit": "strong",
+     "stance": "follows",
+     "basis": [
+      {
+       "at": 263,
+       "end": 278,
+       "words": "lot of good things happen. So it feels like there's hot water in a hole dug in the ground and you're soaking in it. It's very rustic. You feel like an animal taking a"
+      }
+     ],
+     "why": "Bathing is a pleasure in itself, in a tub at garden level, likened to an animal bathing in the ground.",
+     "source": "gold-mapping"
+    }
+   }
+  ]
+ },
+ "checks": []
+}

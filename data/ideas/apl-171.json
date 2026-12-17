@@ -1,0 +1,788 @@
+{
+ "id": "apl-171",
+ "kind": "pattern",
+ "title": "Tree Places",
+ "pattern": {
+  "id": "apl-171",
+  "number": 171,
+  "name": "Tree Places",
+  "band": "buildings",
+  "section": "Gardens",
+  "confidence": "high",
+  "page": 797,
+  "problem": "When trees are planted or pruned without regard for the special places they can create, they are as good as dead for the people who need them.",
+  "solution": "If you are planting trees, plant them according to their nature, to form enclosures, avenues, squares, groves, and single spreading trees toward the middle of open spaces. And shape the nearby buildings in response to trees, so that the trees themselves, and the trees and buildings together, form places which people can use.",
+  "url": "https://patternlanguage.cc/Patterns/Tree-Places-(171)",
+  "attribution": "Christopher Alexander, Sara Ishikawa, Murray Silverstein et al., A Pattern Language: Towns, Buildings, Construction (Oxford University Press, 1977); text via patternlanguage.cc, under its LICENSE",
+  "licence": "non-commercial, attribution",
+  "gloss": null,
+  "cite": "Christopher Alexander, Sara Ishikawa, Murray Silverstein et al., A Pattern Language: Towns, Buildings, Construction (Oxford University Press, 1977)",
+  "via": "https://patternlanguage.cc",
+  "licence_url": "https://patternlanguage.cc/LICENSE",
+  "orientation": false
+ },
+ "neighbours": {
+  "above": [
+   {
+    "id": "apl-170",
+    "number": 170,
+    "name": "Fruit Trees",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Fruit-Trees-(170)",
+    "said_by": [
+     "apl-170",
+     "apl-171"
+    ],
+    "text": [
+     "If you have an especially nice fruit tree, make a Tree Places (171) under it, with a Garden Seat (176), or arrange a path so the tree can provide a natural goal along the path - Paths and Goals (120) ...",
+     "you may have planted Fruit Trees (170);"
+    ],
+    "places": [
+     {
+      "film": "QHpo46tawBs",
+      "title": "Milagro Cohousing, Tucson",
+      "features": [
+       "shared-figs",
+       "shared-mulberries",
+       "shared-pomegranate"
+      ]
+     },
+     {
+      "film": "OQbOrk0_3x4",
+      "title": "Matt and Cristina’s rainforest home",
+      "features": [
+       "food-forest",
+       "citrus",
+       "cherry-apple"
+      ]
+     }
+    ],
+    "both_here": [
+     {
+      "film": "QHpo46tawBs",
+      "title": "Milagro Cohousing, Tucson"
+     }
+    ]
+   },
+   {
+    "id": "apl-104",
+    "number": 104,
+    "name": "Site Repair",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Site-Repair-(104)",
+    "said_by": [
+     "apl-104",
+     "apl-171"
+    ],
+    "text": [
+     "Above all, leave trees intact and build around them with great care - Tree Places (171);",
+     "If you have followed Site Repair (104), you have already taken care to leave the trees intact and undisturbed by new construction;"
+    ],
+    "places": [
+     {
+      "film": "efI77fzBgvg",
+      "title": "Greater World’s Earthship community",
+      "features": [
+       "gravel-pit-reclamation"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-24",
+    "number": 24,
+    "name": "Sacred Sites",
+    "band": "towns",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Sacred-Sites-(24)",
+    "said_by": [
+     "apl-24"
+    ],
+    "text": [
+     "Give every sacred site a place, or a sequence of places, where people can relax, enjoy themselves, and feel the presence of the place -- Quiet Backs (59), Zen View (134), Tree Places (171), Garden Seat (176)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-59",
+    "number": 59,
+    "name": "Quiet Backs",
+    "band": "towns",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Quiet-Backs-(59)",
+    "said_by": [
+     "apl-59"
+    ],
+    "text": [
+     "If possible, place the backs where there is water - Pools and Streams (64), Still Water (71), and where there are still great trees unharmed by traffic - Tree Places (171) ;"
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-60",
+    "number": 60,
+    "name": "Accessible Green",
+    "band": "towns",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Accessible-Green-(60)",
+    "said_by": [
+     "apl-60"
+    ],
+    "text": [
+     "Pay special attention to old trees, look after them - Tree Places (171);"
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-66",
+    "number": 66,
+    "name": "Holy Ground",
+    "band": "towns",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Holy-Ground-(66)",
+    "said_by": [
+     "apl-66"
+    ],
+    "text": [
+     "At each threshold between precincts build a gate - Main Gateways (53) - at each gate, a place to pause with a new view toward the next most inner place - Zen View (134) and at the innermost sanctum, something very quiet and able to inspire - perhaps a view, or no more than a simple tree, or pool - Pools and Streams (64), Tree Places (171) ..."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-70",
+    "number": 70,
+    "name": "Grave Sites",
+    "band": "towns",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Grave-Sites-(70)",
+    "said_by": [
+     "apl-70"
+    ],
+    "text": [
+     "and provide a simple seat or a bench under a tree, where people can be alone with their memories - Tree Places (171), Seat Spots (241) ..."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-96",
+    "number": 96,
+    "name": "Number of Stories",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Number-of-Stories-(96)",
+    "said_by": [
+     "apl-96"
+    ],
+    "text": [
+     "Place the buildings on the site, with special reverence for the land, and trees, and sun - Site Repair (104), South Facing Outdoors (105), Tree Places (171)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-103",
+    "number": 103,
+    "name": "Small Parking Lots",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Small-Parking-Lots-(103)",
+    "said_by": [
+     "apl-103"
+    ],
+    "text": [
+     "Shield even these quite modest parking lots with garden walls, and trees, and fences, so that they help to generate the space around them - Positive Outdoor Space (106), Tree Places (171), Garden Wall (173)] ..."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-106",
+    "number": 106,
+    "name": "Positive Outdoor Space",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Positive-Outdoor-Space-(106)",
+    "said_by": [
+     "apl-106"
+    ],
+    "text": [
+     "Use open trellised walks, walls, and trees to close off spaces which are too exposed - Tree Places (171), Garden Wall (173) Trellised Walk (174);"
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-120",
+    "number": 120,
+    "name": "Paths and Goals",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Paths-and-Goals-(120)",
+    "said_by": [
+     "apl-120"
+    ],
+    "text": [
+     "See Family of Entrances (102), Main Entrance (110), Tree Places (171), Seat Spots (241), Raised Flowers (245);"
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-126",
+    "number": 126,
+    "name": "Something Roughly in the Middle",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Something-Roughly-in-the-Middle-(126)",
+    "said_by": [
+     "apl-126"
+    ],
+    "text": [
+     "They may include High Places (62), Dancing in the Street (63), Pools and Streams (64), Public Outdoor Room (69), Still Water (71), Tree Places (171);"
+    ],
+    "places": [],
+    "both_here": []
+   }
+  ],
+  "below": [
+   {
+    "id": "apl-163",
+    "number": 163,
+    "name": "Outdoor Room",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Outdoor-Room-(163)",
+    "said_by": [
+     "apl-171"
+    ],
+    "text": [
+     "Make the trees form \"rooms\" and spaces, avenues, and squares, and groves, by placing trellises between the trees, and walks, and seats under the trees themselves - Outdoor Room (163), Trellised Walk (174), Garden Seat (176), Seat Spots (241)."
+    ],
+    "places": [
+     {
+      "film": "LZ6u1AXCefQ",
+      "title": "Jason & Sunni’s cordwood home",
+      "features": [
+       "screened-porch"
+      ]
+     },
+     {
+      "film": "QHpo46tawBs",
+      "title": "Milagro Cohousing, Tucson",
+      "features": [
+       "porch-lattice"
+      ]
+     },
+     {
+      "film": "hiSjH9bk6bI",
+      "title": "Sara and Jérémie’s Panjab houseboat",
+      "features": [
+       "outdoor-living"
+      ]
+     },
+     {
+      "film": "RNbPNnAx9xE",
+      "title": "Steve Mallinger’s timber pavilion home",
+      "features": [
+       "outdoor-entertaining"
+      ]
+     },
+     {
+      "film": "OQbOrk0_3x4",
+      "title": "Matt and Cristina’s rainforest home",
+      "features": [
+       "outdoor-cooking"
+      ]
+     }
+    ],
+    "both_here": [
+     {
+      "film": "QHpo46tawBs",
+      "title": "Milagro Cohousing, Tucson"
+     }
+    ]
+   },
+   {
+    "id": "apl-174",
+    "number": 174,
+    "name": "Trellised Walk",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Trellised-Walk-(174)",
+    "said_by": [
+     "apl-171",
+     "apl-174"
+    ],
+    "text": [
+     "Make the trees form \"rooms\" and spaces, avenues, and squares, and groves, by placing trellises between the trees, and walks, and seats under the trees themselves - Outdoor Room (163), Trellised Walk (174), Garden Seat (176), Seat Spots (241).",
+     "suppose the main spots of the garden have been defined - Outdoor Room (163), Tree Places (171), Greenhouse (175), Fruit Trees (170)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-176",
+    "number": 176,
+    "name": "Garden Seat",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Garden-Seat-(176)",
+    "said_by": [
+     "apl-171"
+    ],
+    "text": [
+     "Make the trees form \"rooms\" and spaces, avenues, and squares, and groves, by placing trellises between the trees, and walks, and seats under the trees themselves - Outdoor Room (163), Trellised Walk (174), Garden Seat (176), Seat Spots (241)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-241",
+    "number": 241,
+    "name": "Seat Spots",
+    "band": "construction",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Seat-Spots-(241)",
+    "said_by": [
+     "apl-171"
+    ],
+    "text": [
+     "Make the trees form \"rooms\" and spaces, avenues, and squares, and groves, by placing trellises between the trees, and walks, and seats under the trees themselves - Outdoor Room (163), Trellised Walk (174), Garden Seat (176), Seat Spots (241)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-243",
+    "number": 243,
+    "name": "Sitting Wall",
+    "band": "construction",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Sitting-Wall-(243)",
+    "said_by": [
+     "apl-171"
+    ],
+    "text": [
+     "One of the nicest ways to make a place beside a tree is to build a low wall, which protects the roots and makes a seat - Sitting Wall (243) ..."
+    ],
+    "places": [],
+    "both_here": []
+   }
+  ]
+ },
+ "terms": null,
+ "term_group": null,
+ "aliases_from_vocabulary": [],
+ "computed": {
+  "built": "2026-12-17T13:49:59",
+  "instance_hash": "194bfb4599d47247",
+  "counts": {
+   "instances": 2,
+   "places": 1,
+   "climate_classes": 1,
+   "climates": [
+    "BWh"
+   ],
+   "places_without_climate": 0,
+   "cost_stated_for_instance": 0,
+   "running_cost_stated": 0,
+   "place_build_cost_stated": 0,
+   "claims": 4,
+   "claims_with_kind": 4,
+   "instances_with_no_claim": 0,
+   "seen_and_said": 2,
+   "seen_only": 0,
+   "said_only": 0,
+   "not_current": 0,
+   "follows": 2,
+   "departs": 0
+  },
+  "places": [
+   {
+    "film": "QHpo46tawBs",
+    "title": "Milagro Cohousing, Tucson",
+    "where": "Arizona, United States",
+    "country": "United States",
+    "film_year": "2026",
+    "channel": "Kirsten Dirksen",
+    "derived": {
+     "climate": {
+      "koppen": "BWh",
+      "name": "hot desert"
+     },
+     "rain_mm": 318,
+     "zone": "9b",
+     "elevation_m": 722,
+     "from": "Tucson, Pima County, Arizona, United States",
+     "note": "Derived from the location the film discloses, not stated by the film."
+    },
+    "figures": {
+     "count": [
+      {
+       "id": "k-06",
+       "text": "The founders initially considered putting their two houses on a shared piece of land.",
+       "by": "unnamed speaker",
+       "at": 115.96,
+       "about": null,
+       "scope": "place",
+       "kind": "alternative",
+       "kind_group": "why",
+       "quantity": {
+        "value": 2,
+        "unit": "home",
+        "of": "count"
+       },
+       "text_source": "automatic captions"
+      }
+     ],
+     "age": [
+      {
+       "id": "k-11",
+       "text": "A resident reports living here for 23 years.",
+       "by": "unnamed speaker",
+       "at": 177.88,
+       "about": null,
+       "scope": "place",
+       "kind": "time",
+       "kind_group": "relied on",
+       "quantity": {
+        "value": 23,
+        "unit": "year",
+        "of": "age"
+       },
+       "text_source": "automatic captions"
+      },
+      {
+       "id": "k-12",
+       "text": "A resident moved from Wisconsin, having drawn communities as a child and fallen in love with the Sonoran Desert at age five.",
+       "by": "unnamed speaker",
+       "at": 177.88,
+       "about": null,
+       "scope": "place",
+       "kind": "household",
+       "kind_group": "living",
+       "quantity": {
+        "value": 5,
+        "unit": "year",
+        "of": "age"
+       },
+       "text_source": "automatic captions"
+      },
+      {
+       "id": "k-25",
+       "text": "Beth’s family moved here when her daughter was nine years old.",
+       "by": "Beth",
+       "at": 398.24,
+       "about": null,
+       "scope": "place",
+       "kind": "household",
+       "kind_group": "living",
+       "quantity": {
+        "value": 9,
+        "unit": "year",
+        "of": "age"
+       },
+       "text_source": "automatic captions"
+      },
+      {
+       "id": "k-56",
+       "text": "A resident raised her children in the Midwest and moved to Tucson at age 44, later growing to love it.",
+       "by": "unnamed speaker",
+       "at": 841.52,
+       "about": null,
+       "scope": "place",
+       "kind": "household",
+       "kind_group": "living",
+       "quantity": {
+        "value": 44,
+        "unit": "year",
+        "of": "age"
+       },
+       "text_source": "automatic captions"
+      }
+     ],
+     "build time": [
+      {
+       "id": "k-87",
+       "text": "The description says 28 households have spent 28 years building the community.",
+       "by": "Kirsten Dirksen",
+       "at": null,
+       "about": null,
+       "scope": "place",
+       "kind": "time",
+       "kind_group": "relied on",
+       "doubt": "The description’s 28-year account differs from the film’s 1993 starting point; the periods described may be different.",
+       "quantity": {
+        "value": 28,
+        "unit": "year",
+        "of": "build time"
+       }
+      }
+     ]
+    },
+    "claims_total": 104,
+    "claims_with_kind": 102,
+    "link": "?property=QHpo46tawBs"
+   }
+  ],
+  "instances": [
+   {
+    "id": "QHpo46tawBs/mesquite-shade",
+    "film": "QHpo46tawBs",
+    "feature": "mesquite-shade",
+    "title": "Planted mesquite canopy shading the paths",
+    "place_title": "Shared paths and planted gathering areas",
+    "part_of": {
+     "id": "layered-planting",
+     "title": "Layered tree and shrub planting beside paths"
+    },
+    "phase": "current",
+    "category": "Climate",
+    "terms": [
+     "shading"
+    ],
+    "evidence_status": "visual_and_spoken",
+    "seen_or_said": "seen and said",
+    "description": "The founders planted mesquites to create shade, which they considered essential to making the outdoor spaces bearable in the desert heat. One founder brought a mesquite from his Tucson backyard and planted it here in 2000; he describes it as 20 years old and credits its growth to the community’s irrigation system. He had not known beforehand how well it would thrive.",
+    "unknown": "Neither shade temperatures nor the tree’s age are measured; the age and year statements are not reconciled into a filming date.",
+    "thumbnail": "review/QHpo46tawBs/sample-0055.jpg",
+    "moments": {
+     "frames": [
+      212.07,
+      695.73,
+      702.47
+     ],
+     "spoken": [
+      [
+       205.44,
+       226.56
+      ],
+      [
+       701.28,
+       724
+      ]
+     ]
+    },
+    "claims": [
+     {
+      "id": "k-13",
+      "text": "Developing shaded areas was crucial because otherwise the community would be too hot.",
+      "by": "unnamed speaker",
+      "at": 220.88,
+      "about": "mesquite-shade",
+      "scope": "feature",
+      "kind": "climate",
+      "kind_group": "living",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "k-46",
+      "text": "A founder brought a mesquite from his Tucson backyard and planted it here in 2000; he calls it 20 years old.",
+      "by": "unnamed speaker",
+      "at": 701.28,
+      "about": "mesquite-shade",
+      "scope": "feature",
+      "kind": "sourcing",
+      "kind_group": "relied on",
+      "doubt": "The stated age of 20 years and planting in 2000 do not align with the 2026 upload date; the filming date is unknown.",
+      "quantity": {
+       "value": 20,
+       "unit": "year",
+       "of": "age"
+      },
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "k-47",
+      "text": "The transplanted mesquite thrived because of the community’s irrigation system.",
+      "by": "unnamed speaker",
+      "at": 720.08,
+      "about": "mesquite-shade",
+      "scope": "feature",
+      "kind": "reason",
+      "kind_group": "why",
+      "text_source": "automatic captions"
+     }
+    ],
+    "figures": [
+     {
+      "id": "k-46",
+      "text": "A founder brought a mesquite from his Tucson backyard and planted it here in 2000; he calls it 20 years old.",
+      "by": "unnamed speaker",
+      "at": 701.28,
+      "about": "mesquite-shade",
+      "scope": "feature",
+      "kind": "sourcing",
+      "kind_group": "relied on",
+      "doubt": "The stated age of 20 years and planting in 2000 do not align with the 2026 upload date; the filming date is unknown.",
+      "quantity": {
+       "value": 20,
+       "unit": "year",
+       "of": "age"
+      },
+      "text_source": "automatic captions"
+     }
+    ],
+    "kinded": {
+     "living": [
+      "k-13"
+     ],
+     "relied on": [
+      "k-46"
+     ],
+     "why": [
+      "k-47"
+     ]
+    },
+    "parts_counted": [],
+    "assignment": {
+     "fit": "strong",
+     "stance": "follows",
+     "basis": [
+      {
+       "claim": {
+        "id": "k-13",
+        "text": "Developing shaded areas was crucial because otherwise the community would be too hot.",
+        "by": "unnamed speaker",
+        "at": 220.88,
+        "about": "mesquite-shade",
+        "scope": "feature",
+        "kind": "climate",
+        "kind_group": "living",
+        "text_source": "automatic captions"
+       }
+      }
+     ],
+     "why": "Planted trees make the shaded places along the paths that the heat makes necessary.",
+     "source": "gold-mapping"
+    }
+   },
+   {
+    "id": "QHpo46tawBs/retained-saguaro",
+    "film": "QHpo46tawBs",
+    "feature": "retained-saguaro",
+    "title": "Saguaro retained immediately outside Beth’s bedroom",
+    "place_title": "Beth’s home",
+    "part_of": null,
+    "phase": "current",
+    "category": "Land",
+    "terms": [],
+    "evidence_status": "visual_and_spoken",
+    "seen_or_said": "seen and said",
+    "description": "Beth says the house was built around the existing saguaro outside the bedroom rather than removing it. She tentatively puts its age at around 150 years, based on its developed arms.",
+    "unknown": "No age assessment or construction protection record is supplied; the tentative estimate is not treated as fact.",
+    "thumbnail": "review/QHpo46tawBs/sample-0150.jpg",
+    "moments": {
+     "frames": [
+      517.33,
+      525.27,
+      528.0
+     ],
+     "spoken": [
+      [
+       518.8,
+       530.2
+      ]
+     ]
+    },
+    "claims": [
+     {
+      "id": "k-34",
+      "text": "Beth says the house was built around a saguaro she tentatively estimates to be about 150 years old.",
+      "by": "Beth",
+      "at": 516.64,
+      "about": "retained-saguaro",
+      "scope": "feature",
+      "kind": "method",
+      "kind_group": "how",
+      "quantity": {
+       "value": 150,
+       "unit": "year",
+       "of": "age",
+       "approx": true
+      },
+      "text_source": "automatic captions"
+     }
+    ],
+    "figures": [
+     {
+      "id": "k-34",
+      "text": "Beth says the house was built around a saguaro she tentatively estimates to be about 150 years old.",
+      "by": "Beth",
+      "at": 516.64,
+      "about": "retained-saguaro",
+      "scope": "feature",
+      "kind": "method",
+      "kind_group": "how",
+      "quantity": {
+       "value": 150,
+       "unit": "year",
+       "of": "age",
+       "approx": true
+      },
+      "text_source": "automatic captions"
+     }
+    ],
+    "kinded": {
+     "how": [
+      "k-34"
+     ]
+    },
+    "parts_counted": [],
+    "assignment": {
+     "fit": "strong",
+     "stance": "follows",
+     "basis": [
+      {
+       "claim": {
+        "id": "k-34",
+        "text": "Beth says the house was built around a saguaro she tentatively estimates to be about 150 years old.",
+        "by": "Beth",
+        "at": 516.64,
+        "about": "retained-saguaro",
+        "scope": "feature",
+        "kind": "method",
+        "kind_group": "how",
+        "quantity": {
+         "value": 150,
+         "unit": "year",
+         "of": "age",
+         "approx": true
+        },
+        "text_source": "automatic captions"
+       }
+      }
+     ],
+     "why": "The house was built around an old saguaro, which now fills the bedroom window.",
+     "source": "gold-mapping"
+    }
+   }
+  ]
+ },
+ "checks": []
+}

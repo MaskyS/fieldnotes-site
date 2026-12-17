@@ -1,0 +1,81 @@
+/* Idea and pattern pages (TRIAL). Loaded by src/components/IdeaView.js. Same tokens as
+   style.css. Instances are small multiples: one tile form, picture first, no boxes; green
+   only on what plays the film, amber only on what to trust less. */
+.idea { max-width: 1240px; }
+.idea section { margin-top: var(--s-12); }
+.idea section > h2 { font-family: var(--serif); font-size: var(--t4); font-weight: 500; margin: 0 0 var(--s-4); }
+.idea .meta { font-size: var(--t1); color: var(--ink-3); margin: var(--s-2) 0 0; }
+.idea .proposed { color: var(--amber); font-size: var(--t1); }
+.idea .who { font-family: var(--sans); font-size: var(--t1); color: var(--ink-3); }
+.idea .doubt { display: block; color: var(--amber); font-size: var(--t1); margin-top: var(--s-1); }
+.idea q { font-family: var(--serif); }
+.idea a.moment { font-family: var(--cond); font-weight: 500; text-decoration: none; }
+.idea a.play { font-size: 15px; line-height: 1; padding: 0 2px; }
+
+/* The head: the name, what it is, and for a pattern the book's own words. */
+.idea-head h1 { font-size: var(--t6); line-height: 1.1; margin: 0; }
+.idea-head .idea-of { font-family: var(--cond); font-size: 14px; font-weight: 500; color: var(--ink-3); margin: var(--s-2) 0 0; }
+.idea .pattern-text { margin: var(--s-6) 0 0; padding: 0; max-width: 70ch; }
+.idea .pattern-text p { font-family: var(--serif); font-size: var(--t3); line-height: 1.55; margin: 0 0 var(--s-3); }
+.idea .pattern-text .problem { font-weight: 500; }
+.idea .pattern-text .therefore { font-style: italic; }
+.idea .pattern-text .credit { font-family: var(--sans); font-size: var(--t1); color: var(--ink-3); }
+.idea .pattern-text .credit a { color: var(--ink-2); }
+.idea .idea-gloss { font-family: var(--serif); font-size: var(--t3); color: var(--ink-2); max-width: 70ch; margin: var(--s-4) 0 0; }
+
+
+/* Tiles: the picture leads, then the place, then why, then the words, then what is open. */
+.idea ol.tiles { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: var(--s-10) var(--s-8); }
+.idea .tile { min-width: 0; scroll-margin-top: var(--s-8); }
+.idea .tile .pic { position: relative; display: block; }
+.idea .tile .pic img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 4px; background: var(--line); }
+.idea .tile h3 { font-family: var(--serif); font-size: var(--t3); font-weight: 500; line-height: 1.3; margin: var(--s-3) 0 var(--s-1); }
+.idea .tile h3 a { color: var(--ink); }
+.idea .tile .where { font-size: var(--t1); color: var(--ink-3); margin: 0; }
+.idea .tile .where a { color: var(--ink-2); }
+.idea .tile .only { color: var(--amber); }
+.idea .tile .why { font-family: var(--serif); font-size: var(--t2); line-height: 1.5; margin: var(--s-3) 0 0; }
+.idea .tile ul.said { list-style: none; margin: var(--s-3) 0 0; padding: 0; }
+.idea .tile ul.said li { font-size: var(--t2); line-height: 1.45; }
+.idea .tile ul.said li + li { margin-top: var(--s-2); }
+.idea .tile ul.said q { font-style: italic; }
+.idea .tile ul.because li { font-size: var(--t3); }
+.idea .tile ul.because q { font-style: normal; }
+.idea-departures .tile .why { font-size: var(--t1); color: var(--ink-3); font-family: var(--sans); }
+.idea .tile .figure { font-family: var(--cond); font-size: 14px; font-weight: 500; margin: var(--s-2) 0 0; }
+.idea .tile .unknown { font-family: var(--serif); font-size: var(--t1); line-height: 1.45; color: var(--amber); margin: var(--s-3) 0 0; }
+
+.idea-sun .sun-place { max-width: 900px; border-bottom: 1px solid var(--line); padding: var(--s-3) 0; }
+.idea-sun .sun-place h3 { font-family: var(--serif); font-size: var(--t3); font-weight: 500; margin: 0 0 var(--s-1); }
+.idea-sun .sun-place h3 a { color: var(--ink); }
+
+.idea-network ul.pairs { list-style: none; margin: 0 0 var(--s-6); padding: 0; font-family: var(--serif); font-size: var(--t3); max-width: 75ch; }
+.idea-network ul.pairs li + li { margin-top: var(--s-2); }
+.idea-network .network { display: grid; grid-template-columns: 1fr 1fr; gap: var(--s-8); max-width: 1100px; }
+.idea-network h3 { font-family: var(--cond); font-size: 14px; font-weight: 500; color: var(--ink-2); margin: 0 0 var(--s-2); padding-bottom: var(--s-2); border-bottom: 1px solid var(--line-strong); }
+.idea-network ul.neighbours { list-style: none; margin: 0; padding: 0; }
+.idea-network ul.neighbours li { padding: var(--s-2) 0; border-bottom: 1px solid var(--line); }
+.idea-network ul.neighbours .num { font-family: var(--cond); color: var(--ink-3); display: inline-block; min-width: 2.2em; font-variant-numeric: tabular-nums; }
+.idea-network ul.neighbours > li > span:not(.num), .idea-network ul.neighbours > li > a { font-family: var(--serif); font-size: var(--t3); }
+.idea-network ul.neighbours > li > span:not(.num) { color: var(--ink); }
+.idea a.ext { color: var(--ink-2); text-decoration: underline; text-decoration-color: var(--line-strong); text-underline-offset: 2px; }
+.idea a.ext::after { content: ' ↗'; font-family: var(--sans); font-size: 0.78em; color: var(--ink-3); }
+.idea a.ext:hover { color: var(--green); text-decoration-color: var(--green); }
+.idea-network small.at { display: block; padding-left: 2.2em; color: var(--ink-3); }
+.idea-network small.at a { color: var(--ink-2); }
+.idea-network small.at a.both { color: var(--ink); font-weight: 600; }
+.idea-network .quiet { font-size: var(--t1); color: var(--ink-3); line-height: 1.6; margin-top: var(--s-3); }
+.idea-network .quiet a.ext { color: var(--ink-3); }
+.idea-network .quiet a.ext:hover { color: var(--ink); }
+
+.idea ul.lineage, .idea-aliases ul { list-style: none; margin: 0; padding: 0; }
+.idea ul.lineage li, .idea-aliases li { padding: var(--s-2) 0; border-bottom: 1px solid var(--line); }
+.idea-others p { line-height: 1.8; margin: 0; }
+.idea-others small { font-family: var(--cond); color: var(--ink-3); }
+
+@media (max-width: 900px) {
+  .idea section { margin-top: var(--s-8); }
+  .idea-head h1 { font-size: var(--t5); }
+  .idea ol.tiles { gap: var(--s-8); }
+  .idea-network .network { grid-template-columns: 1fr; gap: var(--s-4); }
+}

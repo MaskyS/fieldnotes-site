@@ -1,0 +1,581 @@
+{
+ "id": "apl-138",
+ "kind": "pattern",
+ "title": "Sleeping to the East",
+ "pattern": {
+  "id": "apl-138",
+  "number": 138,
+  "name": "Sleeping to the East",
+  "band": "buildings",
+  "section": "Private Rooms",
+  "confidence": "medium",
+  "page": 656,
+  "problem": "This is one of the patterns people most often disagree with. However, we believe they are mistaken.",
+  "solution": "Give those parts of the house where people sleep, an eastern orientation, so that they wake up with the sun and light. This means, typically, that the sleeping area needs to be on the eastern side of the house; but it can also be on the western side provided there is a courtyard or a terrace to the east of it.",
+  "url": "https://patternlanguage.cc/Patterns/Sleeping-to-the-East-(138)",
+  "attribution": "Christopher Alexander, Sara Ishikawa, Murray Silverstein et al., A Pattern Language: Towns, Buildings, Construction (Oxford University Press, 1977); text via patternlanguage.cc, under its LICENSE",
+  "licence": "non-commercial, attribution",
+  "gloss": null,
+  "cite": "Christopher Alexander, Sara Ishikawa, Murray Silverstein et al., A Pattern Language: Towns, Buildings, Construction (Oxford University Press, 1977)",
+  "via": "https://patternlanguage.cc",
+  "licence_url": "https://patternlanguage.cc/LICENSE",
+  "orientation": true
+ },
+ "neighbours": {
+  "above": [
+   {
+    "id": "apl-128",
+    "number": 128,
+    "name": "Indoor Sunlight",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Indoor-Sunlight-(128)",
+    "said_by": [
+     "apl-128",
+     "apl-138"
+    ],
+    "text": [
+     "Give the bedrooms eastern exposure - Sleeping to the East (138), and put storage and garages to the north - North Face (162).",
+     "This pattern settles the position of the bedrooms by placing them to face the east, and thereby complements the effect of Indoor Sunlight (128), which places the more public rooms toward the south."
+    ],
+    "places": [
+     {
+      "film": "swrez2ZA0cc",
+      "title": "Morris homestead",
+      "features": [
+       "south-glazing",
+       "earth-home"
+      ]
+     },
+     {
+      "film": "aucsiGWbEyU",
+      "title": "Mathieu Munsch's earth-and-straw house",
+      "features": [
+       "solar-shading"
+      ]
+     },
+     {
+      "film": "QHpo46tawBs",
+      "title": "Milagro Cohousing, Tucson",
+      "features": [
+       "beth-passive-solar"
+      ]
+     },
+     {
+      "film": "efI77fzBgvg",
+      "title": "Greater World’s Earthship community",
+      "features": [
+       "duke-solar-glazing"
+      ]
+     },
+     {
+      "film": "koKg8Hgz-mE",
+      "title": "Michel and Gaelle’s split-level Paris apartment",
+      "features": [
+       "daylight"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-127",
+    "number": 127,
+    "name": "Intimacy Gradient",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Intimacy-Gradient-(127)",
+    "said_by": [
+     "apl-138"
+    ],
+    "text": [
+     "at the back of the Intimacy Gradient (127), the position of the Couple's Realm (136) and Children's Realm (137), give some idea of where bedrooms will be."
+    ],
+    "places": [
+     {
+      "film": "RNbPNnAx9xE",
+      "title": "Steve Mallinger’s timber pavilion home",
+      "features": [
+       "main-living-dining"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-136",
+    "number": 136,
+    "name": "Couple's Realm",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Couple's-Realm-(136)",
+    "said_by": [
+     "apl-136",
+     "apl-138"
+    ],
+    "text": [
+     "At the heart of the couple's realm, place the bed - Marriage Bed (187) so it has morning light - Sleeping to the East (138), and, beside it, the Dressing Rooms (189) ;",
+     "at the back of the Intimacy Gradient (127), the position of the Couple's Realm (136) and Children's Realm (137), give some idea of where bedrooms will be."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-137",
+    "number": 137,
+    "name": "Children's Realm",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Children's-Realm-(137)",
+    "said_by": [
+     "apl-138"
+    ],
+    "text": [
+     "at the back of the Intimacy Gradient (127), the position of the Couple's Realm (136) and Children's Realm (137), give some idea of where bedrooms will be."
+    ],
+    "places": [],
+    "both_here": []
+   }
+  ],
+  "below": [
+   {
+    "id": "apl-143",
+    "number": 143,
+    "name": "Bed Cluster",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Bed-Cluster-(143)",
+    "said_by": [
+     "apl-138",
+     "apl-143"
+    ],
+    "text": [
+     "Place all the beds with care, so that they get the morning light, not only as a group - Couple's Realm (136), Bed Cluster (143), but individually, so that each gets eastern light from some specific window - Marriage Bed (187), Bed Alcove (188).",
+     "Beyond that, they are in places facing east to get the morning light - Sleeping to the East (138)."
+    ],
+    "places": [
+     {
+      "film": "LZ6u1AXCefQ",
+      "title": "Jason & Sunni’s cordwood home",
+      "features": [
+       "grandchildren-room"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-144",
+    "number": 144,
+    "name": "Bathing Room",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Bathing-Room-(144)",
+    "said_by": [
+     "apl-144"
+    ],
+    "text": [
+     "It does it by changing the present character of bathing rooms completely: And its position is so clear, and so essential, that it will probably help to form the sleeping areas and public areas given by larger patterns: Intimacy Gradient (127), Common Areas at the Heart (129), Couple's Realm (136), Children's Realm (137), Sleeping to the East (138), Bed Cluster (143)."
+    ],
+    "places": [
+     {
+      "film": "4fEeh-8OFT8",
+      "title": "An artist couple’s narrow Tokyo home",
+      "features": [
+       "bathroom-suite"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-180",
+    "number": 180,
+    "name": "Window Place",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Window-Place-(180)",
+    "said_by": [
+     "apl-138"
+    ],
+    "text": [
+     "If there is room, make this window function as a Window Place (180)."
+    ],
+    "places": [
+     {
+      "film": "koKg8Hgz-mE",
+      "title": "Michel and Gaelle’s split-level Paris apartment",
+      "features": [
+       "living-landing"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-188",
+    "number": 188,
+    "name": "Bed Alcove",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Bed-Alcove-(188)",
+    "said_by": [
+     "apl-138"
+    ],
+    "text": [
+     "Place all the beds with care, so that they get the morning light, not only as a group - Couple's Realm (136), Bed Cluster (143), but individually, so that each gets eastern light from some specific window - Marriage Bed (187), Bed Alcove (188)."
+    ],
+    "places": [
+     {
+      "film": "hiSjH9bk6bI",
+      "title": "Sara and Jérémie’s Panjab houseboat",
+      "features": [
+       "studio-sleeping"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-136",
+    "number": 136,
+    "name": "Couple's Realm",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Couple's-Realm-(136)",
+    "said_by": [
+     "apl-138"
+    ],
+    "text": [
+     "Place all the beds with care, so that they get the morning light, not only as a group - Couple's Realm (136), Bed Cluster (143), but individually, so that each gets eastern light from some specific window - Marriage Bed (187), Bed Alcove (188)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-186",
+    "number": 186,
+    "name": "Communal Sleeping",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Communal-Sleeping-(186)",
+    "said_by": [
+     "apl-186"
+    ],
+    "text": [
+     "by this time the sleeping areas have been defined - Couple's Realm (136), Children's Realm (137), Sleeping to the East (138), Bed Cluster (143)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-187",
+    "number": 187,
+    "name": "Marriage Bed",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Marriage-Bed-(187)",
+    "said_by": [
+     "apl-138"
+    ],
+    "text": [
+     "Place all the beds with care, so that they get the morning light, not only as a group - Couple's Realm (136), Bed Cluster (143), but individually, so that each gets eastern light from some specific window - Marriage Bed (187), Bed Alcove (188)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-221",
+    "number": 221,
+    "name": "Natural Doors and Windows",
+    "band": "construction",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Natural-Doors-and-Windows-(221)",
+    "said_by": [
+     "apl-138"
+    ],
+    "text": [
+     "Place the window nearest the bed carefully so that it frames a view which tells a person waking what the weather is like - Natural Doors and Windows (221) ..."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-238",
+    "number": 238,
+    "name": "Filtered Light",
+    "band": "construction",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Filtered-Light-(238)",
+    "said_by": [
+     "apl-138"
+    ],
+    "text": [
+     "Use Filtered Light (238) to prevent the sun from shining too directly on the bed."
+    ],
+    "places": [],
+    "both_here": []
+   }
+  ]
+ },
+ "terms": null,
+ "term_group": null,
+ "aliases_from_vocabulary": [],
+ "computed": {
+  "built": "2026-12-17T13:49:59",
+  "instance_hash": "5bd1439e5155812c",
+  "counts": {
+   "instances": 2,
+   "places": 2,
+   "climate_classes": 2,
+   "climates": [
+    "Cfa",
+    "Cfb"
+   ],
+   "places_without_climate": 0,
+   "cost_stated_for_instance": 0,
+   "running_cost_stated": 0,
+   "place_build_cost_stated": 0,
+   "claims": 4,
+   "claims_with_kind": 3,
+   "instances_with_no_claim": 0,
+   "seen_and_said": 2,
+   "seen_only": 0,
+   "said_only": 0,
+   "not_current": 0,
+   "follows": 0,
+   "departs": 2
+  },
+  "places": [
+   {
+    "film": "2twuMtzLv10",
+    "title": "Margo’s self-built shed home",
+    "where": "Central Virginia, United States",
+    "country": "United States",
+    "film_year": "2026",
+    "channel": "Tiny Home Tours",
+    "derived": {
+     "climate": {
+      "koppen": "Cfa",
+      "name": "humid subtropical"
+     },
+     "rain_mm": 1112,
+     "zone": "8a",
+     "elevation_m": null,
+     "from": "Virginia, United States",
+     "note": "Derived from the location the film discloses, not stated by the film."
+    },
+    "figures": {},
+    "claims_total": 45,
+    "claims_with_kind": 0,
+    "link": "?property=2twuMtzLv10"
+   },
+   {
+    "film": "koKg8Hgz-mE",
+    "title": "Michel and Gaelle’s split-level Paris apartment",
+    "where": "Montparnasse, France",
+    "country": "France",
+    "film_year": "2016",
+    "channel": "Kirsten Dirksen",
+    "derived": {
+     "climate": {
+      "koppen": "Cfb",
+      "name": "temperate oceanic"
+     },
+     "rain_mm": 632,
+     "zone": "8b",
+     "elevation_m": 59,
+     "from": "Montparnasse, Paris, Ile-de-France, Metropolitan France, 75006, France",
+     "note": "Derived from the location the film discloses, not stated by the film."
+    },
+    "figures": {},
+    "claims_total": 78,
+    "claims_with_kind": 78,
+    "link": "?property=koKg8Hgz-mE"
+   }
+  ],
+  "instances": [
+   {
+    "id": "2twuMtzLv10/skylight",
+    "film": "2twuMtzLv10",
+    "feature": "skylight",
+    "title": "Loft skylight and blackout roller shade",
+    "place_title": "Loft sleeping area",
+    "part_of": {
+     "id": "shed-house",
+     "title": "Self-finished shed tiny house"
+    },
+    "phase": "current",
+    "category": "Climate",
+    "terms": [
+     "skylight",
+     "shading"
+    ],
+    "evidence_status": "visual_and_spoken",
+    "seen_or_said": "seen and said",
+    "description": "Margo added the skylight to make the low sleeping loft feel less enclosed and estimates that its recess gives her about 9 inches [22.9 cm] of extra headroom. She considers it essential to making the bed feel comfortable rather than claustrophobic. A blackout roller shade keeps early daylight out; without it, she says she would be waking at 6 a.m. every day.",
+    "unknown": "Headroom is not measured on camera; glazing, opening mechanism, flashing and escape suitability are not established.",
+    "thumbnail": "review/2twuMtzLv10/sample-0222.jpg",
+    "moments": {
+     "frames": [
+      1152.0,
+      1159.5,
+      1162.5
+     ],
+     "spoken": [
+      [
+       1136.52,
+       1165.52
+      ]
+     ]
+    },
+    "claims": [
+     {
+      "id": "skylight-headroom",
+      "text": "Skylight adds about 9 inches [22.86 cm] of headroom.",
+      "by": "Margo",
+      "at": 1148.92,
+      "about": "skylight",
+      "scope": "feature",
+      "text_source": "automatic captions"
+     }
+    ],
+    "figures": [],
+    "kinded": {},
+    "parts_counted": [],
+    "assignment": {
+     "fit": "strong",
+     "stance": "departs",
+     "basis": [
+      {
+       "at": 1137,
+       "end": 1166,
+       "words": "love it. There was [music] no way that this bed would have felt comfortable and not claustrophobic if I didn't have some sort of way to just open up this space. So, by having a skylight, I think I got about 9 more inches right there of headroom and I uh just space so that it feels a little bit bigger. There is also a blackout roller shade that's on there as well. That's definitely essential unless you want to wake up at [music] 6:00 a.m. every single day."
+      }
+     ],
+     "why": "A skylight over the bed would wake her with the early sun; she says the blackout shade is essential to keep the sleeping place dark.",
+     "source": "gold-mapping"
+    }
+   },
+   {
+    "id": "koKg8Hgz-mE/bedroom",
+    "film": "koKg8Hgz-mE",
+    "feature": "bedroom",
+    "title": "Windowless basement sleeping room",
+    "place_title": "Basement bedroom and fitted utility storage",
+    "part_of": {
+     "id": "apartment",
+     "title": "Michel and Gaelle’s split-level apartment"
+    },
+    "phase": "current",
+    "category": "Life",
+    "terms": [
+     "bedroom"
+    ],
+    "evidence_status": "visual_and_spoken",
+    "seen_or_said": "seen and said",
+    "description": "The bedroom occupies the windowless basement. Jérôme Vinçon treated the lack of daylight as an advantage for sleeping in complete darkness and chose this level for the quiet he found there compared with traffic noise at street level. The trade-off is a sleeping room entirely dependent on artificial light when illumination is wanted.",
+    "unknown": "Noise, ventilation, humidity and bed dimensions are not documented.",
+    "thumbnail": "review/koKg8Hgz-mE/sample-0225.jpg",
+    "moments": {
+     "frames": [
+      628.5,
+      641.5,
+      979.0
+     ],
+     "spoken": [
+      [
+       616.96,
+       650.88
+      ],
+      [
+       737.76,
+       745.12
+      ]
+     ]
+    },
+    "claims": [
+     {
+      "id": "dark-bedroom",
+      "text": "Jérôme saw the basement’s lack of daylight as an advantage for a bedroom offering complete darkness and quiet.",
+      "by": "Jérôme Vinçon",
+      "at": 619.8,
+      "about": "bedroom",
+      "scope": "feature",
+      "kind": "reason",
+      "kind_group": "why",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "quiet-bedroom",
+      "text": "The basement sleeping area is quieter than street level.",
+      "by": "Jérôme Vinçon",
+      "at": 627.8,
+      "about": "bedroom",
+      "scope": "feature",
+      "kind": "fact",
+      "kind_group": "what",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "k-23",
+      "text": "Street traffic noise at ground level helped Jérôme choose the basement as the intimate bedroom space.",
+      "by": "Jérôme Vinçon",
+      "at": 630.56,
+      "about": "bedroom",
+      "scope": "feature",
+      "kind": "reason",
+      "kind_group": "why",
+      "text_source": "automatic captions"
+     }
+    ],
+    "figures": [],
+    "kinded": {
+     "what": [
+      "quiet-bedroom"
+     ],
+     "why": [
+      "dark-bedroom",
+      "k-23"
+     ]
+    },
+    "parts_counted": [],
+    "assignment": {
+     "fit": "strong",
+     "stance": "departs",
+     "basis": [
+      {
+       "claim": {
+        "id": "quiet-bedroom",
+        "text": "The basement sleeping area is quieter than street level.",
+        "by": "Jérôme Vinçon",
+        "at": 627.8,
+        "about": "bedroom",
+        "scope": "feature",
+        "kind": "fact",
+        "kind_group": "what",
+        "text_source": "automatic captions"
+       }
+      }
+     ],
+     "why": "The bed is put in the windowless cellar on purpose, for darkness and quiet away from the street, not for morning light.",
+     "source": "gold-mapping"
+    }
+   }
+  ]
+ },
+ "checks": []
+}

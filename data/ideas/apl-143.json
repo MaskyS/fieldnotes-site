@@ -1,0 +1,646 @@
+{
+ "id": "apl-143",
+ "kind": "pattern",
+ "title": "Bed Cluster",
+ "pattern": {
+  "id": "apl-143",
+  "number": 143,
+  "name": "Bed Cluster",
+  "band": "buildings",
+  "section": "Private Rooms",
+  "confidence": "medium",
+  "page": 676,
+  "problem": "Every child in the family needs a private place, generally centered around the bed. But in many cultures, perhaps all cultures, young children feel isolated if they sleep alone, if their sleeping area is too private.",
+  "solution": "Place the children’s beds in alcoves or small alcove-like rooms, around a common playspace. Make each alcove large enough to contain a table, or chair, or shelves—at least some floor area, where each child has their own things. Give the alcoves curtains looking into the common space, but not walls or doors, which will tend once more to isolate the beds too greatly.",
+  "url": "https://patternlanguage.cc/Patterns/Bed-Cluster-(143)",
+  "attribution": "Christopher Alexander, Sara Ishikawa, Murray Silverstein et al., A Pattern Language: Towns, Buildings, Construction (Oxford University Press, 1977); text via patternlanguage.cc, under its LICENSE",
+  "licence": "non-commercial, attribution",
+  "gloss": null,
+  "cite": "Christopher Alexander, Sara Ishikawa, Murray Silverstein et al., A Pattern Language: Towns, Buildings, Construction (Oxford University Press, 1977)",
+  "via": "https://patternlanguage.cc",
+  "licence_url": "https://patternlanguage.cc/LICENSE",
+  "orientation": false
+ },
+ "neighbours": {
+  "above": [
+   {
+    "id": "apl-76",
+    "number": 76,
+    "name": "House for a Small Family",
+    "band": "towns",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/House-for-a-Small-Family-(76)",
+    "said_by": [
+     "apl-76"
+    ],
+    "text": [
+     "build the three main parts according to the specific patterns for those parts - Common Areas at the Heart (129), Couple's Realm (136), Bed Cluster (143) and connect the common areas, and the bed cluster according to the Children's Realm (137) ..."
+    ],
+    "places": [
+     {
+      "film": "QHpo46tawBs",
+      "title": "Milagro Cohousing, Tucson",
+      "features": [
+       "beth-compact-home"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-136",
+    "number": 136,
+    "name": "Couple's Realm",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Couple's-Realm-(136)",
+    "said_by": [
+     "apl-143"
+    ],
+    "text": [
+     "the sleeping areas have been defined to be inside the Couple's Realm (136) and Children's Realm (137)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-137",
+    "number": 137,
+    "name": "Children's Realm",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Children's-Realm-(137)",
+    "said_by": [
+     "apl-137",
+     "apl-143"
+    ],
+    "text": [
+     "Develop the cluster of children's beds according to Bed Cluster (143);",
+     "the sleeping areas have been defined to be inside the Couple's Realm (136) and Children's Realm (137)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-138",
+    "number": 138,
+    "name": "Sleeping to the East",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Sleeping-to-the-East-(138)",
+    "said_by": [
+     "apl-138",
+     "apl-143"
+    ],
+    "text": [
+     "Place all the beds with care, so that they get the morning light, not only as a group - Couple's Realm (136), Bed Cluster (143), but individually, so that each gets eastern light from some specific window - Marriage Bed (187), Bed Alcove (188).",
+     "Beyond that, they are in places facing east to get the morning light - Sleeping to the East (138)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-186",
+    "number": 186,
+    "name": "Communal Sleeping",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Communal-Sleeping-(186)",
+    "said_by": [
+     "apl-186"
+    ],
+    "text": [
+     "The children have this pattern for themselves already - if bed alcoves are placed in a cluster - Bed Cluster (143) ..."
+    ],
+    "places": [],
+    "both_here": []
+   }
+  ],
+  "below": [
+   {
+    "id": "apl-144",
+    "number": 144,
+    "name": "Bathing Room",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Bathing-Room-(144)",
+    "said_by": [
+     "apl-144"
+    ],
+    "text": [
+     "It does it by changing the present character of bathing rooms completely: And its position is so clear, and so essential, that it will probably help to form the sleeping areas and public areas given by larger patterns: Intimacy Gradient (127), Common Areas at the Heart (129), Couple's Realm (136), Children's Realm (137), Sleeping to the East (138), Bed Cluster (143)."
+    ],
+    "places": [
+     {
+      "film": "4fEeh-8OFT8",
+      "title": "An artist couple’s narrow Tokyo home",
+      "features": [
+       "bathroom-suite"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-188",
+    "number": 188,
+    "name": "Bed Alcove",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Bed-Alcove-(188)",
+    "said_by": [
+     "apl-143",
+     "apl-188"
+    ],
+    "text": [
+     "In both cases, build the individual alcoves according to Bed Alcove (188);",
+     "bed alcoves help to generate the form of Bed Cluster (143), Communal Sleeping (186) and Marriage Bed (187) For children, each alcove also functions as A Room of One's Own (141), so that even in the smallest house, not only the adults, but every child can have at least a small place to call his own."
+    ],
+    "places": [
+     {
+      "film": "hiSjH9bk6bI",
+      "title": "Sara and Jérémie’s Panjab houseboat",
+      "features": [
+       "studio-sleeping"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-189",
+    "number": 189,
+    "name": "Dressing Rooms",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Dressing-Rooms-(189)",
+    "said_by": [
+     "apl-143"
+    ],
+    "text": [
+     "Use the location of dressing areas and closets to help shape the bed cluster and the individual alcoves - Dressing Rooms (189), Closets Between Rooms (198);"
+    ],
+    "places": [
+     {
+      "film": "hiSjH9bk6bI",
+      "title": "Sara and Jérémie’s Panjab houseboat",
+      "features": [
+       "dressing-storage"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-137",
+    "number": 137,
+    "name": "Children's Realm",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Children's-Realm-(137)",
+    "said_by": [
+     "apl-143"
+    ],
+    "text": [
+     "if the cluster is for children, shape the playspace in the middle according to the specifications of Children's Realm (137), and make the path which leads from the beds, past the kitchen, to the outdoors, according to that pattern too."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-159",
+    "number": 159,
+    "name": "Light on Two Sides of Every Room",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Light-on-Two-Sides-of-Every-Room-(159)",
+    "said_by": [
+     "apl-143"
+    ],
+    "text": [
+     "Give the entire space Light on Two Sides of Every Room (159)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-186",
+    "number": 186,
+    "name": "Communal Sleeping",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Communal-Sleeping-(186)",
+    "said_by": [
+     "apl-143",
+     "apl-186"
+    ],
+    "text": [
+     "Another version of this pattern, more suitable for adults, is given by Communal Sleeping (186).",
+     "by this time the sleeping areas have been defined - Couple's Realm (136), Children's Realm (137), Sleeping to the East (138), Bed Cluster (143)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-191",
+    "number": 191,
+    "name": "The Shape of Indoor Space",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/The-Shape-of-Indoor-Space-(191)",
+    "said_by": [
+     "apl-143"
+    ],
+    "text": [
+     "And for the shape of this space in more detail and its construction, start with The Shape of Indoor Space (191) ..."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-198",
+    "number": 198,
+    "name": "Closets Between Rooms",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Closets-Between-Rooms-(198)",
+    "said_by": [
+     "apl-143"
+    ],
+    "text": [
+     "Use the location of dressing areas and closets to help shape the bed cluster and the individual alcoves - Dressing Rooms (189), Closets Between Rooms (198);"
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-203",
+    "number": 203,
+    "name": "Child Caves",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Child-Caves-(203)",
+    "said_by": [
+     "apl-143"
+    ],
+    "text": [
+     "include some tiny nooks and crannies - Child Caves (203)."
+    ],
+    "places": [],
+    "both_here": []
+   }
+  ]
+ },
+ "terms": null,
+ "term_group": null,
+ "aliases_from_vocabulary": [],
+ "computed": {
+  "built": "2026-12-17T13:49:59",
+  "instance_hash": "b1950d1a2f142e06",
+  "counts": {
+   "instances": 1,
+   "places": 1,
+   "climate_classes": 1,
+   "climates": [
+    "Dfa"
+   ],
+   "places_without_climate": 0,
+   "cost_stated_for_instance": 0,
+   "running_cost_stated": 0,
+   "place_build_cost_stated": 1,
+   "claims": 2,
+   "claims_with_kind": 2,
+   "instances_with_no_claim": 0,
+   "seen_and_said": 1,
+   "seen_only": 0,
+   "said_only": 0,
+   "not_current": 1,
+   "follows": 1,
+   "departs": 0
+  },
+  "places": [
+   {
+    "film": "LZ6u1AXCefQ",
+    "title": "Jason & Sunni’s cordwood home",
+    "where": "Ozarks, Missouri, United States",
+    "country": "United States",
+    "film_year": "2026",
+    "channel": "Kirsten Dirksen",
+    "derived": {
+     "climate": {
+      "koppen": "Dfa",
+      "name": "hot-summer humid continental"
+     },
+     "rain_mm": 1005,
+     "zone": "6b",
+     "elevation_m": null,
+     "from": "Missouri, United States",
+     "note": "Derived from the location the film discloses, not stated by the film."
+    },
+    "figures": {
+     "land area": [
+      {
+       "id": "claim-1",
+       "text": "29 acres of land",
+       "by": "Kirsten Dirksen",
+       "at": null,
+       "about": null,
+       "scope": "place",
+       "kind": "fact",
+       "kind_group": "what",
+       "quantity": {
+        "value": 29,
+        "unit": "acre",
+        "of": "land area"
+       }
+      },
+      {
+       "id": "k-05",
+       "text": "Jason says one sufficiently motivated person can build a house from 29 acres of woods.",
+       "by": "Jason Fine",
+       "at": 100.56,
+       "about": null,
+       "scope": "place",
+       "kind": "advice",
+       "kind_group": "for others",
+       "quantity": {
+        "value": 29,
+        "unit": "acre",
+        "of": "land area"
+       },
+       "text_source": "automatic captions"
+      }
+     ],
+     "build cost": [
+      {
+       "id": "claim-2",
+       "text": "about $50,000 build cost",
+       "by": "Kirsten Dirksen",
+       "at": null,
+       "about": null,
+       "scope": "place",
+       "kind": "money",
+       "kind_group": "relied on",
+       "quantity": {
+        "value": 50000,
+        "unit": "USD",
+        "of": "build cost",
+        "approx": true
+       }
+      },
+      {
+       "id": "k-101",
+       "text": "Jason says they spent less than $50,000 on the rest of the build.",
+       "by": "Kirsten Dirksen",
+       "at": null,
+       "about": null,
+       "scope": "place",
+       "kind": "money",
+       "kind_group": "relied on",
+       "quantity": {
+        "value": 50000,
+        "unit": "USD",
+        "of": "build cost"
+       }
+      }
+     ],
+     "build time": [
+      {
+       "id": "claim-3",
+       "text": "three years milling lumber from the land, then three more years building",
+       "by": "Kirsten Dirksen",
+       "at": null,
+       "about": null,
+       "scope": "place",
+       "kind": "time",
+       "kind_group": "relied on",
+       "quantity": {
+        "value": 6,
+        "unit": "year",
+        "of": "build time",
+        "approx": true
+       }
+      }
+     ],
+     "other": [
+      {
+       "id": "k-19",
+       "text": "Jason says he has done none of those leisure activities for three years.",
+       "by": "Jason Fine",
+       "at": 285.04,
+       "about": null,
+       "scope": "place",
+       "kind": "household",
+       "kind_group": "living",
+       "quantity": {
+        "value": 3,
+        "unit": "year",
+        "of": "other"
+       },
+       "text_source": "automatic captions"
+      },
+      {
+       "id": "k-71",
+       "text": "Sunni drives about 35 minutes to work.",
+       "by": "Sunni",
+       "at": 935.92,
+       "about": null,
+       "scope": "place",
+       "kind": "household",
+       "kind_group": "living",
+       "quantity": {
+        "value": 35,
+        "unit": "minute",
+        "of": "other",
+        "approx": true
+       },
+       "text_source": "automatic captions"
+      }
+     ],
+     "age": [
+      {
+       "id": "k-20",
+       "text": "Sunni did not expect the project to take a decade; they have lived there for ten years.",
+       "by": "Sunni",
+       "at": 290.639,
+       "about": null,
+       "scope": "place",
+       "kind": "time",
+       "kind_group": "relied on",
+       "doubt": "The speaker is inferred from the conversation because the captions do not clearly identify the voice.",
+       "quantity": {
+        "value": 10,
+        "unit": "year",
+        "of": "age"
+       },
+       "text_source": "automatic captions"
+      },
+      {
+       "id": "k-94",
+       "text": "He left boiler work because retirement ages kept rising toward 67½ or 70, and he could not imagine doing that work at 70.",
+       "by": "Jason Fine",
+       "at": 1195.44,
+       "about": null,
+       "scope": "place",
+       "kind": "household",
+       "kind_group": "living",
+       "quantity": {
+        "value": 67.5,
+        "unit": "year",
+        "of": "age",
+        "approx": true
+       },
+       "text_source": "automatic captions"
+      },
+      {
+       "id": "k-97",
+       "text": "Jason left his union boilermaker job at 50 and cashed out his retirement to buy 29 acres of cheap Ozark land.",
+       "by": "Kirsten Dirksen",
+       "at": null,
+       "about": null,
+       "scope": "place",
+       "kind": "money",
+       "kind_group": "relied on",
+       "quantity": {
+        "value": 50,
+        "unit": "year",
+        "of": "age"
+       }
+      }
+     ]
+    },
+    "claims_total": 105,
+    "claims_with_kind": 105,
+    "link": "?property=LZ6u1AXCefQ"
+   }
+  ],
+  "instances": [
+   {
+    "id": "LZ6u1AXCefQ/grandchildren-room",
+    "film": "LZ6u1AXCefQ",
+    "feature": "grandchildren-room",
+    "title": "Planned grandchildren room",
+    "place_title": "Cordwood house",
+    "part_of": null,
+    "phase": "planned",
+    "category": "Home and light",
+    "terms": [
+     "bedroom"
+    ],
+    "evidence_status": "visual_and_spoken",
+    "seen_or_said": "seen and said",
+    "description": "Jason and Sunni are reserving a room for sleepovers by their three grandsons. Jason plans triple bunk beds because the room is tall enough, along with a climbing wall.",
+    "unknown": "The room dimensions, the bunk design and the climbing wall fixings are not decided; the room is bare framing and plaster on camera.",
+    "thumbnail": "review/LZ6u1AXCefQ/sample-0340.jpg",
+    "moments": {
+     "frames": [
+      1211.21,
+      1217.28,
+      1223.59
+     ],
+     "spoken": [
+      [
+       1210,
+       1226
+      ]
+     ]
+    },
+    "claims": [
+     {
+      "id": "k-95",
+      "text": "They plan triple bunk beds for their three grandsons’ sleepover room because the room is tall enough.",
+      "by": "Jason Fine",
+      "at": 1210.64,
+      "about": "grandchildren-room",
+      "scope": "feature",
+      "kind": "household",
+      "kind_group": "living",
+      "quantity": {
+       "value": 3,
+       "unit": "person",
+       "of": "count"
+      },
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "k-99",
+      "text": "They plan a climbing wall in the grandchildren’s room.",
+      "by": "Jason Fine",
+      "at": 1219.28,
+      "about": "grandchildren-room",
+      "scope": "feature",
+      "kind": "household",
+      "kind_group": "living",
+      "text_source": "automatic captions"
+     }
+    ],
+    "figures": [
+     {
+      "id": "k-95",
+      "text": "They plan triple bunk beds for their three grandsons’ sleepover room because the room is tall enough.",
+      "by": "Jason Fine",
+      "at": 1210.64,
+      "about": "grandchildren-room",
+      "scope": "feature",
+      "kind": "household",
+      "kind_group": "living",
+      "quantity": {
+       "value": 3,
+       "unit": "person",
+       "of": "count"
+      },
+      "text_source": "automatic captions"
+     }
+    ],
+    "kinded": {
+     "living": [
+      "k-95",
+      "k-99"
+     ]
+    },
+    "parts_counted": [],
+    "assignment": {
+     "fit": "strong",
+     "stance": "follows",
+     "basis": [
+      {
+       "claim": {
+        "id": "k-95",
+        "text": "They plan triple bunk beds for their three grandsons’ sleepover room because the room is tall enough.",
+        "by": "Jason Fine",
+        "at": 1210.64,
+        "about": "grandchildren-room",
+        "scope": "feature",
+        "kind": "household",
+        "kind_group": "living",
+        "quantity": {
+         "value": 3,
+         "unit": "person",
+         "of": "count"
+        },
+        "text_source": "automatic captions"
+       }
+      }
+     ],
+     "why": "A sleepover room for three grandsons with triple bunks, planned because the room is tall enough.",
+     "source": "gold-mapping"
+    }
+   }
+  ]
+ },
+ "checks": []
+}

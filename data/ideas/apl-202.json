@@ -1,0 +1,544 @@
+{
+ "id": "apl-202",
+ "kind": "pattern",
+ "title": "Built-in Seats",
+ "pattern": {
+  "id": "apl-202",
+  "number": 202,
+  "name": "Built-in Seats",
+  "band": "buildings",
+  "section": "Thick Walls",
+  "confidence": "medium",
+  "page": 924,
+  "problem": "Built-in seats are great. Everybody loves them. They make a building feel comfortable and luxurious. But most often they do not actually work. They are placed wrong, or too narrow, or the back does not slope, or the view is wrong, or the seat is too hard. This pattern tells you what to do to make a built-in seat that really works.",
+  "solution": "Before you build the seat, get hold of an old arm chair or a sofa, and put it into the position where you intend to build a seat. Move it until you really like it. Leave it there for a few days. See if you enjoy sitting in it. Move it if you don’t. When you have got it into a position which you like, and where you often find yourself sitting, you know it is a good position. Now build a seat that is just as wide, and just as well-padded—and your built-in seat will work.",
+  "url": "https://patternlanguage.cc/Patterns/Built-in-Seats-(202)",
+  "attribution": "Christopher Alexander, Sara Ishikawa, Murray Silverstein et al., A Pattern Language: Towns, Buildings, Construction (Oxford University Press, 1977); text via patternlanguage.cc, under its LICENSE",
+  "licence": "non-commercial, attribution",
+  "gloss": null,
+  "cite": "Christopher Alexander, Sara Ishikawa, Murray Silverstein et al., A Pattern Language: Towns, Buildings, Construction (Oxford University Press, 1977)",
+  "via": "https://patternlanguage.cc",
+  "licence_url": "https://patternlanguage.cc/LICENSE",
+  "orientation": false
+ },
+ "neighbours": {
+  "above": [
+   {
+    "id": "apl-180",
+    "number": 180,
+    "name": "Window Place",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Window-Place-(180)",
+    "said_by": [
+     "apl-180",
+     "apl-202"
+    ],
+    "text": [
+     "put in the exact positions of frames, and mullions, and seats after the window place is framed, according to the view outside - Built-in Seats (202), Natural Doors and Windows (221).",
+     "throughout the building - Sequence of Sitting Spaces (142) - there are alcoves, entrances, corners, and windows where it is natural to make built-in seats - Entrance Room (130), Alcoves (179), Window Place (180)."
+    ],
+    "places": [
+     {
+      "film": "koKg8Hgz-mE",
+      "title": "Michel and Gaelle’s split-level Paris apartment",
+      "features": [
+       "living-landing"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-130",
+    "number": 130,
+    "name": "Entrance Room",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Entrance-Room-(130)",
+    "said_by": [
+     "apl-130",
+     "apl-202"
+    ],
+    "text": [
+     "Put in Built-in Seats (202) and make the room part of the Sequence of Sitting Spaces (142);",
+     "throughout the building - Sequence of Sitting Spaces (142) - there are alcoves, entrances, corners, and windows where it is natural to make built-in seats - Entrance Room (130), Alcoves (179), Window Place (180)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-142",
+    "number": 142,
+    "name": "Sequence of Sitting Spaces",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Sequence-of-Sitting-Spaces-(142)",
+    "said_by": [
+     "apl-202"
+    ],
+    "text": [
+     "throughout the building - Sequence of Sitting Spaces (142) - there are alcoves, entrances, corners, and windows where it is natural to make built-in seats - Entrance Room (130), Alcoves (179), Window Place (180)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-179",
+    "number": 179,
+    "name": "Alcoves",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Alcoves-(179)",
+    "said_by": [
+     "apl-179",
+     "apl-202"
+    ],
+    "text": [
+     "when the alcove is on an outside wall, make it into a window place, with a nice window, low sill, and a built-in seat - Window Place (180), Built-in Seats (202);",
+     "throughout the building - Sequence of Sitting Spaces (142) - there are alcoves, entrances, corners, and windows where it is natural to make built-in seats - Entrance Room (130), Alcoves (179), Window Place (180)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-182",
+    "number": 182,
+    "name": "Eating Atmosphere",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Eating-Atmosphere-(182)",
+    "said_by": [
+     "apl-182"
+    ],
+    "text": [
+     "or put Built-in Seats (202) with big cushions against one wall;"
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-197",
+    "number": 197,
+    "name": "Thick Walls",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Thick-Walls-(197)",
+    "said_by": [
+     "apl-197"
+    ],
+    "text": [
+     "Get the detailed position of the various things within the wall from the patterns which define them: Window Place (180), Closets Between Rooms (198), Sunny Counter (199), Waist-High Shelf (201), Built-in Seats (202), Child Caves (203), Secret Place (204) ..."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-230",
+    "number": 230,
+    "name": "Radiant Heat",
+    "band": "construction",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Radiant-Heat-(230)",
+    "said_by": [
+     "apl-230"
+    ],
+    "text": [
+     "on a cold day there is nothing better than a seat against a warm stove - Built-in Seats (202) ..."
+    ],
+    "places": [],
+    "both_here": []
+   }
+  ],
+  "below": [
+   {
+    "id": "apl-197",
+    "number": 197,
+    "name": "Thick Walls",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Thick-Walls-(197)",
+    "said_by": [
+     "apl-202"
+    ],
+    "text": [
+     "Once you decide where to put the seat, make it part of the Thick Walls (197), so that it is a part of the structure, not just an addition - Thickening the Outer Walls (211)"
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-211",
+    "number": 211,
+    "name": "Thickening the Outer Walls",
+    "band": "construction",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Thickening-the-Outer-Walls-(211)",
+    "said_by": [
+     "apl-202",
+     "apl-211"
+    ],
+    "text": [
+     "Once you decide where to put the seat, make it part of the Thick Walls (197), so that it is a part of the structure, not just an addition - Thickening the Outer Walls (211)",
+     "It also happens, that in a sensibly made building every floor is surrounded, at various places, by small alcoves, window seats, niches, and counters which form \"thick walls\" around the outside edge of rooms - Window Place (180), Thick Walls (197), Sunny Counter (199), Built-in Seats (202), Child Caves (203), Secret Place (204)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-251",
+    "number": 251,
+    "name": "Different Chairs",
+    "band": "construction",
+    "generic": true,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Different-Chairs-(251)",
+    "said_by": [
+     "apl-251"
+    ],
+    "text": [
+     "when you are ready to furnish rooms, choose the variety of furniture as carefully as you have made the building, so that each piece of furniture, loose or built in, has the same unique and organic individuality as the rooms and alcoves have - each different, according to the place it occupies - Sequence of Sitting Spaces (142), Sitting Circle (185), Built-in Seats (202)."
+    ],
+    "places": [],
+    "both_here": []
+   }
+  ]
+ },
+ "terms": null,
+ "term_group": null,
+ "aliases_from_vocabulary": [],
+ "computed": {
+  "built": "2026-12-17T13:49:59",
+  "instance_hash": "400da7055f22e8e1",
+  "counts": {
+   "instances": 2,
+   "places": 2,
+   "climate_classes": 2,
+   "climates": [
+    "Cfa",
+    "Cfb"
+   ],
+   "places_without_climate": 0,
+   "cost_stated_for_instance": 0,
+   "running_cost_stated": 0,
+   "place_build_cost_stated": 1,
+   "claims": 1,
+   "claims_with_kind": 0,
+   "instances_with_no_claim": 1,
+   "seen_and_said": 2,
+   "seen_only": 0,
+   "said_only": 0,
+   "not_current": 0,
+   "follows": 2,
+   "departs": 0
+  },
+  "places": [
+   {
+    "film": "aucsiGWbEyU",
+    "title": "Mathieu Munsch's earth-and-straw house",
+    "where": "Vosges region, northeastern France",
+    "country": "France",
+    "film_year": "2026",
+    "channel": "Kirsten Dirksen",
+    "derived": {
+     "climate": {
+      "koppen": "Cfb",
+      "name": "temperate oceanic"
+     },
+     "rain_mm": 1058,
+     "zone": "7b",
+     "elevation_m": null,
+     "from": "Vosges, Grand Est, Metropolitan France, France",
+     "note": "Derived from the location the film discloses, not stated by the film."
+    },
+    "figures": {
+     "floor area": [
+      {
+       "id": "claim-2",
+       "text": "50 m² (538 ft²) main house, kept small on purpose",
+       "by": "Mathieu Munsch",
+       "at": 89,
+       "about": null,
+       "scope": "place",
+       "quantity": {
+        "value": 50,
+        "unit": "m2",
+        "of": "floor area"
+       },
+       "text_source": "automatic captions"
+      }
+     ],
+     "build cost": [
+      {
+       "id": "claim-3",
+       "text": "About €15,000 to build the house",
+       "by": "Mathieu Munsch",
+       "at": 83,
+       "about": null,
+       "scope": "place",
+       "quantity": {
+        "value": 15000,
+        "unit": "EUR",
+        "of": "build cost",
+        "approx": true
+       },
+       "text_source": "automatic captions"
+      }
+     ],
+     "running cost": [
+      {
+       "id": "claim-9",
+       "text": "No real living expenses; about €200 a month for going out with friends",
+       "by": "Mathieu Munsch",
+       "at": 2120.84,
+       "about": null,
+       "scope": "place",
+       "quantity": {
+        "value": 200,
+        "unit": "EUR",
+        "of": "running cost",
+        "per": "month",
+        "approx": true
+       },
+       "text_source": "automatic captions"
+      }
+     ],
+     "land price": [
+      {
+       "id": "claim-12",
+       "text": "€35,000 for a south-facing 4,000 m² plot",
+       "by": "Mathieu Munsch",
+       "at": 779.2,
+       "about": null,
+       "scope": "place",
+       "quantity": {
+        "value": 35000,
+        "unit": "EUR",
+        "of": "land price"
+       },
+       "text_source": "automatic captions"
+      }
+     ]
+    },
+    "claims_total": 21,
+    "claims_with_kind": 0,
+    "link": "?property=aucsiGWbEyU"
+   },
+   {
+    "film": "2twuMtzLv10",
+    "title": "Margo’s self-built shed home",
+    "where": "Central Virginia, United States",
+    "country": "United States",
+    "film_year": "2026",
+    "channel": "Tiny Home Tours",
+    "derived": {
+     "climate": {
+      "koppen": "Cfa",
+      "name": "humid subtropical"
+     },
+     "rain_mm": 1112,
+     "zone": "8a",
+     "elevation_m": null,
+     "from": "Virginia, United States",
+     "note": "Derived from the location the film discloses, not stated by the film."
+    },
+    "figures": {},
+    "claims_total": 45,
+    "claims_with_kind": 0,
+    "link": "?property=2twuMtzLv10"
+   }
+  ],
+  "instances": [
+   {
+    "id": "aucsiGWbEyU/tatami-platform",
+    "film": "aucsiGWbEyU",
+    "feature": "tatami-platform",
+    "title": "Tatami sitting platform convertible to guest sleeping space",
+    "place_title": "Main earth-and-straw house",
+    "part_of": null,
+    "phase": "current",
+    "category": "Life",
+    "terms": [
+     "tatami"
+    ],
+    "evidence_status": "visual_and_spoken",
+    "seen_or_said": "seen and said",
+    "description": "The tatami platform serves as Mathieu's couch for reading, watching films on a computer and drinking tea at a small table. Rolling out a futon turns it into a bed for visiting friends, giving the same area more than one use in the small house.",
+    "unknown": "Dimensions and an actual guest-bed conversion are not shown.",
+    "thumbnail": "review/aucsiGWbEyU/sample-0045.jpg",
+    "moments": {
+     "frames": [
+      179.23,
+      2336.1,
+      2352.0
+     ],
+     "spoken": [
+      [
+       2331.64,
+       2357.76
+      ]
+     ]
+    },
+    "claims": [],
+    "figures": [],
+    "kinded": {},
+    "parts_counted": [],
+    "assignment": {
+     "fit": "strong",
+     "stance": "follows",
+     "basis": [
+      {
+       "at": 2333,
+       "end": 2357,
+       "words": "it's nice to have flexible spaces. For instance, like I like the versatility of the tatami mats in the sense that okay, like they're they're my couch. I I just come here to like read a book or like watch a movie on the computer. I have like this small table that I I can drink tea out of and uh but also like that can easily You can like roll out a futon and like it makes a bed to host friends when they come visit."
+      }
+     ],
+     "why": "A built tatami platform is his couch for reading and tea and becomes a guest bed.",
+     "source": "gold-mapping"
+    }
+   },
+   {
+    "id": "2twuMtzLv10/dinette",
+    "film": "2twuMtzLv10",
+    "feature": "dinette",
+    "title": "Diner booth beneath sleeping loft",
+    "place_title": "Diner-booth area",
+    "part_of": null,
+    "phase": "current",
+    "category": "Life",
+    "terms": [
+     "timber"
+    ],
+    "evidence_status": "visual_and_spoken",
+    "seen_or_said": "seen and said",
+    "description": "Margo says the diner booth beneath the bed comfortably seats four for cocktails and also serves as her craft table, occasional office and reading nook. At 5 feet 10 inches [1.78 m] tall, she still finds the seated headroom generous enough to feel cosy rather than cramped. When she is not hosting, the area also accommodates her dog Lola's bed.",
+    "unknown": "Four adults are not shown seated together and no office equipment is demonstrated.",
+    "thumbnail": "review/2twuMtzLv10/sample-0178.jpg",
+    "moments": {
+     "frames": [
+      974.5,
+      992.0,
+      1025.5
+     ],
+     "spoken": [
+      [
+       975,
+       1038.56
+      ]
+     ]
+    },
+    "claims": [
+     {
+      "id": "booth-capacity",
+      "text": "Diner booth comfortably seats four people.",
+      "by": "Margo",
+      "at": 986.999,
+      "about": "dinette",
+      "scope": "feature",
+      "quantity": {
+       "value": 4,
+       "unit": "person",
+       "of": "count"
+      },
+      "text_source": "automatic captions"
+     }
+    ],
+    "figures": [
+     {
+      "id": "booth-capacity",
+      "text": "Diner booth comfortably seats four people.",
+      "by": "Margo",
+      "at": 986.999,
+      "about": "dinette",
+      "scope": "feature",
+      "quantity": {
+       "value": 4,
+       "unit": "person",
+       "of": "count"
+      },
+      "text_source": "automatic captions"
+     }
+    ],
+    "kinded": {},
+    "parts_counted": [
+     "booth-storage",
+     "dinette-windows",
+     "dog-space",
+     "unidentified-floor-appliance",
+     "booth-bookshelves"
+    ],
+    "assignment": {
+     "fit": "strong",
+     "stance": "follows",
+     "basis": [
+      {
+       "at": 975,
+       "end": 1039,
+       "words": "Just opposite [music] the lounge is my diner booth. This space is really cozy and definitely serves quite a few functions. I like to host people for cocktails and I can comfortably seat four at the table. When I don't have people over here, my dog Lola, this is where her bed is. [music] She loves this space. She loves to just kind of hang out here. Um it's nice and squishy for her. When you have a dog in a tiny space, you kind of have to make sure that there's room for everything. This is also where I do my crafts. It can just become an office as well. I'm pretty tall and 5'10\" and I feel like this still gives me quite a bit of headroom here. I don't feel too cramped, but it does it feels nice and cozy. too closed in, especially with having the bed right above. Um so, by putting these elongated windows, it gives you this feeling of openness and I've got some pillows here. This is just a really great place to curl up with a book and open up the door, listen to the rain. This is a really, really great spot."
+      }
+     ],
+     "why": "Two built-in cushioned benches face a table that seats four and doubles for crafts, work and reading.",
+     "source": "gold-mapping"
+    }
+   }
+  ]
+ },
+ "synthesis": {
+  "written_by": "codex",
+  "instance_hash": "34bd0d6ca9e249c9",
+  "sentences": [
+   {
+    "text": "Both homes use cushioned built-in seating for reading and hosting, but give it different additional roles.",
+    "cites": [
+     "aucsiGWbEyU/tatami-platform",
+     "2twuMtzLv10/dinette"
+    ]
+   },
+   {
+    "text": "Mathieu values the flexibility of a low tatami platform he says can become a guest bed; Margo describes crafts and office work at a table between opposing benches beneath her sleeping loft.",
+    "cites": [
+     "aucsiGWbEyU/tatami-platform",
+     "2twuMtzLv10/dinette"
+    ]
+   }
+  ],
+  "stale": true,
+  "published": true,
+  "rejected": [],
+  "changed_rows": [
+   "2twuMtzLv10/dinette",
+   "aucsiGWbEyU/tatami-platform"
+  ]
+ },
+ "aliases": [
+  {
+   "surface": "Rear folding bed and bench dinette",
+   "candidates": [
+    "h5L6TZdy_y0/bed-dinette"
+   ],
+   "reason": "Opposed benches and a central table share the rear with hinged leaves and removable bedding.",
+   "status": "proposed",
+   "titles": {
+    "h5L6TZdy_y0/bed-dinette": "Rear folding bed and bench dinette, Dave Orton’s transforming Transit campervan"
+   }
+  }
+ ],
+ "lineage": [],
+ "gloss": null,
+ "checks": [
+  {
+   "rule": "stale",
+   "where": "synthesis",
+   "message": "written from instance set 34bd0d6ca9e249c9, current is 400da7055f22e8e1"
+  }
+ ]
+}

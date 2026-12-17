@@ -1,0 +1,1657 @@
+{
+ "id": "constructed-wetland",
+ "kind": "term",
+ "title": "Constructed wetland",
+ "pattern": null,
+ "neighbours": null,
+ "terms": [
+  "constructed wetland"
+ ],
+ "term_group": "water",
+ "aliases_from_vocabulary": [],
+ "computed": {
+  "built": "2026-12-17T13:49:59",
+  "instance_hash": "f4853c7b21e241ba",
+  "counts": {
+   "instances": 8,
+   "places": 3,
+   "climate_classes": 2,
+   "climates": [
+    "BWh",
+    "Dfb"
+   ],
+   "places_without_climate": 0,
+   "cost_stated_for_instance": 0,
+   "running_cost_stated": 0,
+   "place_build_cost_stated": 0,
+   "claims": 45,
+   "claims_with_kind": 23,
+   "instances_with_no_claim": 1,
+   "seen_and_said": 6,
+   "seen_only": 1,
+   "said_only": 1,
+   "not_current": 3,
+   "follows": 0,
+   "departs": 0
+  },
+  "places": [
+   {
+    "film": "QHpo46tawBs",
+    "title": "Milagro Cohousing, Tucson",
+    "where": "Arizona, United States",
+    "country": "United States",
+    "film_year": "2026",
+    "channel": "Kirsten Dirksen",
+    "derived": {
+     "climate": {
+      "koppen": "BWh",
+      "name": "hot desert"
+     },
+     "rain_mm": 318,
+     "zone": "9b",
+     "elevation_m": 722,
+     "from": "Tucson, Pima County, Arizona, United States",
+     "note": "Derived from the location the film discloses, not stated by the film."
+    },
+    "figures": {
+     "count": [
+      {
+       "id": "k-06",
+       "text": "The founders initially considered putting their two houses on a shared piece of land.",
+       "by": "unnamed speaker",
+       "at": 115.96,
+       "about": null,
+       "scope": "place",
+       "kind": "alternative",
+       "kind_group": "why",
+       "quantity": {
+        "value": 2,
+        "unit": "home",
+        "of": "count"
+       },
+       "text_source": "automatic captions"
+      }
+     ],
+     "age": [
+      {
+       "id": "k-11",
+       "text": "A resident reports living here for 23 years.",
+       "by": "unnamed speaker",
+       "at": 177.88,
+       "about": null,
+       "scope": "place",
+       "kind": "time",
+       "kind_group": "relied on",
+       "quantity": {
+        "value": 23,
+        "unit": "year",
+        "of": "age"
+       },
+       "text_source": "automatic captions"
+      },
+      {
+       "id": "k-12",
+       "text": "A resident moved from Wisconsin, having drawn communities as a child and fallen in love with the Sonoran Desert at age five.",
+       "by": "unnamed speaker",
+       "at": 177.88,
+       "about": null,
+       "scope": "place",
+       "kind": "household",
+       "kind_group": "living",
+       "quantity": {
+        "value": 5,
+        "unit": "year",
+        "of": "age"
+       },
+       "text_source": "automatic captions"
+      },
+      {
+       "id": "k-25",
+       "text": "Beth’s family moved here when her daughter was nine years old.",
+       "by": "Beth",
+       "at": 398.24,
+       "about": null,
+       "scope": "place",
+       "kind": "household",
+       "kind_group": "living",
+       "quantity": {
+        "value": 9,
+        "unit": "year",
+        "of": "age"
+       },
+       "text_source": "automatic captions"
+      },
+      {
+       "id": "k-56",
+       "text": "A resident raised her children in the Midwest and moved to Tucson at age 44, later growing to love it.",
+       "by": "unnamed speaker",
+       "at": 841.52,
+       "about": null,
+       "scope": "place",
+       "kind": "household",
+       "kind_group": "living",
+       "quantity": {
+        "value": 44,
+        "unit": "year",
+        "of": "age"
+       },
+       "text_source": "automatic captions"
+      }
+     ],
+     "build time": [
+      {
+       "id": "k-87",
+       "text": "The description says 28 households have spent 28 years building the community.",
+       "by": "Kirsten Dirksen",
+       "at": null,
+       "about": null,
+       "scope": "place",
+       "kind": "time",
+       "kind_group": "relied on",
+       "doubt": "The description’s 28-year account differs from the film’s 1993 starting point; the periods described may be different.",
+       "quantity": {
+        "value": 28,
+        "unit": "year",
+        "of": "build time"
+       }
+      }
+     ]
+    },
+    "claims_total": 104,
+    "claims_with_kind": 102,
+    "link": "?property=QHpo46tawBs"
+   },
+   {
+    "film": "efI77fzBgvg",
+    "title": "Greater World’s Earthship community",
+    "where": "New Mexico, United States",
+    "country": "United States",
+    "film_year": "2014",
+    "channel": "Kirsten Dirksen",
+    "derived": {
+     "climate": {
+      "koppen": "Dfb",
+      "name": "warm-summer humid continental"
+     },
+     "rain_mm": 371,
+     "zone": "6a",
+     "elevation_m": 2125,
+     "from": "Taos, Taos County, New Mexico, 87571, United States",
+     "note": "Derived from the location the film discloses, not stated by the film."
+    },
+    "figures": {
+     "unit cost": [
+      {
+       "id": "global-price",
+       "text": "Globals cost about $225 per square foot.",
+       "by": "Tom Duke",
+       "at": 951.319,
+       "about": null,
+       "scope": "place",
+       "kind": "fact",
+       "kind_group": "what",
+       "quantity": {
+        "value": 225,
+        "unit": "USD",
+        "of": "unit cost",
+        "per": "ft2",
+        "approx": true
+       },
+       "text_source": "automatic captions"
+      },
+      {
+       "id": "water-delivery-spending",
+       "text": "$200 for a water delivery; about once a year, when it gets really dry, we need a delivery",
+       "by": "Tom Duke",
+       "at": 1670.04,
+       "about": null,
+       "scope": "place",
+       "kind": "upkeep",
+       "kind_group": "living",
+       "quantity": {
+        "value": 200,
+        "unit": "USD",
+        "of": "unit cost",
+        "per": "delivery"
+       },
+       "text_source": "automatic captions"
+      },
+      {
+       "id": "k-113",
+       "text": "Globals cost about $225 per square foot, comparable to a normal house, but save money each year of occupancy.",
+       "by": "Tom Duke",
+       "at": 955.68,
+       "about": null,
+       "scope": "place",
+       "kind": "upkeep",
+       "kind_group": "living",
+       "doubt": "Speaker turns are unmarked; Tom is inferred to give the comparison and savings claim after the question about being cheaper.",
+       "quantity": {
+        "value": 225,
+        "unit": "USD",
+        "of": "unit cost",
+        "per": "ft2",
+        "approx": true
+       },
+       "text_source": "automatic captions"
+      }
+     ],
+     "running cost": [
+      {
+       "id": "propane-spending",
+       "text": "$100 for the propane for my cooking stove",
+       "by": "Tom Duke",
+       "at": 1667.12,
+       "about": null,
+       "scope": "place",
+       "kind": "upkeep",
+       "kind_group": "living",
+       "doubt": "The question is cut; the segment opens with \"$300\" and no period is spoken for the $100 or the total.",
+       "quantity": {
+        "value": 100,
+        "unit": "USD",
+        "of": "running cost"
+       },
+       "text_source": "automatic captions"
+      },
+      {
+       "id": "k-74",
+       "text": "Tom pays $300 a year in utilities.",
+       "by": "Tom Duke",
+       "at": 1656.32,
+       "about": null,
+       "scope": "place",
+       "kind": "upkeep",
+       "kind_group": "living",
+       "quantity": {
+        "value": 300,
+        "unit": "USD",
+        "of": "running cost",
+        "per": "year"
+       },
+       "text_source": "automatic captions"
+      },
+      {
+       "id": "k-75",
+       "text": "Annual utilities comprise $100 for cooking propane and $200 for a water delivery needed about once a year when conditions become very dry.",
+       "by": "Tom Duke",
+       "at": 1667.12,
+       "about": null,
+       "scope": "place",
+       "kind": "upkeep",
+       "kind_group": "living",
+       "quantity": {
+        "value": 100,
+        "unit": "USD",
+        "of": "running cost",
+        "per": "year"
+       },
+       "text_source": "automatic captions"
+      }
+     ],
+     "other": [
+      {
+       "id": "k-19",
+       "text": "The Global design grew out of 40 years of Mike Reynolds’s architectural research.",
+       "by": "Tom Duke",
+       "at": 531.16,
+       "about": null,
+       "scope": "place",
+       "kind": "skill",
+       "kind_group": "relied on",
+       "quantity": {
+        "value": 40,
+        "unit": "year",
+        "of": "other"
+       },
+       "text_source": "automatic captions"
+      },
+      {
+       "id": "k-84",
+       "text": "Twenty years earlier, people could put $1,000 down on land here and start building the same day.",
+       "by": "Tom Duke",
+       "at": 1801.48,
+       "about": null,
+       "scope": "place",
+       "kind": "land",
+       "kind_group": "relied on",
+       "quantity": {
+        "value": 1000,
+        "unit": "USD",
+        "of": "other"
+       },
+       "text_source": "automatic captions"
+      },
+      {
+       "id": "k-94",
+       "text": "Earlier houses sometimes fell to 65 degrees, against the expected year-round 70 degrees.",
+       "by": "Tom Duke",
+       "at": 1997.76,
+       "about": null,
+       "scope": "place",
+       "kind": "climate",
+       "kind_group": "living",
+       "doubt": "Fahrenheit is inferred; the speaker says degrees without naming the scale.",
+       "quantity": {
+        "value": 65,
+        "unit": "F",
+        "of": "other"
+       },
+       "text_source": "automatic captions"
+      },
+      {
+       "id": "k-110",
+       "text": "The community is 20 minutes outside Taos on the high desert mesa, yet its technology draws visitors from around the world.",
+       "by": "Tom Duke",
+       "at": 2389.92,
+       "about": null,
+       "scope": "place",
+       "kind": "household",
+       "kind_group": "living",
+       "quantity": {
+        "value": 20,
+        "unit": "minute",
+        "of": "other"
+       },
+       "text_source": "automatic captions"
+      }
+     ],
+     "rainfall": [
+      {
+       "id": "k-41",
+       "text": "Tom finds living on eight inches of annual rain difficult, though some manage it; he believes 12 inches would support any American.",
+       "by": "Tom Duke",
+       "at": 932.639,
+       "about": null,
+       "scope": "place",
+       "kind": "climate",
+       "kind_group": "living",
+       "doubt": "Tom earlier estimates annual rainfall at nine inches.",
+       "quantity": {
+        "value": 8,
+        "unit": "in",
+        "of": "rainfall",
+        "per": "year"
+       },
+       "text_source": "automatic captions"
+      }
+     ],
+     "count": [
+      {
+       "id": "k-44",
+       "text": "Tom came from Los Angeles when the community had only about 25 houses and initially felt he needed to be in survival mode.",
+       "by": "Tom Duke",
+       "at": 1031.6,
+       "about": null,
+       "scope": "place",
+       "kind": "household",
+       "kind_group": "living",
+       "quantity": {
+        "value": 25,
+        "unit": "home",
+        "of": "count",
+        "approx": true
+       },
+       "text_source": "automatic captions"
+      },
+      {
+       "id": "k-82",
+       "text": "On their land in another Earthship community, Tom is building with his two sons to teach them the construction techniques.",
+       "by": "Tom Duke",
+       "at": 1762.96,
+       "about": null,
+       "scope": "place",
+       "kind": "skill",
+       "kind_group": "relied on",
+       "quantity": {
+        "value": 2,
+        "unit": "person",
+        "of": "count"
+       },
+       "text_source": "automatic captions"
+      },
+      {
+       "id": "k-112",
+       "text": "When their first son was born, they built their two-bedroom dream house on the property.",
+       "by": "Kirsten Dirksen",
+       "at": null,
+       "about": null,
+       "scope": "place",
+       "kind": "household",
+       "kind_group": "living",
+       "quantity": {
+        "value": 2,
+        "unit": "room",
+        "of": "count"
+       }
+      }
+     ],
+     "age": [
+      {
+       "id": "k-111",
+       "text": "Sixteen years earlier, after over a decade playing professional volleyball, Tom bought land here with his wife and began building a storage-shed-sized Earthship.",
+       "by": "Kirsten Dirksen",
+       "at": null,
+       "about": null,
+       "scope": "place",
+       "kind": "land",
+       "kind_group": "relied on",
+       "quantity": {
+        "value": 16,
+        "unit": "year",
+        "of": "age"
+       }
+      }
+     ]
+    },
+    "claims_total": 172,
+    "claims_with_kind": 172,
+    "link": "?property=efI77fzBgvg"
+   },
+   {
+    "film": "30ghnDOFbNQ",
+    "title": "Marie and Charles’s greenhouse-enclosed summer house",
+    "where": "Stockholm archipelago, Sweden",
+    "country": "Sweden",
+    "film_year": "2015",
+    "channel": "Kirsten Dirksen",
+    "derived": {
+     "climate": {
+      "koppen": "Dfb",
+      "name": "warm-summer humid continental"
+     },
+     "rain_mm": 590,
+     "zone": "7b",
+     "elevation_m": 23,
+     "from": "Stockholm, Stockholm Municipality, Stockholm County, 111 29, Sweden",
+     "note": "Derived from the location the film discloses, not stated by the film."
+    },
+    "figures": {},
+    "claims_total": 60,
+    "claims_with_kind": 0,
+    "link": "?property=30ghnDOFbNQ"
+   }
+  ],
+  "instances": [
+   {
+    "id": "QHpo46tawBs/wetland-beds",
+    "film": "QHpo46tawBs",
+    "feature": "wetland-beds",
+    "title": "Paired gravel-and-reed wastewater treatment beds",
+    "place_title": "Constructed wastewater wetland",
+    "part_of": null,
+    "phase": "current",
+    "category": "Water",
+    "terms": [
+     "constructed wetland",
+     "reed bed",
+     "stone"
+    ],
+    "evidence_status": "visual_and_spoken",
+    "seen_or_said": "seen and said",
+    "description": "Two gravel treatment beds planted with reeds receive wastewater after solids have settled in the septic tanks. A founder describes a basin as “40 by 40” and puts the incoming flow at 2,000–3,000 gallons a day [about 7,600–11,400 litres], depending on household use. He says the water stays for about three days while bacteria between the stones partially clean it; the bacteria arrive naturally in the wastewater. He also describes much denser plant growth in summer.",
+    "unknown": "No dimension unit, water analysis, treatment certification or measured residence time is supplied.",
+    "thumbnail": "review/QHpo46tawBs/sample-0283.jpg",
+    "moments": {
+     "frames": [
+      960.0,
+      983.1,
+      995.67
+     ],
+     "spoken": [
+      [
+       959.99,
+       997.52
+      ]
+     ]
+    },
+    "claims": [
+     {
+      "id": "k-61",
+      "text": "Household water enters underground through a distribution point that directs it to either the west or east wetland basin.",
+      "by": "unnamed speaker",
+      "at": 959.99,
+      "about": "wetland-distribution-pipes",
+      "scope": "part",
+      "kind": "method",
+      "kind_group": "how",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "k-93",
+      "text": "The wetland basin is “40 by 40” and receives 2,000–3,000 gallons daily, depending on household water use.",
+      "by": "unnamed speaker",
+      "at": 967.0,
+      "about": "wetland-beds",
+      "scope": "feature",
+      "kind": "method",
+      "kind_group": "how",
+      "doubt": "The speaker gives no unit for the basin’s “40 by 40” dimensions.",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "k-62",
+      "text": "Water stays in the wetland for about three days while bacteria between the stones partly clean it.",
+      "by": "unnamed speaker",
+      "at": 976.04,
+      "about": "wetland-beds",
+      "scope": "feature",
+      "kind": "method",
+      "kind_group": "how",
+      "quantity": {
+       "value": 3,
+       "unit": "day",
+       "of": "component time",
+       "approx": true
+      },
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "k-63",
+      "text": "The wetland’s bacteria arrive naturally in the household wastewater.",
+      "by": "unnamed speaker",
+      "at": 985.44,
+      "about": "wetland-beds",
+      "scope": "feature",
+      "kind": "sourcing",
+      "kind_group": "relied on",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "k-65",
+      "text": "A buried perforated pipe distributes incoming water through the wetland for treatment.",
+      "by": "unnamed speaker",
+      "at": 997.52,
+      "about": "wetland-distribution-pipes",
+      "scope": "part",
+      "kind": "method",
+      "kind_group": "how",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "k-66",
+      "text": "An outlet pipe collects treated water and sends it through a box to the collection tank.",
+      "by": "unnamed speaker",
+      "at": 1006.56,
+      "about": "wetland-distribution-pipes",
+      "scope": "part",
+      "kind": "method",
+      "kind_group": "how",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "k-67",
+      "text": "The collection-tank pump switches on when water reaches a set level and sends water back up into the community.",
+      "by": "unnamed speaker",
+      "at": 1017.88,
+      "about": "wetland-pump",
+      "scope": "part",
+      "kind": "method",
+      "kind_group": "how",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "k-70",
+      "text": "A liner beneath the wetland bed holds the water in place.",
+      "by": "unnamed speaker",
+      "at": 1053.12,
+      "about": "wetland-liner",
+      "scope": "part",
+      "kind": "method",
+      "kind_group": "how",
+      "text_source": "automatic captions"
+     }
+    ],
+    "figures": [
+     {
+      "id": "k-62",
+      "text": "Water stays in the wetland for about three days while bacteria between the stones partly clean it.",
+      "by": "unnamed speaker",
+      "at": 976.04,
+      "about": "wetland-beds",
+      "scope": "feature",
+      "kind": "method",
+      "kind_group": "how",
+      "quantity": {
+       "value": 3,
+       "unit": "day",
+       "of": "component time",
+       "approx": true
+      },
+      "text_source": "automatic captions"
+     }
+    ],
+    "kinded": {
+     "how": [
+      "k-61",
+      "k-93",
+      "k-62",
+      "k-65",
+      "k-66",
+      "k-67",
+      "k-70"
+     ],
+     "relied on": [
+      "k-63"
+     ]
+    },
+    "parts_counted": [
+     "wetland-distribution-pipes",
+     "wetland-pump",
+     "wetland-liner"
+    ]
+   },
+   {
+    "id": "QHpo46tawBs/wetland-rehabilitation",
+    "film": "QHpo46tawBs",
+    "feature": "wetland-rehabilitation",
+    "title": "Excavated wetland bed and gravel screening",
+    "place_title": "Constructed wastewater wetland",
+    "part_of": {
+     "id": "wetland-beds",
+     "title": "Paired gravel-and-reed wastewater treatment beds"
+    },
+    "phase": "in progress",
+    "category": "Process",
+    "terms": [
+     "constructed wetland",
+     "stone"
+    ],
+    "evidence_status": "visual_and_spoken",
+    "seen_or_said": "seen and said",
+    "description": "After about 20 years of operation, a founder says eroded soil and accumulated plant roots began clogging the wetland and reducing its effectiveness. Residents are digging out the gravel and screening away the dirt so the stones can be reused. He describes this as painstaking work and says they are also addressing erosion to reduce future clogging.",
+    "unknown": "The film does not show workers completing the process, costs, shutdown arrangements or a verified maintenance interval.",
+    "thumbnail": "review/QHpo46tawBs/sample-0301.jpg",
+    "moments": {
+     "frames": [
+      1043.9,
+      1052.23,
+      1056.7
+     ],
+     "spoken": [
+      [
+       1028.04,
+       1049.4
+      ],
+      [
+       1061.44,
+       1072.56
+      ]
+     ]
+    },
+    "claims": [
+     {
+      "id": "k-68",
+      "text": "After 20 years, accumulated eroded soil and roots reduced the wetland’s performance, requiring rehabilitation.",
+      "by": "unnamed speaker",
+      "at": 1028.04,
+      "about": "wetland-rehabilitation",
+      "scope": "feature",
+      "kind": "upkeep",
+      "kind_group": "living",
+      "quantity": {
+       "value": 20,
+       "unit": "year",
+       "of": "age"
+      },
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "k-69",
+      "text": "Residents painstakingly dig out wetland rocks and screen away dirt because the clogged material no longer works as well.",
+      "by": "unnamed speaker",
+      "at": 1038.12,
+      "about": "wetland-rehabilitation",
+      "scope": "feature",
+      "kind": "upkeep",
+      "kind_group": "living",
+      "text_source": "automatic captions"
+     }
+    ],
+    "figures": [
+     {
+      "id": "k-68",
+      "text": "After 20 years, accumulated eroded soil and roots reduced the wetland’s performance, requiring rehabilitation.",
+      "by": "unnamed speaker",
+      "at": 1028.04,
+      "about": "wetland-rehabilitation",
+      "scope": "feature",
+      "kind": "upkeep",
+      "kind_group": "living",
+      "quantity": {
+       "value": 20,
+       "unit": "year",
+       "of": "age"
+      },
+      "text_source": "automatic captions"
+     }
+    ],
+    "kinded": {
+     "living": [
+      "k-68",
+      "k-69"
+     ]
+    },
+    "parts_counted": []
+   },
+   {
+    "id": "QHpo46tawBs/wetland-restoration-plan",
+    "film": "QHpo46tawBs",
+    "feature": "wetland-restoration-plan",
+    "title": "Return cleaned gravel and extend wetland service",
+    "place_title": "Constructed wastewater wetland",
+    "part_of": {
+     "id": "wetland-beds",
+     "title": "Paired gravel-and-reed wastewater treatment beds"
+    },
+    "phase": "planned",
+    "category": "Plan",
+    "terms": [
+     "constructed wetland",
+     "stone"
+    ],
+    "evidence_status": "spoken_only",
+    "seen_or_said": "said, not shown",
+    "description": "Residents plan to clean the excavated gravel and put it back into the wetland bed. The founder overseeing the tour expects cleaning and erosion control to provide another 20–30 years of service after the first roughly 20 years of operation.",
+    "unknown": "No completion date, engineering assessment or warranty supports the predicted service life.",
+    "thumbnail": "review/QHpo46tawBs/sample-0306.jpg",
+    "moments": {
+     "frames": [
+      1043.9,
+      1059.5
+     ],
+     "spoken": [
+      [
+       1056.64,
+       1075.48
+      ]
+     ]
+    },
+    "claims": [
+     {
+      "id": "k-71",
+      "text": "The wetland gravel will be cleaned and put back into the bed.",
+      "by": "unnamed speaker",
+      "at": 1054.36,
+      "about": "wetland-restoration-plan",
+      "scope": "feature",
+      "kind": "upkeep",
+      "kind_group": "living",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "k-72",
+      "text": "The residents expect cleaning and erosion control to give the wetland another 20–30 years of service.",
+      "by": "unnamed speaker",
+      "at": 1067.68,
+      "about": "wetland-restoration-plan",
+      "scope": "feature",
+      "kind": "upkeep",
+      "kind_group": "living",
+      "quantity": {
+       "value": 25,
+       "unit": "year",
+       "of": "other",
+       "approx": true
+      },
+      "text_source": "automatic captions"
+     }
+    ],
+    "figures": [
+     {
+      "id": "k-72",
+      "text": "The residents expect cleaning and erosion control to give the wetland another 20–30 years of service.",
+      "by": "unnamed speaker",
+      "at": 1067.68,
+      "about": "wetland-restoration-plan",
+      "scope": "feature",
+      "kind": "upkeep",
+      "kind_group": "living",
+      "quantity": {
+       "value": 25,
+       "unit": "year",
+       "of": "other",
+       "approx": true
+      },
+      "text_source": "automatic captions"
+     }
+    ],
+    "kinded": {
+     "living": [
+      "k-71",
+      "k-72"
+     ]
+    },
+    "parts_counted": []
+   },
+   {
+    "id": "QHpo46tawBs/wetland-seasonal-archive",
+    "film": "QHpo46tawBs",
+    "feature": "wetland-seasonal-archive",
+    "title": "Earlier wetland beds with dense reed growth",
+    "place_title": "Constructed wastewater wetland",
+    "part_of": {
+     "id": "wetland-beds",
+     "title": "Paired gravel-and-reed wastewater treatment beds"
+    },
+    "phase": "historical",
+    "category": "Water",
+    "terms": [
+     "constructed wetland",
+     "reed bed"
+    ],
+    "evidence_status": "visual_only",
+    "seen_or_said": "seen, not talked about",
+    "description": "Earlier stages of the constructed wetland had dense stands of reeds growing within the gravel treatment beds, with gravel strips separating the planted areas.",
+    "unknown": "Exact dates and seasons are not stated, and plant density alone cannot establish treatment performance.",
+    "thumbnail": "review/QHpo46tawBs/sample-0308.jpg",
+    "moments": {
+     "frames": [
+      1062.77,
+      1066.57,
+      1068.0,
+      1071.73
+     ],
+     "spoken": []
+    },
+    "claims": [],
+    "figures": [],
+    "kinded": {},
+    "parts_counted": []
+   },
+   {
+    "id": "efI77fzBgvg/duke-wastewater-cell",
+    "film": "efI77fzBgvg",
+    "feature": "duke-wastewater-cell",
+    "title": "Vegetated lined blackwater containment cell",
+    "place_title": "Duke wastewater garden",
+    "part_of": null,
+    "phase": "current",
+    "category": "Water",
+    "terms": [
+     "blackwater",
+     "constructed wetland",
+     "rubber",
+     "stone"
+    ],
+    "evidence_status": "visual_and_spoken",
+    "seen_or_said": "seen and said",
+    "description": "Tom Duke describes septic-tank overflow entering a gravel-filled, EPDM-rubber-lined cell 20 by 40 feet and 6 feet deep [6.1 by 12.2 metres and 1.8 metres deep], providing the fourth use of the household’s water. He says sewage lies about 4 feet [1.2 metres] below the surface, where roots reach it without supplemental watering; one small willow spread into an extensive root system despite the high desert setting. Tom says the cell is permitted as a variation on a traditional leach field, but is lined to retain valuable water even though he puts groundwater roughly 800 feet [244 metres] below the site. He reports no smell by the time the water reaches the cell, claims the liner prevents groundwater pollution, and recommends the arrangement as inexpensive sewage treatment that will work for a lifetime without further maintenance.",
+    "unknown": "The liner, dimensions, liquid depth, permit and claims of no groundwater pollution or maintenance are not verified by the surface views.",
+    "thumbnail": "review/efI77fzBgvg/sample-0251.jpg",
+    "moments": {
+     "frames": [
+      1488.0,
+      1536.0,
+      1583.63
+     ],
+     "spoken": [
+      [
+       1446,
+       1500.8
+      ],
+      [
+       1511.68,
+       1540.5
+      ],
+      [
+       1565.16,
+       1600.6
+      ],
+      [
+       1631.71,
+       1642
+      ]
+     ]
+    },
+    "claims": [
+     {
+      "id": "k-68",
+      "text": "Toilet waste passes through a septic tank into a rubber-lined, gravel-filled hole measuring 20 by 40 feet and six feet deep.",
+      "by": "Tom Duke",
+      "at": 1458.08,
+      "about": "duke-wastewater-cell",
+      "scope": "feature",
+      "kind": "method",
+      "kind_group": "how",
+      "doubt": "Dimensions are captioned “20x 40 6t”; feet are inferred from the later repetition.",
+      "quantity": {
+       "value": 6,
+       "unit": "ft",
+       "of": "length"
+      },
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "blackwater-dimensions",
+      "text": "The lined cell measures 20 by 40 feet, six deep.",
+      "by": "Tom Duke",
+      "at": 1465.08,
+      "about": "duke-wastewater-cell",
+      "scope": "feature",
+      "kind": "fact",
+      "kind_group": "what",
+      "quantity": {
+       "value": 20,
+       "unit": "ft",
+       "of": "length"
+      },
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "blackwater-no-watering",
+      "text": "I never have to water any of this; I don't water this, but these weeds are actually treating sewage",
+      "by": "Tom Duke",
+      "at": 1480.96,
+      "about": "duke-wastewater-cell",
+      "scope": "feature",
+      "kind": "upkeep",
+      "kind_group": "living",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "k-69",
+      "text": "In the harsh high mountain desert, river-loving willows thrive without watering because their roots reach sewage four feet underground.",
+      "by": "Tom Duke",
+      "at": 1486.679,
+      "about": "duke-wastewater-cell",
+      "scope": "feature",
+      "kind": "climate",
+      "kind_group": "living",
+      "quantity": {
+       "value": 4,
+       "unit": "ft",
+       "of": "length"
+      },
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "k-70",
+      "text": "One tiny willow developed into an extensive root system after reaching the blackwater.",
+      "by": "Tom Duke",
+      "at": 1508.08,
+      "about": "duke-wastewater-cell",
+      "scope": "feature",
+      "kind": "lesson",
+      "kind_group": "living",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "blackwater-permit",
+      "text": "The Duke wastewater containment system is permitted.",
+      "by": "Tom Duke",
+      "at": 1537.24,
+      "about": "duke-wastewater-cell",
+      "scope": "feature",
+      "kind": "fact",
+      "kind_group": "what",
+      "topic": "law",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "law-9",
+      "text": "The lined cell is permitted because it works like a traditional leach field",
+      "by": "Tom Duke",
+      "at": 1540.44,
+      "about": "duke-wastewater-cell",
+      "scope": "feature",
+      "kind": "reason",
+      "kind_group": "why",
+      "topic": "law",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "k-71",
+      "text": "Groundwater is 800 feet down, so a traditional leach field might suffice, but they line theirs to retain valuable water.",
+      "by": "Tom Duke",
+      "at": 1556.24,
+      "about": "duke-wastewater-cell",
+      "scope": "feature",
+      "kind": "alternative",
+      "kind_group": "why",
+      "doubt": "The caption says “bach field”; leach field is inferred from the preceding sentence.",
+      "quantity": {
+       "value": 800,
+       "unit": "ft",
+       "of": "length"
+      },
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "k-72",
+      "text": "Tom says the blackwater about four feet underground has no smell by the time it reaches the cell.",
+      "by": "Tom Duke",
+      "at": 1570.2,
+      "about": "duke-wastewater-cell",
+      "scope": "feature",
+      "kind": "upkeep",
+      "kind_group": "living",
+      "quantity": {
+       "value": 4,
+       "unit": "ft",
+       "of": "length",
+       "approx": true
+      },
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "blackwater-no-pollution",
+      "text": "The contained wastewater does not pollute groundwater.",
+      "by": "Tom Duke",
+      "at": 1585.12,
+      "about": "duke-wastewater-cell",
+      "scope": "feature",
+      "kind": "reason",
+      "kind_group": "why",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "k-73",
+      "text": "Tom recommends a 20-by-40-foot, six-foot-deep EPDM-lined hole alongside the septic tank, claiming lifelong sewage treatment without further work.",
+      "by": "Tom Duke",
+      "at": 1629.44,
+      "about": "duke-wastewater-cell",
+      "scope": "feature",
+      "kind": "advice",
+      "kind_group": "for others",
+      "doubt": "The caption abbreviates the depth as “6t”; feet are inferred from the repeated dimensions.",
+      "quantity": {
+       "value": 6,
+       "unit": "ft",
+       "of": "length"
+      },
+      "text_source": "automatic captions"
+     }
+    ],
+    "figures": [
+     {
+      "id": "k-68",
+      "text": "Toilet waste passes through a septic tank into a rubber-lined, gravel-filled hole measuring 20 by 40 feet and six feet deep.",
+      "by": "Tom Duke",
+      "at": 1458.08,
+      "about": "duke-wastewater-cell",
+      "scope": "feature",
+      "kind": "method",
+      "kind_group": "how",
+      "doubt": "Dimensions are captioned “20x 40 6t”; feet are inferred from the later repetition.",
+      "quantity": {
+       "value": 6,
+       "unit": "ft",
+       "of": "length"
+      },
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "blackwater-dimensions",
+      "text": "The lined cell measures 20 by 40 feet, six deep.",
+      "by": "Tom Duke",
+      "at": 1465.08,
+      "about": "duke-wastewater-cell",
+      "scope": "feature",
+      "kind": "fact",
+      "kind_group": "what",
+      "quantity": {
+       "value": 20,
+       "unit": "ft",
+       "of": "length"
+      },
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "k-69",
+      "text": "In the harsh high mountain desert, river-loving willows thrive without watering because their roots reach sewage four feet underground.",
+      "by": "Tom Duke",
+      "at": 1486.679,
+      "about": "duke-wastewater-cell",
+      "scope": "feature",
+      "kind": "climate",
+      "kind_group": "living",
+      "quantity": {
+       "value": 4,
+       "unit": "ft",
+       "of": "length"
+      },
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "k-71",
+      "text": "Groundwater is 800 feet down, so a traditional leach field might suffice, but they line theirs to retain valuable water.",
+      "by": "Tom Duke",
+      "at": 1556.24,
+      "about": "duke-wastewater-cell",
+      "scope": "feature",
+      "kind": "alternative",
+      "kind_group": "why",
+      "doubt": "The caption says “bach field”; leach field is inferred from the preceding sentence.",
+      "quantity": {
+       "value": 800,
+       "unit": "ft",
+       "of": "length"
+      },
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "k-72",
+      "text": "Tom says the blackwater about four feet underground has no smell by the time it reaches the cell.",
+      "by": "Tom Duke",
+      "at": 1570.2,
+      "about": "duke-wastewater-cell",
+      "scope": "feature",
+      "kind": "upkeep",
+      "kind_group": "living",
+      "quantity": {
+       "value": 4,
+       "unit": "ft",
+       "of": "length",
+       "approx": true
+      },
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "k-73",
+      "text": "Tom recommends a 20-by-40-foot, six-foot-deep EPDM-lined hole alongside the septic tank, claiming lifelong sewage treatment without further work.",
+      "by": "Tom Duke",
+      "at": 1629.44,
+      "about": "duke-wastewater-cell",
+      "scope": "feature",
+      "kind": "advice",
+      "kind_group": "for others",
+      "doubt": "The caption abbreviates the depth as “6t”; feet are inferred from the repeated dimensions.",
+      "quantity": {
+       "value": 6,
+       "unit": "ft",
+       "of": "length"
+      },
+      "text_source": "automatic captions"
+     }
+    ],
+    "kinded": {
+     "for others": [
+      "k-73"
+     ],
+     "how": [
+      "k-68"
+     ],
+     "living": [
+      "blackwater-no-watering",
+      "k-69",
+      "k-70",
+      "k-72"
+     ],
+     "what": [
+      "blackwater-dimensions",
+      "blackwater-permit"
+     ],
+     "why": [
+      "law-9",
+      "k-71",
+      "blackwater-no-pollution"
+     ]
+    },
+    "parts_counted": []
+   },
+   {
+    "id": "30ghnDOFbNQ/wastewater-system",
+    "film": "30ghnDOFbNQ",
+    "feature": "wastewater-system",
+    "title": "Household wastewater separation and planted treatment",
+    "place_title": "Granmar–Sacilotto household site",
+    "part_of": null,
+    "phase": "current",
+    "category": "Water",
+    "terms": [
+     "greywater",
+     "blackwater",
+     "constructed wetland"
+    ],
+    "evidence_status": "visual_and_spoken",
+    "seen_or_said": "seen and said",
+    "description": "Charles, who trained as an engineer, built the household’s own sewage system, allowing it to operate independently of city sewage. A urine-separating toilet, centrifugal solids separator and cellar holding tanks feed a treatment sequence involving a planted soil bed and a garden pond, while separated solids go to compost. Marie says no chemicals are added and describes retention in the tanks as allowing bacteria to die off. She sees the system as a way to depend less on large shared services, while stressing that the final pond water is not drinking water.",
+    "unknown": "No complete process drawing, performance report or regulatory approval is shown; potable water supply is separate and unexplained.",
+    "thumbnail": "review/30ghnDOFbNQ/sample-0150.jpg",
+    "moments": {
+     "frames": [
+      583.5,
+      697.5,
+      805.5
+     ],
+     "spoken": [
+      [
+       547.12,
+       608.6
+      ],
+      [
+       691,
+       723
+      ],
+      [
+       772.88,
+       844.6
+      ]
+     ]
+    },
+    "claims": [
+     {
+      "id": "tank-bacteria",
+      "text": "Bacteria die off while water stays in the tanks.",
+      "by": "Marie Granmar",
+      "at": 575.32,
+      "about": "wastewater-system",
+      "scope": "feature",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "greywater-inputs",
+      "text": "Shower and dishwasher water enter the greywater treatment tanks.",
+      "by": "Marie Granmar",
+      "at": 583.279,
+      "about": "greywater-cisterns",
+      "scope": "part",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "chemical-free-treatment",
+      "text": "No chemicals are added to the sewage treatment system.",
+      "by": "Marie Granmar",
+      "at": 600.44,
+      "about": "wastewater-system",
+      "scope": "feature",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "toilet-compartments",
+      "text": "The toilet has two compartments, separating urine from other waste.",
+      "by": "Charles Sacilotto",
+      "at": 613,
+      "about": "separating-toilet",
+      "scope": "part",
+      "text_source": "burned-in subtitles"
+     },
+     {
+      "id": "urine-flush",
+      "text": "Urine-only flushing uses 2–3 deciliters [0.2–0.3 liters] of water.",
+      "by": "Charles Sacilotto",
+      "at": 631,
+      "about": "separating-toilet",
+      "scope": "part",
+      "text_source": "burned-in subtitles"
+     },
+     {
+      "id": "cistern-volume",
+      "text": "Two greywater/urine cisterns provide 2 cubic meters [2,000 liters].",
+      "by": "Charles Sacilotto",
+      "at": 637,
+      "about": "greywater-cisterns",
+      "scope": "part",
+      "text_source": "burned-in subtitles"
+     },
+     {
+      "id": "centrifuge-separation",
+      "text": "Centrifugal force separates toilet solids from blackwater liquid.",
+      "by": "Charles Sacilotto",
+      "at": 655,
+      "about": "centrifugal-separator",
+      "scope": "part",
+      "text_source": "burned-in subtitles"
+     },
+     {
+      "id": "engineer-training",
+      "text": "Charles trained as an engineer.",
+      "by": "Charles Sacilotto",
+      "at": 705,
+      "about": "wastewater-system",
+      "scope": "feature",
+      "text_source": "burned-in subtitles"
+     },
+     {
+      "id": "separator-emptying",
+      "text": "The separator needs emptying approximately every six months.",
+      "by": "Marie Granmar",
+      "at": 735.199,
+      "about": "centrifugal-separator",
+      "scope": "part",
+      "quantity": {
+       "value": 6,
+       "unit": "month",
+       "of": "other",
+       "approx": true
+      },
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "dry-residue",
+      "text": "Separated toilet solids become a dry, dust-like residue.",
+      "by": "Marie Granmar",
+      "at": 885.759,
+      "about": "centrifugal-separator",
+      "scope": "part",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "sewage-independence",
+      "text": "The household is completely independent of city sewage.",
+      "by": "Kirsten Dirksen",
+      "at": null,
+      "about": "wastewater-system",
+      "scope": "feature"
+     },
+     {
+      "id": "charles-built-system",
+      "text": "Charles built the sewage system.",
+      "by": "Kirsten Dirksen",
+      "at": null,
+      "about": "wastewater-system",
+      "scope": "feature"
+     }
+    ],
+    "figures": [
+     {
+      "id": "separator-emptying",
+      "text": "The separator needs emptying approximately every six months.",
+      "by": "Marie Granmar",
+      "at": 735.199,
+      "about": "centrifugal-separator",
+      "scope": "part",
+      "quantity": {
+       "value": 6,
+       "unit": "month",
+       "of": "other",
+       "approx": true
+      },
+      "text_source": "automatic captions"
+     }
+    ],
+    "kinded": {},
+    "parts_counted": [
+     "separating-toilet",
+     "centrifugal-separator",
+     "blackwater-cistern",
+     "greywater-cisterns"
+    ]
+   },
+   {
+    "id": "30ghnDOFbNQ/planted-filter",
+    "film": "30ghnDOFbNQ",
+    "feature": "planted-filter",
+    "title": "Raised soil bed for wastewater filtration",
+    "place_title": "Enclosed planted-treatment space",
+    "part_of": {
+     "id": "wastewater-system",
+     "title": "Household wastewater separation and planted treatment"
+    },
+    "phase": "current",
+    "category": "Water",
+    "terms": [
+     "greywater",
+     "constructed wetland",
+     "raised bed"
+    ],
+    "evidence_status": "visual_and_spoken",
+    "seen_or_said": "seen and said",
+    "description": "Water from the cellar cisterns passes through soil in a raised planted bed as the next treatment stage. Charles explains that each incoming volume displaces an equal volume onward by gravity. Marie says the wastewater also fertilizes the plants; at filming she identifies mint as the crop and would like to plant more.",
+    "unknown": "Bed layers, hydraulic loading, liner and measured treatment effectiveness are not supplied; the automatic caption’s Swedish bed name is garbled.",
+    "thumbnail": "review/30ghnDOFbNQ/sample-0179.jpg",
+    "moments": {
+     "frames": [
+      697.5,
+      707.5,
+      750.0
+     ],
+     "spoken": [
+      [
+       691,
+       699
+      ],
+      [
+       707,
+       723
+      ],
+      [
+       724.71,
+       767
+      ]
+     ]
+    },
+    "claims": [
+     {
+      "id": "soil-filtration",
+      "text": "Greywater filters through the planted bed’s soil.",
+      "by": "Marie Granmar",
+      "at": 695.399,
+      "about": "planted-filter",
+      "scope": "feature",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "gravity-flow",
+      "text": "Incoming cistern water displaces an equal volume onward by gravity.",
+      "by": "Charles Sacilotto",
+      "at": 711,
+      "about": "planted-filter",
+      "scope": "feature",
+      "text_source": "burned-in subtitles"
+     },
+     {
+      "id": "drainage-tube-dimension",
+      "text": "Drainage tubes are described as 30 centimeters [11.8 inches].",
+      "by": "Charles Sacilotto",
+      "at": 717,
+      "about": "filter-pipework",
+      "scope": "part",
+      "doubt": "The English subtitle gives no dimension qualifier, so depth, diameter and spacing cannot be distinguished.",
+      "text_source": "burned-in subtitles"
+     },
+     {
+      "id": "nutrient-reuse",
+      "text": "Wastewater fertilizes plants in the treatment bed.",
+      "by": "Marie Granmar",
+      "at": 750.04,
+      "about": "planted-filter",
+      "scope": "feature",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "more-bed-crops",
+      "text": "More plants could be grown in the treatment bed.",
+      "by": "Marie Granmar",
+      "at": 756.04,
+      "about": "future-filter-planting",
+      "scope": "part",
+      "text_source": "automatic captions"
+     }
+    ],
+    "figures": [],
+    "kinded": {},
+    "parts_counted": [
+     "filter-pipework",
+     "mint",
+     "hanging-bed-fixtures",
+     "future-filter-planting"
+    ]
+   },
+   {
+    "id": "30ghnDOFbNQ/treatment-pond",
+    "film": "30ghnDOFbNQ",
+    "feature": "treatment-pond",
+    "title": "Vegetated garden pond as final treatment step",
+    "place_title": "Vegetated wastewater pond",
+    "part_of": {
+     "id": "wastewater-system",
+     "title": "Household wastewater separation and planted treatment"
+    },
+    "phase": "current",
+    "category": "Water",
+    "terms": [
+     "pond",
+     "constructed wetland"
+    ],
+    "evidence_status": "visual_and_spoken",
+    "seen_or_said": "seen and said",
+    "description": "Water leaving the planted filter travels underground to a vegetated garden pond, which Marie identifies as the third treatment stage. She values returning the water to a place where surrounding plants can take it up instead of discharging it straight into the sea. Marie says the pond water is not for drinking and reports high E. coli levels, despite describing the laboratory results as acceptable for this setting.",
+    "unknown": "Liner, depth, water volume, outfall route and measured removal rates are not visible or documented.",
+    "thumbnail": "review/30ghnDOFbNQ/sample-0215.jpg",
+    "moments": {
+     "frames": [
+      794.5,
+      805.5,
+      848.5
+     ],
+     "spoken": [
+      [
+       772.88,
+       844.6
+      ]
+     ]
+    },
+    "claims": [
+     {
+      "id": "pond-third-stage",
+      "text": "The garden pond is the third treatment stage.",
+      "by": "Marie Granmar",
+      "at": 793.199,
+      "about": "treatment-pond",
+      "scope": "feature",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "pond-acceptable",
+      "text": "Pond bacteria levels are described as acceptable.",
+      "by": "Marie Granmar",
+      "at": 800.279,
+      "about": "pond-testing",
+      "scope": "part",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "pond-not-drinkable",
+      "text": "Pond water is not for drinking.",
+      "by": "Marie Granmar",
+      "at": 807.959,
+      "about": "treatment-pond",
+      "scope": "feature",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "pond-ecoli",
+      "text": "The pond has high E. coli levels.",
+      "by": "Marie Granmar",
+      "at": 815.399,
+      "about": "pond-testing",
+      "scope": "part",
+      "doubt": "The automatic caption renders the organism as “EOL”; E. coli is a tentative reading, not a confirmed transcription.",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "pond-laboratory-testing",
+      "text": "Pond samples have to be sent to a laboratory; they do that once a year or so.",
+      "by": "Marie Granmar",
+      "at": 826.32,
+      "about": "pond-testing",
+      "scope": "part",
+      "quantity": {
+       "value": 1,
+       "unit": "year",
+       "of": "other",
+       "approx": true
+      },
+      "text_source": "automatic captions"
+     }
+    ],
+    "figures": [
+     {
+      "id": "pond-laboratory-testing",
+      "text": "Pond samples have to be sent to a laboratory; they do that once a year or so.",
+      "by": "Marie Granmar",
+      "at": 826.32,
+      "about": "pond-testing",
+      "scope": "part",
+      "quantity": {
+       "value": 1,
+       "unit": "year",
+       "of": "other",
+       "approx": true
+      },
+      "text_source": "automatic captions"
+     }
+    ],
+    "kinded": {},
+    "parts_counted": [
+     "pond-testing"
+    ]
+   }
+  ]
+ },
+ "synthesis": {
+  "written_by": "codex",
+  "instance_hash": "0ce51e157e842642",
+  "sentences": [
+   {
+    "text": "Across the three places, planted beds form part of household wastewater treatment, serving individual homes or a whole community.",
+    "cites": [
+     "QHpo46tawBs/wetland-beds",
+     "efI77fzBgvg/duke-wastewater-cell",
+     "30ghnDOFbNQ/wastewater-system"
+    ]
+   },
+   {
+    "text": "The forms range from gravel beds and a lined gravel cell to soil filtration followed by a garden pond.",
+    "cites": [
+     "QHpo46tawBs/wetland-beds",
+     "efI77fzBgvg/duke-wastewater-cell",
+     "30ghnDOFbNQ/planted-filter",
+     "30ghnDOFbNQ/treatment-pond"
+    ]
+   },
+   {
+    "text": "Upkeep accounts differ: Tom Duke claims lifelong treatment without further work, while the community’s founder describes digging out gravel clogged by roots and eroded soil.",
+    "cites": [
+     "efI77fzBgvg/duke-wastewater-cell",
+     "QHpo46tawBs/wetland-rehabilitation"
+    ]
+   }
+  ],
+  "stale": true,
+  "published": true,
+  "rejected": [],
+  "changed_rows": [
+   "30ghnDOFbNQ/planted-filter",
+   "30ghnDOFbNQ/treatment-pond",
+   "30ghnDOFbNQ/wastewater-system",
+   "QHpo46tawBs/wetland-beds",
+   "QHpo46tawBs/wetland-rehabilitation",
+   "QHpo46tawBs/wetland-restoration-plan",
+   "QHpo46tawBs/wetland-seasonal-archive",
+   "efI77fzBgvg/duke-wastewater-cell"
+  ]
+ },
+ "aliases": [
+  {
+   "surface": "rubber-lined exterior planter",
+   "candidates": [
+    "efI77fzBgvg/global-exterior-sewage"
+   ],
+   "reason": "Tom says toilet discharge enters an outside septic tank and then a rubber-lined exterior planter.",
+   "status": "proposed",
+   "titles": {
+    "efI77fzBgvg/global-exterior-sewage": "Claimed septic and lined exterior blackwater planter, Greater World’s Earthship community"
+   }
+  }
+ ],
+ "lineage": [],
+ "gloss": {
+  "text": "A lined planter that treats sewage and grows plants.",
+  "evidence": {
+   "film": "efI77fzBgvg",
+   "at": 1598.64,
+   "quote": "lined sewage treatment planters that grow plants"
+  },
+  "status": "proposed"
+ },
+ "checks": [
+  {
+   "rule": "stale",
+   "where": "synthesis",
+   "message": "written from instance set 0ce51e157e842642, current is f4853c7b21e241ba"
+  }
+ ]
+}

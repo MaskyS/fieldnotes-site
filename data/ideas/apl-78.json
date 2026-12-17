@@ -1,0 +1,841 @@
+{
+ "id": "apl-78",
+ "kind": "pattern",
+ "title": "House for One Person",
+ "pattern": {
+  "id": "apl-78",
+  "number": 78,
+  "name": "House for One Person",
+  "band": "towns",
+  "section": "Social Institutions - Families",
+  "confidence": "medium",
+  "page": 389,
+  "problem": "Once a household for one person is part of some larger group, the most critical problem which arises is the need for simplicity.",
+  "solution": "Conceive a house for one person as a place of the utmost simplicity: essentially a one-room cottage or studio, with large and small alcoves around it. When it is most intense, the entire house may be no more than 300 to 400 square feet.",
+  "url": "https://patternlanguage.cc/Patterns/House-for-One-Person-(78)",
+  "attribution": "Christopher Alexander, Sara Ishikawa, Murray Silverstein et al., A Pattern Language: Towns, Buildings, Construction (Oxford University Press, 1977); text via patternlanguage.cc, under its LICENSE",
+  "licence": "non-commercial, attribution",
+  "gloss": null,
+  "cite": "Christopher Alexander, Sara Ishikawa, Murray Silverstein et al., A Pattern Language: Towns, Buildings, Construction (Oxford University Press, 1977)",
+  "via": "https://patternlanguage.cc",
+  "licence_url": "https://patternlanguage.cc/LICENSE",
+  "orientation": false
+ },
+ "neighbours": {
+  "above": [
+   {
+    "id": "apl-37",
+    "number": 37,
+    "name": "House Cluster",
+    "band": "towns",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/House-Cluster-(37)",
+    "said_by": [
+     "apl-37"
+    ],
+    "text": [
+     "keep parking in Small Parking Lots (103),and make the houses in the cluster suit the households which will live there - The Family (75), House for a Small Family (76), House for a Couple (77), House for One Person (78), Your Own Home (79)."
+    ],
+    "places": [
+     {
+      "film": "QHpo46tawBs",
+      "title": "Milagro Cohousing, Tucson",
+      "features": [
+       "clustered-households"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-76",
+    "number": 76,
+    "name": "House for a Small Family",
+    "band": "towns",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/House-for-a-Small-Family-(76)",
+    "said_by": [
+     "apl-78"
+    ],
+    "text": [
+     "Either build them to fit into some larger group household, or even attach them, as ancillary cottages to other, ordinary family households like House for a Small Family (76) or House for a Couple (77)."
+    ],
+    "places": [
+     {
+      "film": "QHpo46tawBs",
+      "title": "Milagro Cohousing, Tucson",
+      "features": [
+       "beth-compact-home"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-35",
+    "number": 35,
+    "name": "Household Mix",
+    "band": "towns",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Household-Mix-(35)",
+    "said_by": [
+     "apl-35"
+    ],
+    "text": [
+     "and build the details of the different kinds of households, according to the appropriate more detailed patterns to reinforce the mix - The Family (75), House for a Small Family (76), House for a Couple (77), House for One Person (78)...."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-38",
+    "number": 38,
+    "name": "Row Houses",
+    "band": "towns",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Row-Houses-(38)",
+    "said_by": [
+     "apl-38"
+    ],
+    "text": [
+     "vary the houses according to the different household types - The Family (75), House for a Small Family (76), House for a Couple (77), House for One Person (78);"
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-75",
+    "number": 75,
+    "name": "The Family",
+    "band": "towns",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/The-Family-(75)",
+    "said_by": [
+     "apl-75",
+     "apl-78"
+    ],
+    "text": [
+     "treat the individual territories according to the nature of the individual households - House for a Small Family (76), House for a Couple (77), House for One Person (78);",
+     "the households with one person in them, more than any other, need to be a part of some kind of larger household - The Family (75)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-77",
+    "number": 77,
+    "name": "House for a Couple",
+    "band": "towns",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/House-for-a-Couple-(77)",
+    "said_by": [
+     "apl-78"
+    ],
+    "text": [
+     "Either build them to fit into some larger group household, or even attach them, as ancillary cottages to other, ordinary family households like House for a Small Family (76) or House for a Couple (77)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-155",
+    "number": 155,
+    "name": "Old Age Cottage",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Old-Age-Cottage-(155)",
+    "said_by": [
+     "apl-155"
+    ],
+    "text": [
+     "for the rest, arrange the cottage pretty much according to the layout of any House for One Person (78);"
+    ],
+    "places": [],
+    "both_here": []
+   }
+  ],
+  "below": [
+   {
+    "id": "apl-79",
+    "number": 79,
+    "name": "Your Own Home",
+    "band": "towns",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Your-Own-Home-(79)",
+    "said_by": [
+     "apl-78",
+     "apl-79"
+    ],
+    "text": [
+     "And again, make the house an individual piece of territory, with its own garden, no matter how small - Your Own Home (79);",
+     "Whether this is so, or not, each individual household, must also have a territory of its own which it controls completely - House for a Small Family (76), House for a Couple (77), House for One Person (78);"
+    ],
+    "places": [
+     {
+      "film": "LZ6u1AXCefQ",
+      "title": "Jason & Sunni’s cordwood home",
+      "features": [
+       "main-house"
+      ]
+     },
+     {
+      "film": "QHpo46tawBs",
+      "title": "Milagro Cohousing, Tucson",
+      "features": [
+       "individual-home-ownership"
+      ]
+     },
+     {
+      "film": "2twuMtzLv10",
+      "title": "Margo’s self-built shed home",
+      "features": [
+       "shed-house"
+      ]
+     }
+    ],
+    "both_here": [
+     {
+      "film": "2twuMtzLv10",
+      "title": "Margo’s self-built shed home"
+     }
+    ]
+   },
+   {
+    "id": "apl-139",
+    "number": 139,
+    "name": "Farmhouse Kitchen",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Farmhouse-Kitchen-(139)",
+    "said_by": [
+     "apl-78"
+    ],
+    "text": [
+     "make the main room essentially a kind of farmhouse kitchen - Farmhouse Kitchen (139), with alcoves opening off it for sitting, working, bathing, sleeping, dressing - Bathing Room (144), Window Place (180), Workspace Enclosure (183), Bed Alcove (188), Dressing Rooms (189);"
+    ],
+    "places": [
+     {
+      "film": "QHpo46tawBs",
+      "title": "Milagro Cohousing, Tucson",
+      "features": [
+       "founders-open-living"
+      ]
+     },
+     {
+      "film": "hiSjH9bk6bI",
+      "title": "Sara and Jérémie’s Panjab houseboat",
+      "features": [
+       "kitchen-hospitality"
+      ]
+     },
+     {
+      "film": "4fEeh-8OFT8",
+      "title": "An artist couple’s narrow Tokyo home",
+      "features": [
+       "living-kitchen"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-144",
+    "number": 144,
+    "name": "Bathing Room",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Bathing-Room-(144)",
+    "said_by": [
+     "apl-78"
+    ],
+    "text": [
+     "make the main room essentially a kind of farmhouse kitchen - Farmhouse Kitchen (139), with alcoves opening off it for sitting, working, bathing, sleeping, dressing - Bathing Room (144), Window Place (180), Workspace Enclosure (183), Bed Alcove (188), Dressing Rooms (189);"
+    ],
+    "places": [
+     {
+      "film": "4fEeh-8OFT8",
+      "title": "An artist couple’s narrow Tokyo home",
+      "features": [
+       "bathroom-suite"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-180",
+    "number": 180,
+    "name": "Window Place",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Window-Place-(180)",
+    "said_by": [
+     "apl-78"
+    ],
+    "text": [
+     "make the main room essentially a kind of farmhouse kitchen - Farmhouse Kitchen (139), with alcoves opening off it for sitting, working, bathing, sleeping, dressing - Bathing Room (144), Window Place (180), Workspace Enclosure (183), Bed Alcove (188), Dressing Rooms (189);"
+    ],
+    "places": [
+     {
+      "film": "koKg8Hgz-mE",
+      "title": "Michel and Gaelle’s split-level Paris apartment",
+      "features": [
+       "living-landing"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-188",
+    "number": 188,
+    "name": "Bed Alcove",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Bed-Alcove-(188)",
+    "said_by": [
+     "apl-78"
+    ],
+    "text": [
+     "make the main room essentially a kind of farmhouse kitchen - Farmhouse Kitchen (139), with alcoves opening off it for sitting, working, bathing, sleeping, dressing - Bathing Room (144), Window Place (180), Workspace Enclosure (183), Bed Alcove (188), Dressing Rooms (189);"
+    ],
+    "places": [
+     {
+      "film": "hiSjH9bk6bI",
+      "title": "Sara and Jérémie’s Panjab houseboat",
+      "features": [
+       "studio-sleeping"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-189",
+    "number": 189,
+    "name": "Dressing Rooms",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Dressing-Rooms-(189)",
+    "said_by": [
+     "apl-78"
+    ],
+    "text": [
+     "make the main room essentially a kind of farmhouse kitchen - Farmhouse Kitchen (139), with alcoves opening off it for sitting, working, bathing, sleeping, dressing - Bathing Room (144), Window Place (180), Workspace Enclosure (183), Bed Alcove (188), Dressing Rooms (189);"
+    ],
+    "places": [
+     {
+      "film": "hiSjH9bk6bI",
+      "title": "Sara and Jérémie’s Panjab houseboat",
+      "features": [
+       "dressing-storage"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-107",
+    "number": 107,
+    "name": "Wings of Light",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Wings-of-Light-(107)",
+    "said_by": [
+     "apl-107"
+    ],
+    "text": [
+     "in other cases you may have used the fundamental social patterns to define the basic entities - The Family (75), House for a Small Family (76), House for a Couple (77), House for One Person (78), Self-Governing Workshops and Offices (80), Small Services Without Red Tape (81), Office Connections (82), Master and Apprentices (83), Individually Owned Shops (87)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-154",
+    "number": 154,
+    "name": "Teenager's Cottage",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Teenager's-Cottage-(154)",
+    "said_by": [
+     "apl-78"
+    ],
+    "text": [
+     "if the house is meant for an old person, or for someone very young, shape it also according to the pattern for Old Age Cottage (155) or Teenager's Cottage (154) ..."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-155",
+    "number": 155,
+    "name": "Old Age Cottage",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Old-Age-Cottage-(155)",
+    "said_by": [
+     "apl-78"
+    ],
+    "text": [
+     "if the house is meant for an old person, or for someone very young, shape it also according to the pattern for Old Age Cottage (155) or Teenager's Cottage (154) ..."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-158",
+    "number": 158,
+    "name": "Open Stairs",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Open-Stairs-(158)",
+    "said_by": [
+     "apl-158"
+    ],
+    "text": [
+     "And in the individual households - House for a Small Family (76), House for a Couple (77), House for One Person (78) also need direct connections to the street, so people do not need to go through lower floors to get to them."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-183",
+    "number": 183,
+    "name": "Workspace Enclosure",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Workspace-Enclosure-(183)",
+    "said_by": [
+     "apl-78"
+    ],
+    "text": [
+     "make the main room essentially a kind of farmhouse kitchen - Farmhouse Kitchen (139), with alcoves opening off it for sitting, working, bathing, sleeping, dressing - Bathing Room (144), Window Place (180), Workspace Enclosure (183), Bed Alcove (188), Dressing Rooms (189);"
+    ],
+    "places": [],
+    "both_here": []
+   }
+  ]
+ },
+ "terms": null,
+ "term_group": null,
+ "aliases_from_vocabulary": [],
+ "computed": {
+  "built": "2026-12-17T13:49:59",
+  "instance_hash": "e4258991ad6172e9",
+  "counts": {
+   "instances": 1,
+   "places": 1,
+   "climate_classes": 1,
+   "climates": [
+    "Cfa"
+   ],
+   "places_without_climate": 0,
+   "cost_stated_for_instance": 1,
+   "running_cost_stated": 0,
+   "place_build_cost_stated": 0,
+   "claims": 13,
+   "claims_with_kind": 0,
+   "instances_with_no_claim": 0,
+   "seen_and_said": 1,
+   "seen_only": 0,
+   "said_only": 0,
+   "not_current": 0,
+   "follows": 1,
+   "departs": 0
+  },
+  "places": [
+   {
+    "film": "2twuMtzLv10",
+    "title": "Margo’s self-built shed home",
+    "where": "Central Virginia, United States",
+    "country": "United States",
+    "film_year": "2026",
+    "channel": "Tiny Home Tours",
+    "derived": {
+     "climate": {
+      "koppen": "Cfa",
+      "name": "humid subtropical"
+     },
+     "rain_mm": 1112,
+     "zone": "8a",
+     "elevation_m": null,
+     "from": "Virginia, United States",
+     "note": "Derived from the location the film discloses, not stated by the film."
+    },
+    "figures": {},
+    "claims_total": 45,
+    "claims_with_kind": 0,
+    "link": "?property=2twuMtzLv10"
+   }
+  ],
+  "instances": [
+   {
+    "id": "2twuMtzLv10/shed-house",
+    "film": "2twuMtzLv10",
+    "feature": "shed-house",
+    "title": "Self-finished shed tiny house",
+    "place_title": "Margo’s converted shed home",
+    "part_of": null,
+    "phase": "current",
+    "category": "Structure",
+    "terms": [
+     "shed",
+     "tiny house",
+     "conversion",
+     "self-built"
+    ],
+    "evidence_status": "visual_and_spoken",
+    "seen_or_said": "seen and said",
+    "description": "Margo converted a 12 × 20-foot [3.66 × 6.10 m] shed shell into a home with about 240 square feet [22.3 m²] on the main level and a sleeping loft above the diner booth. She puts the total cost at around $47,000, give or take a couple of thousand dollars, crediting secondhand materials and her own building work for keeping it below $50,000. Margo says the house is completely paid off.",
+    "unknown": "No measured survey, foundation specification or legal status is supplied. The description’s 2023 move-in date does not reconcile clearly with her four-year occupancy statement.",
+    "thumbnail": "review/2twuMtzLv10/sample-0250.jpg",
+    "moments": {
+     "frames": [
+      511.5,
+      678.5,
+      1263.5
+     ],
+     "spoken": [
+      [
+       122.96,
+       129.8
+      ],
+      [
+       516.95,
+       554.84
+      ],
+      [
+       595.76,
+       616.6
+      ]
+     ]
+    },
+    "claims": [
+     {
+      "id": "intro-cost",
+      "text": "Tiny house built for less than $50,000.",
+      "by": "Margo",
+      "at": 125.16,
+      "about": "shed-house",
+      "scope": "feature",
+      "quantity": {
+       "value": 50000,
+       "unit": "USD",
+       "of": "build cost"
+      },
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "shell-size",
+      "text": "Shed shell measures 12 × 20 feet [3.66 × 6.10m].",
+      "by": "Margo",
+      "at": 516.95,
+      "about": "shed-house",
+      "scope": "feature",
+      "quantity": {
+       "value": 12,
+       "unit": "ft",
+       "of": "length"
+      },
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "main-area",
+      "text": "Main level is approximately 240 square feet [22.30 m²].",
+      "by": "Margo",
+      "at": 516.96,
+      "about": "shed-house",
+      "scope": "feature",
+      "quantity": {
+       "value": 240,
+       "unit": "ft2",
+       "of": "floor area",
+       "approx": true
+      },
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "shell-purchase",
+      "text": "Shell purchased in fall 2020.",
+      "by": "Margo",
+      "at": 541.68,
+      "about": "bare-shed-record",
+      "scope": "part",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "shell-cost",
+      "text": "Shed shell cost $8,800.",
+      "by": "Margo",
+      "at": 556,
+      "about": "bare-shed-record",
+      "scope": "part",
+      "quantity": {
+       "value": 8800,
+       "unit": "USD",
+       "of": "component cost"
+      },
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "shell-maker",
+      "text": "Shell was Amish-built.",
+      "by": "Margo",
+      "at": 556,
+      "about": "bare-shed-record",
+      "scope": "part",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "shell-lead-time",
+      "text": "Shell manufacture took about 16 weeks.",
+      "by": "Margo",
+      "at": 558.8,
+      "about": "bare-shed-record",
+      "scope": "part",
+      "quantity": {
+       "value": 16,
+       "unit": "week",
+       "of": "component time",
+       "approx": true
+      },
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "cost-estimate",
+      "text": "Build cost around $47,000, give or take a couple thousand.",
+      "by": "Margo",
+      "at": 595.76,
+      "about": "shed-house",
+      "scope": "feature",
+      "quantity": {
+       "value": 47000,
+       "unit": "USD",
+       "of": "build cost",
+       "approx": true
+      },
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "paid-off",
+      "text": "Tiny house is completely paid off.",
+      "by": "Margo",
+      "at": 661.76,
+      "about": "shed-house",
+      "scope": "feature",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "skylight-headroom",
+      "text": "Skylight adds about 9 inches [22.86 cm] of headroom.",
+      "by": "Margo",
+      "at": 1148.92,
+      "about": "skylight",
+      "scope": "part",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "occupancy-duration",
+      "text": "Margo has lived here for four years.",
+      "by": "Margo",
+      "at": 1191.68,
+      "about": "shed-house",
+      "scope": "feature",
+      "doubt": "The description says she moved in during 2023 and upload is June 2026, so the timeline is unresolved.",
+      "quantity": {
+       "value": 4,
+       "unit": "year",
+       "of": "age"
+      },
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "cost-description",
+      "text": "Build cost under $47,000.",
+      "by": "Tiny Home Tours",
+      "at": null,
+      "about": "shed-house",
+      "scope": "feature",
+      "doubt": "The same description also says approximately $47,000; Margo gives an approximate total with several-thousand-dollar uncertainty.",
+      "quantity": {
+       "value": 47000,
+       "unit": "USD",
+       "of": "build cost"
+      }
+     },
+     {
+      "id": "move-in",
+      "text": "Home completed and occupied in 2023.",
+      "by": "Tiny Home Tours",
+      "at": null,
+      "about": "shed-house",
+      "scope": "feature",
+      "doubt": "Margo describes four years living there, while upload is June 2026; the filming date and this timeline are unresolved."
+     }
+    ],
+    "figures": [
+     {
+      "id": "intro-cost",
+      "text": "Tiny house built for less than $50,000.",
+      "by": "Margo",
+      "at": 125.16,
+      "about": "shed-house",
+      "scope": "feature",
+      "quantity": {
+       "value": 50000,
+       "unit": "USD",
+       "of": "build cost"
+      },
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "shell-size",
+      "text": "Shed shell measures 12 × 20 feet [3.66 × 6.10m].",
+      "by": "Margo",
+      "at": 516.95,
+      "about": "shed-house",
+      "scope": "feature",
+      "quantity": {
+       "value": 12,
+       "unit": "ft",
+       "of": "length"
+      },
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "main-area",
+      "text": "Main level is approximately 240 square feet [22.30 m²].",
+      "by": "Margo",
+      "at": 516.96,
+      "about": "shed-house",
+      "scope": "feature",
+      "quantity": {
+       "value": 240,
+       "unit": "ft2",
+       "of": "floor area",
+       "approx": true
+      },
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "shell-cost",
+      "text": "Shed shell cost $8,800.",
+      "by": "Margo",
+      "at": 556,
+      "about": "bare-shed-record",
+      "scope": "part",
+      "quantity": {
+       "value": 8800,
+       "unit": "USD",
+       "of": "component cost"
+      },
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "shell-lead-time",
+      "text": "Shell manufacture took about 16 weeks.",
+      "by": "Margo",
+      "at": 558.8,
+      "about": "bare-shed-record",
+      "scope": "part",
+      "quantity": {
+       "value": 16,
+       "unit": "week",
+       "of": "component time",
+       "approx": true
+      },
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "cost-estimate",
+      "text": "Build cost around $47,000, give or take a couple thousand.",
+      "by": "Margo",
+      "at": 595.76,
+      "about": "shed-house",
+      "scope": "feature",
+      "quantity": {
+       "value": 47000,
+       "unit": "USD",
+       "of": "build cost",
+       "approx": true
+      },
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "occupancy-duration",
+      "text": "Margo has lived here for four years.",
+      "by": "Margo",
+      "at": 1191.68,
+      "about": "shed-house",
+      "scope": "feature",
+      "doubt": "The description says she moved in during 2023 and upload is June 2026, so the timeline is unresolved.",
+      "quantity": {
+       "value": 4,
+       "unit": "year",
+       "of": "age"
+      },
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "cost-description",
+      "text": "Build cost under $47,000.",
+      "by": "Tiny Home Tours",
+      "at": null,
+      "about": "shed-house",
+      "scope": "feature",
+      "doubt": "The same description also says approximately $47,000; Margo gives an approximate total with several-thousand-dollar uncertainty.",
+      "quantity": {
+       "value": 47000,
+       "unit": "USD",
+       "of": "build cost"
+      }
+     }
+    ],
+    "kinded": {},
+    "parts_counted": [
+     "bare-shed-record",
+     "facade-skirting",
+     "entry-deck",
+     "interior-finish",
+     "borrowed-light",
+     "tilt-turn-window",
+     "skylight",
+     "archive-insulation",
+     "roof-chains"
+    ],
+    "assignment": {
+     "fit": "strong",
+     "stance": "follows",
+     "basis": [
+      {
+       "at": 517,
+       "end": 555,
+       "words": "have about 240 square feet on the bottom level. And then, if you count the queen-size bed, it's about another 32. no windows. Just had a floor and studs in the wall and a roof over it. [music] Absolutely everything had to be built out. Insulation, climate control, every single [music] thing. When it comes to expenses for my tiny home, I kept uh pretty detailed records. The shed shell itself, I bought it during the pandemic in the fall of 2020. And at that point, everybody and their mom was [music] doing some sort of a project. So, sheds were really hard to come by and they were incredibly expensive. So, I got mine for 8,800. Uh it's Amish [music]"
+      }
+     ],
+     "why": "A single woman's home kept to about 240 square feet with a few distinct places for what she does.",
+     "source": "gold-mapping"
+    }
+   }
+  ]
+ },
+ "checks": []
+}

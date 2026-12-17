@@ -1,0 +1,673 @@
+{
+ "id": "apl-83",
+ "kind": "pattern",
+ "title": "Master and Apprentices",
+ "pattern": {
+  "id": "apl-83",
+  "number": 83,
+  "name": "Master and Apprentices",
+  "band": "towns",
+  "section": "Social Institutions - Workgroups",
+  "confidence": "medium",
+  "page": 412,
+  "problem": "The fundamental learning situation is one in which a person learns by helping someone who really knows what they are doing.",
+  "solution": "Arrange the work in every workgroup, industry, and office, in such a way that work and learning go forward hand in hand. Treat every piece of work as an opportunity for learning. To this end, organize work around a tradition of masters and apprentices: and support this form of social organization with a division of the workspace into spatial clusters—one for each master and their apprentices—where the group can work and meet together.",
+  "url": "https://patternlanguage.cc/Patterns/Master-and-Apprentices-(83)",
+  "attribution": "Christopher Alexander, Sara Ishikawa, Murray Silverstein et al., A Pattern Language: Towns, Buildings, Construction (Oxford University Press, 1977); text via patternlanguage.cc, under its LICENSE",
+  "licence": "non-commercial, attribution",
+  "gloss": null,
+  "cite": "Christopher Alexander, Sara Ishikawa, Murray Silverstein et al., A Pattern Language: Towns, Buildings, Construction (Oxford University Press, 1977)",
+  "via": "https://patternlanguage.cc",
+  "licence_url": "https://patternlanguage.cc/LICENSE",
+  "orientation": false
+ },
+ "neighbours": {
+  "above": [
+   {
+    "id": "apl-18",
+    "number": 18,
+    "name": "Network of Learning",
+    "band": "towns",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Network-of-Learning-(18)",
+    "said_by": [
+     "apl-18",
+     "apl-83"
+    ],
+    "text": [
+     "and use the real work of professionals and tradesmen as the basic nodes in the network -- Master and Apprentices (83).",
+     "the Network of Learning (18) in the community relies on the fact that learning is decentralized, and part and parcel of every activity - not just a classroom thing."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-26",
+    "number": 26,
+    "name": "Life Cycle",
+    "band": "towns",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Life-Cycle-(26)",
+    "said_by": [
+     "apl-26"
+    ],
+    "text": [
+     "Other specific patterns which especially support the seven ages of man and the ceremonies of transition are Household Mix (35), Old People Everywhere (40), Work Community (41), Local Town Hall (44), Children in the City (57), Birth Places (65), Grave Sites (70), The Family (75), Your Own Home (79), Master and Apprentices (83), Teenage Society (84), Shopfront Schools (85), Children's Home (86), Rooms to Rent (153), Teenager's Cottage (154), Old Age Cottage (155), Settled Work (156), Marriage Bed (187)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-43",
+    "number": 43,
+    "name": "University as a Marketplace",
+    "band": "towns",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/University-as-a-Marketplace-(43)",
+    "said_by": [
+     "apl-43"
+    ],
+    "text": [
+     "as for the classes, wherever possible let them follow the model of Master and Apprentices (83) ..."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-80",
+    "number": 80,
+    "name": "Self-Governing Workshops and Offices",
+    "band": "towns",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Self-Governing-Workshops-and-Offices-(80)",
+    "said_by": [
+     "apl-80",
+     "apl-83"
+    ],
+    "text": [
+     "if the workgroup is large enough, and if it serves the public, break it down into autonomous departments, easily identifiable, with no more than a dozen people each - Small Services Without Red Tape (81) in any case, divide all work into small team work, either directly within the cooperative workgroup or under the departments, with the people of each team in common space - Master and Apprentices (83) and Small Work Groups (148) ...",
+     "This pattern, which shows the arrangement needed, therefore helps greatly to form Self-Governing Workshops and Offices (80) as well as the Network of Learning (18)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-148",
+    "number": 148,
+    "name": "Small Work Groups",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Small-Work-Groups-(148)",
+    "said_by": [
+     "apl-148"
+    ],
+    "text": [
+     "Treat each small work group, in every kind of industry and office, as a place of learning - Master and Apprentices (83)."
+    ],
+    "places": [],
+    "both_here": []
+   }
+  ],
+  "below": [
+   {
+    "id": "apl-147",
+    "number": 147,
+    "name": "Communal Eating",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Communal-Eating-(147)",
+    "said_by": [
+     "apl-83"
+    ],
+    "text": [
+     "Keep workgroups small, and give every group a common area, a common meeting space, and a place where they can eat together - Common Areas at the Heart (129), Communal Eating (147), Small Work Groups (148), Small Meeting Rooms (151) ..."
+    ],
+    "places": [
+     {
+      "film": "QHpo46tawBs",
+      "title": "Milagro Cohousing, Tucson",
+      "features": [
+       "common-house-kitchen"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-84",
+    "number": 84,
+    "name": "Teenage Society",
+    "band": "towns",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Teenage-Society-(84)",
+    "said_by": [
+     "apl-84"
+    ],
+    "text": [
+     "this pattern, which begins to define that institution, can take its place in the Network of Learning (18) and help contribute to the network of Master and Apprentices (83)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-107",
+    "number": 107,
+    "name": "Wings of Light",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Wings-of-Light-(107)",
+    "said_by": [
+     "apl-107"
+    ],
+    "text": [
+     "in other cases you may have used the fundamental social patterns to define the basic entities - The Family (75), House for a Small Family (76), House for a Couple (77), House for One Person (78), Self-Governing Workshops and Offices (80), Small Services Without Red Tape (81), Office Connections (82), Master and Apprentices (83), Individually Owned Shops (87)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-129",
+    "number": 129,
+    "name": "Common Areas at the Heart",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Common-Areas-at-the-Heart-(129)",
+    "said_by": [
+     "apl-83"
+    ],
+    "text": [
+     "Keep workgroups small, and give every group a common area, a common meeting space, and a place where they can eat together - Common Areas at the Heart (129), Communal Eating (147), Small Work Groups (148), Small Meeting Rooms (151) ..."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-148",
+    "number": 148,
+    "name": "Small Work Groups",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Small-Work-Groups-(148)",
+    "said_by": [
+     "apl-83"
+    ],
+    "text": [
+     "Keep workgroups small, and give every group a common area, a common meeting space, and a place where they can eat together - Common Areas at the Heart (129), Communal Eating (147), Small Work Groups (148), Small Meeting Rooms (151) ..."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-151",
+    "number": 151,
+    "name": "Small Meeting Rooms",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Small-Meeting-Rooms-(151)",
+    "said_by": [
+     "apl-83",
+     "apl-151"
+    ],
+    "text": [
+     "Keep workgroups small, and give every group a common area, a common meeting space, and a place where they can eat together - Common Areas at the Heart (129), Communal Eating (147), Small Work Groups (148), Small Meeting Rooms (151) ...",
+     "within organizations and workplaces - University as a Marketplace (43), Local Town Hall (44), Master and Apprentices (83), Flexible Office Space (146), Small Work Groups (148), there will, inevitably, be meeting rooms, group rooms, classrooms, of one kind or another."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-152",
+    "number": 152,
+    "name": "Half-Private Office",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Half-Private-Office-(152)",
+    "said_by": [
+     "apl-83"
+    ],
+    "text": [
+     "Arrange the workspaces as Half-Private Office (152) or Workspace Enclosure (183)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-183",
+    "number": 183,
+    "name": "Workspace Enclosure",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Workspace-Enclosure-(183)",
+    "said_by": [
+     "apl-83"
+    ],
+    "text": [
+     "Arrange the workspaces as Half-Private Office (152) or Workspace Enclosure (183)."
+    ],
+    "places": [],
+    "both_here": []
+   }
+  ]
+ },
+ "terms": null,
+ "term_group": null,
+ "aliases_from_vocabulary": [],
+ "computed": {
+  "built": "2026-12-17T13:49:59",
+  "instance_hash": "80a2c87bf1d577a2",
+  "counts": {
+   "instances": 1,
+   "places": 1,
+   "climate_classes": 1,
+   "climates": [
+    "Dfb"
+   ],
+   "places_without_climate": 0,
+   "cost_stated_for_instance": 0,
+   "running_cost_stated": 0,
+   "place_build_cost_stated": 0,
+   "claims": 2,
+   "claims_with_kind": 2,
+   "instances_with_no_claim": 0,
+   "seen_and_said": 1,
+   "seen_only": 0,
+   "said_only": 0,
+   "not_current": 0,
+   "follows": 1,
+   "departs": 0
+  },
+  "places": [
+   {
+    "film": "efI77fzBgvg",
+    "title": "Greater World’s Earthship community",
+    "where": "New Mexico, United States",
+    "country": "United States",
+    "film_year": "2014",
+    "channel": "Kirsten Dirksen",
+    "derived": {
+     "climate": {
+      "koppen": "Dfb",
+      "name": "warm-summer humid continental"
+     },
+     "rain_mm": 371,
+     "zone": "6a",
+     "elevation_m": 2125,
+     "from": "Taos, Taos County, New Mexico, 87571, United States",
+     "note": "Derived from the location the film discloses, not stated by the film."
+    },
+    "figures": {
+     "unit cost": [
+      {
+       "id": "global-price",
+       "text": "Globals cost about $225 per square foot.",
+       "by": "Tom Duke",
+       "at": 951.319,
+       "about": null,
+       "scope": "place",
+       "kind": "fact",
+       "kind_group": "what",
+       "quantity": {
+        "value": 225,
+        "unit": "USD",
+        "of": "unit cost",
+        "per": "ft2",
+        "approx": true
+       },
+       "text_source": "automatic captions"
+      },
+      {
+       "id": "water-delivery-spending",
+       "text": "$200 for a water delivery; about once a year, when it gets really dry, we need a delivery",
+       "by": "Tom Duke",
+       "at": 1670.04,
+       "about": null,
+       "scope": "place",
+       "kind": "upkeep",
+       "kind_group": "living",
+       "quantity": {
+        "value": 200,
+        "unit": "USD",
+        "of": "unit cost",
+        "per": "delivery"
+       },
+       "text_source": "automatic captions"
+      },
+      {
+       "id": "k-113",
+       "text": "Globals cost about $225 per square foot, comparable to a normal house, but save money each year of occupancy.",
+       "by": "Tom Duke",
+       "at": 955.68,
+       "about": null,
+       "scope": "place",
+       "kind": "upkeep",
+       "kind_group": "living",
+       "doubt": "Speaker turns are unmarked; Tom is inferred to give the comparison and savings claim after the question about being cheaper.",
+       "quantity": {
+        "value": 225,
+        "unit": "USD",
+        "of": "unit cost",
+        "per": "ft2",
+        "approx": true
+       },
+       "text_source": "automatic captions"
+      }
+     ],
+     "running cost": [
+      {
+       "id": "propane-spending",
+       "text": "$100 for the propane for my cooking stove",
+       "by": "Tom Duke",
+       "at": 1667.12,
+       "about": null,
+       "scope": "place",
+       "kind": "upkeep",
+       "kind_group": "living",
+       "doubt": "The question is cut; the segment opens with \"$300\" and no period is spoken for the $100 or the total.",
+       "quantity": {
+        "value": 100,
+        "unit": "USD",
+        "of": "running cost"
+       },
+       "text_source": "automatic captions"
+      },
+      {
+       "id": "k-74",
+       "text": "Tom pays $300 a year in utilities.",
+       "by": "Tom Duke",
+       "at": 1656.32,
+       "about": null,
+       "scope": "place",
+       "kind": "upkeep",
+       "kind_group": "living",
+       "quantity": {
+        "value": 300,
+        "unit": "USD",
+        "of": "running cost",
+        "per": "year"
+       },
+       "text_source": "automatic captions"
+      },
+      {
+       "id": "k-75",
+       "text": "Annual utilities comprise $100 for cooking propane and $200 for a water delivery needed about once a year when conditions become very dry.",
+       "by": "Tom Duke",
+       "at": 1667.12,
+       "about": null,
+       "scope": "place",
+       "kind": "upkeep",
+       "kind_group": "living",
+       "quantity": {
+        "value": 100,
+        "unit": "USD",
+        "of": "running cost",
+        "per": "year"
+       },
+       "text_source": "automatic captions"
+      }
+     ],
+     "other": [
+      {
+       "id": "k-19",
+       "text": "The Global design grew out of 40 years of Mike Reynolds’s architectural research.",
+       "by": "Tom Duke",
+       "at": 531.16,
+       "about": null,
+       "scope": "place",
+       "kind": "skill",
+       "kind_group": "relied on",
+       "quantity": {
+        "value": 40,
+        "unit": "year",
+        "of": "other"
+       },
+       "text_source": "automatic captions"
+      },
+      {
+       "id": "k-84",
+       "text": "Twenty years earlier, people could put $1,000 down on land here and start building the same day.",
+       "by": "Tom Duke",
+       "at": 1801.48,
+       "about": null,
+       "scope": "place",
+       "kind": "land",
+       "kind_group": "relied on",
+       "quantity": {
+        "value": 1000,
+        "unit": "USD",
+        "of": "other"
+       },
+       "text_source": "automatic captions"
+      },
+      {
+       "id": "k-94",
+       "text": "Earlier houses sometimes fell to 65 degrees, against the expected year-round 70 degrees.",
+       "by": "Tom Duke",
+       "at": 1997.76,
+       "about": null,
+       "scope": "place",
+       "kind": "climate",
+       "kind_group": "living",
+       "doubt": "Fahrenheit is inferred; the speaker says degrees without naming the scale.",
+       "quantity": {
+        "value": 65,
+        "unit": "F",
+        "of": "other"
+       },
+       "text_source": "automatic captions"
+      },
+      {
+       "id": "k-110",
+       "text": "The community is 20 minutes outside Taos on the high desert mesa, yet its technology draws visitors from around the world.",
+       "by": "Tom Duke",
+       "at": 2389.92,
+       "about": null,
+       "scope": "place",
+       "kind": "household",
+       "kind_group": "living",
+       "quantity": {
+        "value": 20,
+        "unit": "minute",
+        "of": "other"
+       },
+       "text_source": "automatic captions"
+      }
+     ],
+     "rainfall": [
+      {
+       "id": "k-41",
+       "text": "Tom finds living on eight inches of annual rain difficult, though some manage it; he believes 12 inches would support any American.",
+       "by": "Tom Duke",
+       "at": 932.639,
+       "about": null,
+       "scope": "place",
+       "kind": "climate",
+       "kind_group": "living",
+       "doubt": "Tom earlier estimates annual rainfall at nine inches.",
+       "quantity": {
+        "value": 8,
+        "unit": "in",
+        "of": "rainfall",
+        "per": "year"
+       },
+       "text_source": "automatic captions"
+      }
+     ],
+     "count": [
+      {
+       "id": "k-44",
+       "text": "Tom came from Los Angeles when the community had only about 25 houses and initially felt he needed to be in survival mode.",
+       "by": "Tom Duke",
+       "at": 1031.6,
+       "about": null,
+       "scope": "place",
+       "kind": "household",
+       "kind_group": "living",
+       "quantity": {
+        "value": 25,
+        "unit": "home",
+        "of": "count",
+        "approx": true
+       },
+       "text_source": "automatic captions"
+      },
+      {
+       "id": "k-82",
+       "text": "On their land in another Earthship community, Tom is building with his two sons to teach them the construction techniques.",
+       "by": "Tom Duke",
+       "at": 1762.96,
+       "about": null,
+       "scope": "place",
+       "kind": "skill",
+       "kind_group": "relied on",
+       "quantity": {
+        "value": 2,
+        "unit": "person",
+        "of": "count"
+       },
+       "text_source": "automatic captions"
+      },
+      {
+       "id": "k-112",
+       "text": "When their first son was born, they built their two-bedroom dream house on the property.",
+       "by": "Kirsten Dirksen",
+       "at": null,
+       "about": null,
+       "scope": "place",
+       "kind": "household",
+       "kind_group": "living",
+       "quantity": {
+        "value": 2,
+        "unit": "room",
+        "of": "count"
+       }
+      }
+     ],
+     "age": [
+      {
+       "id": "k-111",
+       "text": "Sixteen years earlier, after over a decade playing professional volleyball, Tom bought land here with his wife and began building a storage-shed-sized Earthship.",
+       "by": "Kirsten Dirksen",
+       "at": null,
+       "about": null,
+       "scope": "place",
+       "kind": "land",
+       "kind_group": "relied on",
+       "quantity": {
+        "value": 16,
+        "unit": "year",
+        "of": "age"
+       }
+      }
+     ]
+    },
+    "claims_total": 172,
+    "claims_with_kind": 172,
+    "link": "?property=efI77fzBgvg"
+   }
+  ],
+  "instances": [
+   {
+    "id": "efI77fzBgvg/earthship-academy",
+    "film": "efI77fzBgvg",
+    "feature": "earthship-academy",
+    "title": "Academy construction training",
+    "place_title": "Experimental construction grounds",
+    "part_of": null,
+    "phase": "current",
+    "category": "Community",
+    "terms": [],
+    "evidence_status": "visual_and_spoken",
+    "seen_or_said": "seen and said",
+    "description": "The Earthship Academy teaches construction techniques through work such as making bottle bricks and building the student housing complex. Tom Duke hopes students will take those skills abroad and start similar projects; Wolf says he learned to build an Earthship, hopes to build one himself, possibly in Utah, and plans to help another Academy student build in Taos. That project has land and funding but is still seeking permission, and Tom’s advice is to enlist county officials’ interest in progressive building rather than approach them confrontationally.",
+    "unknown": "Curriculum, qualifications, attendance totals and outcomes are not documented.",
+    "thumbnail": "review/efI77fzBgvg/sample-0014.jpg",
+    "moments": {
+     "frames": [
+      96.0,
+      160.26,
+      2321.67
+     ],
+     "spoken": [
+      [
+       80,
+       92
+      ],
+      [
+       123,
+       128
+      ],
+      [
+       2318.72,
+       2334.48
+      ],
+      [
+       2405.19,
+       2416
+      ]
+     ]
+    },
+    "claims": [
+     {
+      "id": "k-01",
+      "text": "The Academy teaches students how to build Earthships and use its construction techniques.",
+      "by": "Tom Duke",
+      "at": 80,
+      "about": "earthship-academy",
+      "scope": "feature",
+      "kind": "skill",
+      "kind_group": "relied on",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "academy-intent",
+      "text": "The Academy hopes graduates spread Earthship building internationally.",
+      "by": "Tom Duke",
+      "at": 2405.2,
+      "about": "earthship-academy",
+      "scope": "feature",
+      "kind": "reason",
+      "kind_group": "why",
+      "text_source": "automatic captions"
+     }
+    ],
+    "figures": [],
+    "kinded": {
+     "relied on": [
+      "k-01"
+     ],
+     "why": [
+      "academy-intent"
+     ]
+    },
+    "parts_counted": [],
+    "assignment": {
+     "fit": "strong",
+     "stance": "follows",
+     "basis": [
+      {
+       "at": 2316,
+       "end": 2334,
+       "words": "this huge banana tree out there this is Wolf he's one of our students you learn how to build a n Ship yes I did I plan to build one very soon really where uh possibly in Utah but I know another Academy student who's going to come back here to tals to build a Nur ship for his girlfriend's father and I'll help him with that but getting"
+      }
+     ],
+     "why": "Students learn to build by building on site; one says he learned and will build his own.",
+     "source": "gold-mapping"
+    }
+   }
+  ]
+ },
+ "checks": []
+}

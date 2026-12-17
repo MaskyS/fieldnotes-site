@@ -1,0 +1,864 @@
+{
+ "note": "Compiled by scripts/build_ideas.py: which ideas exist and which features (film/feature) are instances of each, for the feature page.",
+ "ideas": [
+  {
+   "id": "thermal-mass",
+   "kind": "term",
+   "title": "Thermal mass",
+   "pattern": null,
+   "places": 5,
+   "instances": 8,
+   "members": [
+    "swrez2ZA0cc/masonry-mass",
+    "swrez2ZA0cc/dark-floor",
+    "aucsiGWbEyU/thermal-mass",
+    "QHpo46tawBs/beth-scored-concrete",
+    "QHpo46tawBs/beth-adobe-mass",
+    "efI77fzBgvg/global-mass-wall",
+    "efI77fzBgvg/duke-adobe-tires",
+    "VBspR2p0YYM/heat-storage-tank"
+   ]
+  },
+  {
+   "id": "constructed-wetland",
+   "kind": "term",
+   "title": "Constructed wetland",
+   "pattern": null,
+   "places": 3,
+   "instances": 8,
+   "members": [
+    "QHpo46tawBs/wetland-beds",
+    "QHpo46tawBs/wetland-rehabilitation",
+    "QHpo46tawBs/wetland-restoration-plan",
+    "QHpo46tawBs/wetland-seasonal-archive",
+    "efI77fzBgvg/duke-wastewater-cell",
+    "30ghnDOFbNQ/wastewater-system",
+    "30ghnDOFbNQ/planted-filter",
+    "30ghnDOFbNQ/treatment-pond"
+   ]
+  },
+  {
+   "id": "apl-128",
+   "kind": "pattern",
+   "title": "Indoor Sunlight",
+   "pattern": {
+    "number": 128,
+    "name": "Indoor Sunlight"
+   },
+   "places": 5,
+   "instances": 6,
+   "members": [
+    "swrez2ZA0cc/earth-home",
+    "swrez2ZA0cc/south-glazing",
+    "aucsiGWbEyU/solar-shading",
+    "QHpo46tawBs/beth-passive-solar",
+    "efI77fzBgvg/duke-solar-glazing",
+    "koKg8Hgz-mE/daylight"
+   ],
+   "departs": []
+  },
+  {
+   "id": "apl-163",
+   "kind": "pattern",
+   "title": "Outdoor Room",
+   "pattern": {
+    "number": 163,
+    "name": "Outdoor Room"
+   },
+   "places": 5,
+   "instances": 5,
+   "members": [
+    "LZ6u1AXCefQ/screened-porch",
+    "QHpo46tawBs/porch-lattice",
+    "hiSjH9bk6bI/outdoor-living",
+    "RNbPNnAx9xE/outdoor-entertaining",
+    "OQbOrk0_3x4/outdoor-cooking"
+   ],
+   "departs": []
+  },
+  {
+   "id": "apl-112",
+   "kind": "pattern",
+   "title": "Entrance Transition",
+   "pattern": {
+    "number": 112,
+    "name": "Entrance Transition"
+   },
+   "places": 4,
+   "instances": 5,
+   "members": [
+    "QHpo46tawBs/beth-deep-porch",
+    "hiSjH9bk6bI/gangway",
+    "4fEeh-8OFT8/gatehouse-building",
+    "4fEeh-8OFT8/courtyard-planting",
+    "RNbPNnAx9xE/pivot-entry"
+   ],
+   "departs": []
+  },
+  {
+   "id": "apl-181",
+   "kind": "pattern",
+   "title": "The Fire",
+   "pattern": {
+    "number": 181,
+    "name": "The Fire"
+   },
+   "places": 4,
+   "instances": 4,
+   "members": [
+    "LZ6u1AXCefQ/small-woodstove",
+    "aucsiGWbEyU/wood-cookstove",
+    "30ghnDOFbNQ/fireplace",
+    "RNbPNnAx9xE/wood-stove"
+   ],
+   "departs": []
+  },
+  {
+   "id": "apl-139",
+   "kind": "pattern",
+   "title": "Farmhouse Kitchen",
+   "pattern": {
+    "number": 139,
+    "name": "Farmhouse Kitchen"
+   },
+   "places": 4,
+   "instances": 4,
+   "members": [
+    "QHpo46tawBs/founders-open-living",
+    "hiSjH9bk6bI/kitchen-hospitality",
+    "4fEeh-8OFT8/living-kitchen",
+    "P1HCZA-BW9I/kitchen"
+   ],
+   "departs": [
+    "P1HCZA-BW9I/kitchen"
+   ]
+  },
+  {
+   "id": "apl-79",
+   "kind": "pattern",
+   "title": "Your Own Home",
+   "pattern": {
+    "number": 79,
+    "name": "Your Own Home"
+   },
+   "places": 3,
+   "instances": 3,
+   "members": [
+    "LZ6u1AXCefQ/main-house",
+    "QHpo46tawBs/individual-home-ownership",
+    "2twuMtzLv10/shed-house"
+   ],
+   "departs": []
+  },
+  {
+   "id": "apl-175",
+   "kind": "pattern",
+   "title": "Greenhouse",
+   "pattern": {
+    "number": 175,
+    "name": "Greenhouse"
+   },
+   "places": 3,
+   "instances": 6,
+   "members": [
+    "aucsiGWbEyU/sunken-greenhouse",
+    "efI77fzBgvg/simple-greenhouse-zone",
+    "efI77fzBgvg/global-greenhouse-partition",
+    "efI77fzBgvg/food-inner-planting",
+    "30ghnDOFbNQ/greenhouse",
+    "30ghnDOFbNQ/greenhouse-crops"
+   ],
+   "departs": []
+  },
+  {
+   "id": "apl-194",
+   "kind": "pattern",
+   "title": "Interior Windows",
+   "pattern": {
+    "number": 194,
+    "name": "Interior Windows"
+   },
+   "places": 3,
+   "instances": 3,
+   "members": [
+    "2twuMtzLv10/borrowed-light",
+    "koKg8Hgz-mE/shower-glazing",
+    "hiSjH9bk6bI/glass-floor"
+   ],
+   "departs": []
+  },
+  {
+   "id": "apl-170",
+   "kind": "pattern",
+   "title": "Fruit Trees",
+   "pattern": {
+    "number": 170,
+    "name": "Fruit Trees"
+   },
+   "places": 2,
+   "instances": 6,
+   "members": [
+    "QHpo46tawBs/shared-figs",
+    "QHpo46tawBs/shared-mulberries",
+    "QHpo46tawBs/shared-pomegranate",
+    "OQbOrk0_3x4/food-forest",
+    "OQbOrk0_3x4/citrus",
+    "OQbOrk0_3x4/cherry-apple"
+   ],
+   "departs": []
+  },
+  {
+   "id": "apl-177",
+   "kind": "pattern",
+   "title": "Vegetable Garden",
+   "pattern": {
+    "number": 177,
+    "name": "Vegetable Garden"
+   },
+   "places": 2,
+   "instances": 2,
+   "members": [
+    "swrez2ZA0cc/garden-terraces",
+    "aucsiGWbEyU/garden-orchard"
+   ],
+   "departs": []
+  },
+  {
+   "id": "apl-141",
+   "kind": "pattern",
+   "title": "A Room of One's Own",
+   "pattern": {
+    "number": 141,
+    "name": "A Room of One's Own"
+   },
+   "places": 2,
+   "instances": 2,
+   "members": [
+    "4fEeh-8OFT8/study-library",
+    "P1HCZA-BW9I/family-brief"
+   ],
+   "departs": []
+  },
+  {
+   "id": "apl-192",
+   "kind": "pattern",
+   "title": "Windows Overlooking Life",
+   "pattern": {
+    "number": 192,
+    "name": "Windows Overlooking Life"
+   },
+   "places": 2,
+   "instances": 2,
+   "members": [
+    "QHpo46tawBs/beth-kitchen-windows",
+    "h5L6TZdy_y0/galley"
+   ],
+   "departs": []
+  },
+  {
+   "id": "apl-236",
+   "kind": "pattern",
+   "title": "Windows Which Open Wide",
+   "pattern": {
+    "number": 236,
+    "name": "Windows Which Open Wide"
+   },
+   "places": 2,
+   "instances": 2,
+   "members": [
+    "2twuMtzLv10/tilt-turn-window",
+    "OQbOrk0_3x4/forest-windows"
+   ],
+   "departs": []
+  },
+  {
+   "id": "apl-202",
+   "kind": "pattern",
+   "title": "Built-in Seats",
+   "pattern": {
+    "number": 202,
+    "name": "Built-in Seats"
+   },
+   "places": 2,
+   "instances": 2,
+   "members": [
+    "aucsiGWbEyU/tatami-platform",
+    "2twuMtzLv10/dinette"
+   ],
+   "departs": []
+  },
+  {
+   "id": "apl-184",
+   "kind": "pattern",
+   "title": "Cooking Layout",
+   "pattern": {
+    "number": 184,
+    "name": "Cooking Layout"
+   },
+   "places": 3,
+   "instances": 3,
+   "members": [
+    "LZ6u1AXCefQ/cabin-kitchen",
+    "koKg8Hgz-mE/chef-kitchen",
+    "OQbOrk0_3x4/indoor-kitchen"
+   ],
+   "departs": [
+    "LZ6u1AXCefQ/cabin-kitchen",
+    "OQbOrk0_3x4/indoor-kitchen"
+   ]
+  },
+  {
+   "id": "apl-134",
+   "kind": "pattern",
+   "title": "Zen View",
+   "pattern": {
+    "number": 134,
+    "name": "Zen View"
+   },
+   "places": 2,
+   "instances": 2,
+   "members": [
+    "hiSjH9bk6bI/upper-glazing",
+    "P1HCZA-BW9I/views"
+   ],
+   "departs": [
+    "hiSjH9bk6bI/upper-glazing"
+   ]
+  },
+  {
+   "id": "apl-138",
+   "kind": "pattern",
+   "title": "Sleeping to the East",
+   "pattern": {
+    "number": 138,
+    "name": "Sleeping to the East"
+   },
+   "places": 2,
+   "instances": 2,
+   "members": [
+    "2twuMtzLv10/skylight",
+    "koKg8Hgz-mE/bedroom"
+   ],
+   "departs": [
+    "2twuMtzLv10/skylight",
+    "koKg8Hgz-mE/bedroom"
+   ]
+  },
+  {
+   "id": "apl-37",
+   "kind": "pattern",
+   "title": "House Cluster",
+   "pattern": {
+    "number": 37,
+    "name": "House Cluster"
+   },
+   "places": 1,
+   "instances": 1,
+   "members": [
+    "QHpo46tawBs/clustered-households"
+   ],
+   "departs": []
+  },
+  {
+   "id": "apl-52",
+   "kind": "pattern",
+   "title": "Network of Paths and Cars",
+   "pattern": {
+    "number": 52,
+    "name": "Network of Paths and Cars"
+   },
+   "places": 1,
+   "instances": 1,
+   "members": [
+    "QHpo46tawBs/pedestrian-paths"
+   ],
+   "departs": []
+  },
+  {
+   "id": "apl-67",
+   "kind": "pattern",
+   "title": "Common Land",
+   "pattern": {
+    "number": 67,
+    "name": "Common Land"
+   },
+   "places": 1,
+   "instances": 1,
+   "members": [
+    "QHpo46tawBs/common-lawn"
+   ],
+   "departs": []
+  },
+  {
+   "id": "apl-68",
+   "kind": "pattern",
+   "title": "Connected Play",
+   "pattern": {
+    "number": 68,
+    "name": "Connected Play"
+   },
+   "places": 1,
+   "instances": 1,
+   "members": [
+    "QHpo46tawBs/pedestrian-paths"
+   ],
+   "departs": []
+  },
+  {
+   "id": "apl-69",
+   "kind": "pattern",
+   "title": "Public Outdoor Room",
+   "pattern": {
+    "number": 69,
+    "name": "Public Outdoor Room"
+   },
+   "places": 1,
+   "instances": 1,
+   "members": [
+    "QHpo46tawBs/porch-pubs"
+   ],
+   "departs": []
+  },
+  {
+   "id": "apl-76",
+   "kind": "pattern",
+   "title": "House for a Small Family",
+   "pattern": {
+    "number": 76,
+    "name": "House for a Small Family"
+   },
+   "places": 1,
+   "instances": 1,
+   "members": [
+    "QHpo46tawBs/beth-compact-home"
+   ],
+   "departs": []
+  },
+  {
+   "id": "apl-78",
+   "kind": "pattern",
+   "title": "House for One Person",
+   "pattern": {
+    "number": 78,
+    "name": "House for One Person"
+   },
+   "places": 1,
+   "instances": 1,
+   "members": [
+    "2twuMtzLv10/shed-house"
+   ],
+   "departs": []
+  },
+  {
+   "id": "apl-83",
+   "kind": "pattern",
+   "title": "Master and Apprentices",
+   "pattern": {
+    "number": 83,
+    "name": "Master and Apprentices"
+   },
+   "places": 1,
+   "instances": 1,
+   "members": [
+    "efI77fzBgvg/earthship-academy"
+   ],
+   "departs": []
+  },
+  {
+   "id": "apl-104",
+   "kind": "pattern",
+   "title": "Site Repair",
+   "pattern": {
+    "number": 104,
+    "name": "Site Repair"
+   },
+   "places": 1,
+   "instances": 1,
+   "members": [
+    "efI77fzBgvg/gravel-pit-reclamation"
+   ],
+   "departs": []
+  },
+  {
+   "id": "apl-118",
+   "kind": "pattern",
+   "title": "Roof Garden",
+   "pattern": {
+    "number": 118,
+    "name": "Roof Garden"
+   },
+   "places": 1,
+   "instances": 1,
+   "members": [
+    "30ghnDOFbNQ/roof-terrace"
+   ],
+   "departs": []
+  },
+  {
+   "id": "apl-127",
+   "kind": "pattern",
+   "title": "Intimacy Gradient",
+   "pattern": {
+    "number": 127,
+    "name": "Intimacy Gradient"
+   },
+   "places": 1,
+   "instances": 1,
+   "members": [
+    "RNbPNnAx9xE/main-living-dining"
+   ],
+   "departs": []
+  },
+  {
+   "id": "apl-133",
+   "kind": "pattern",
+   "title": "Staircase as a Stage",
+   "pattern": {
+    "number": 133,
+    "name": "Staircase as a Stage"
+   },
+   "places": 1,
+   "instances": 1,
+   "members": [
+    "koKg8Hgz-mE/circulation"
+   ],
+   "departs": []
+  },
+  {
+   "id": "apl-135",
+   "kind": "pattern",
+   "title": "Tapestry of Light and Dark",
+   "pattern": {
+    "number": 135,
+    "name": "Tapestry of Light and Dark"
+   },
+   "places": 1,
+   "instances": 1,
+   "members": [
+    "koKg8Hgz-mE/floor-setback"
+   ],
+   "departs": []
+  },
+  {
+   "id": "apl-140",
+   "kind": "pattern",
+   "title": "Private Terrace on the Street",
+   "pattern": {
+    "number": 140,
+    "name": "Private Terrace on the Street"
+   },
+   "places": 1,
+   "instances": 1,
+   "members": [
+    "QHpo46tawBs/facing-porches"
+   ],
+   "departs": []
+  },
+  {
+   "id": "apl-143",
+   "kind": "pattern",
+   "title": "Bed Cluster",
+   "pattern": {
+    "number": 143,
+    "name": "Bed Cluster"
+   },
+   "places": 1,
+   "instances": 1,
+   "members": [
+    "LZ6u1AXCefQ/grandchildren-room"
+   ],
+   "departs": []
+  },
+  {
+   "id": "apl-144",
+   "kind": "pattern",
+   "title": "Bathing Room",
+   "pattern": {
+    "number": 144,
+    "name": "Bathing Room"
+   },
+   "places": 1,
+   "instances": 1,
+   "members": [
+    "4fEeh-8OFT8/bathroom-suite"
+   ],
+   "departs": []
+  },
+  {
+   "id": "apl-145",
+   "kind": "pattern",
+   "title": "Bulk Storage",
+   "pattern": {
+    "number": 145,
+    "name": "Bulk Storage"
+   },
+   "places": 1,
+   "instances": 1,
+   "members": [
+    "aucsiGWbEyU/shed-pantry"
+   ],
+   "departs": []
+  },
+  {
+   "id": "apl-147",
+   "kind": "pattern",
+   "title": "Communal Eating",
+   "pattern": {
+    "number": 147,
+    "name": "Communal Eating"
+   },
+   "places": 1,
+   "instances": 1,
+   "members": [
+    "QHpo46tawBs/common-house-kitchen"
+   ],
+   "departs": []
+  },
+  {
+   "id": "apl-153",
+   "kind": "pattern",
+   "title": "Rooms to Rent",
+   "pattern": {
+    "number": 153,
+    "name": "Rooms to Rent"
+   },
+   "places": 1,
+   "instances": 1,
+   "members": [
+    "hiSjH9bk6bI/independent-studio"
+   ],
+   "departs": []
+  },
+  {
+   "id": "apl-157",
+   "kind": "pattern",
+   "title": "Home Workshop",
+   "pattern": {
+    "number": 157,
+    "name": "Home Workshop"
+   },
+   "places": 1,
+   "instances": 1,
+   "members": [
+    "4fEeh-8OFT8/artist-practice"
+   ],
+   "departs": []
+  },
+  {
+   "id": "apl-159",
+   "kind": "pattern",
+   "title": "Light on Two Sides of Every Room",
+   "pattern": {
+    "number": 159,
+    "name": "Light on Two Sides of Every Room"
+   },
+   "places": 1,
+   "instances": 1,
+   "members": [
+    "koKg8Hgz-mE/daylight"
+   ],
+   "departs": [
+    "koKg8Hgz-mE/daylight"
+   ]
+  },
+  {
+   "id": "apl-167",
+   "kind": "pattern",
+   "title": "Six-Foot Balcony",
+   "pattern": {
+    "number": 167,
+    "name": "Six-Foot Balcony"
+   },
+   "places": 1,
+   "instances": 1,
+   "members": [
+    "30ghnDOFbNQ/sheltered-balcony"
+   ],
+   "departs": []
+  },
+  {
+   "id": "apl-168",
+   "kind": "pattern",
+   "title": "Connection to the Earth",
+   "pattern": {
+    "number": 168,
+    "name": "Connection to the Earth"
+   },
+   "places": 1,
+   "instances": 2,
+   "members": [
+    "4fEeh-8OFT8/bathroom-suite",
+    "4fEeh-8OFT8/low-bedroom"
+   ],
+   "departs": []
+  },
+  {
+   "id": "apl-171",
+   "kind": "pattern",
+   "title": "Tree Places",
+   "pattern": {
+    "number": 171,
+    "name": "Tree Places"
+   },
+   "places": 1,
+   "instances": 2,
+   "members": [
+    "QHpo46tawBs/mesquite-shade",
+    "QHpo46tawBs/retained-saguaro"
+   ],
+   "departs": []
+  },
+  {
+   "id": "apl-173",
+   "kind": "pattern",
+   "title": "Garden Wall",
+   "pattern": {
+    "number": 173,
+    "name": "Garden Wall"
+   },
+   "places": 1,
+   "instances": 1,
+   "members": [
+    "QHpo46tawBs/ocotillo-fence"
+   ],
+   "departs": []
+  },
+  {
+   "id": "apl-178",
+   "kind": "pattern",
+   "title": "Compost",
+   "pattern": {
+    "number": 178,
+    "name": "Compost"
+   },
+   "places": 1,
+   "instances": 1,
+   "members": [
+    "30ghnDOFbNQ/composting"
+   ],
+   "departs": []
+  },
+  {
+   "id": "apl-180",
+   "kind": "pattern",
+   "title": "Window Place",
+   "pattern": {
+    "number": 180,
+    "name": "Window Place"
+   },
+   "places": 1,
+   "instances": 1,
+   "members": [
+    "koKg8Hgz-mE/living-landing"
+   ],
+   "departs": []
+  },
+  {
+   "id": "apl-188",
+   "kind": "pattern",
+   "title": "Bed Alcove",
+   "pattern": {
+    "number": 188,
+    "name": "Bed Alcove"
+   },
+   "places": 1,
+   "instances": 1,
+   "members": [
+    "hiSjH9bk6bI/studio-sleeping"
+   ],
+   "departs": []
+  },
+  {
+   "id": "apl-189",
+   "kind": "pattern",
+   "title": "Dressing Rooms",
+   "pattern": {
+    "number": 189,
+    "name": "Dressing Rooms"
+   },
+   "places": 1,
+   "instances": 1,
+   "members": [
+    "hiSjH9bk6bI/dressing-storage"
+   ],
+   "departs": []
+  },
+  {
+   "id": "apl-190",
+   "kind": "pattern",
+   "title": "Ceiling Height Variety",
+   "pattern": {
+    "number": 190,
+    "name": "Ceiling Height Variety"
+   },
+   "places": 1,
+   "instances": 1,
+   "members": [
+    "RNbPNnAx9xE/batten-corridor"
+   ],
+   "departs": []
+  },
+  {
+   "id": "apl-191",
+   "kind": "pattern",
+   "title": "The Shape of Indoor Space",
+   "pattern": {
+    "number": 191,
+    "name": "The Shape of Indoor Space"
+   },
+   "places": 1,
+   "instances": 1,
+   "members": [
+    "OQbOrk0_3x4/polygonal-house"
+   ],
+   "departs": [
+    "OQbOrk0_3x4/polygonal-house"
+   ]
+  },
+  {
+   "id": "apl-193",
+   "kind": "pattern",
+   "title": "Half-Open Wall",
+   "pattern": {
+    "number": 193,
+    "name": "Half-Open Wall"
+   },
+   "places": 1,
+   "instances": 1,
+   "members": [
+    "OQbOrk0_3x4/art-partition"
+   ],
+   "departs": []
+  },
+  {
+   "id": "apl-199",
+   "kind": "pattern",
+   "title": "Sunny Counter",
+   "pattern": {
+    "number": 199,
+    "name": "Sunny Counter"
+   },
+   "places": 1,
+   "instances": 1,
+   "members": [
+    "koKg8Hgz-mE/chef-kitchen"
+   ],
+   "departs": []
+  },
+  {
+   "id": "apl-242",
+   "kind": "pattern",
+   "title": "Front Door Bench",
+   "pattern": {
+    "number": 242,
+    "name": "Front Door Bench"
+   },
+   "places": 1,
+   "instances": 1,
+   "members": [
+    "QHpo46tawBs/beth-deep-porch"
+   ],
+   "departs": []
+  }
+ ]
+}

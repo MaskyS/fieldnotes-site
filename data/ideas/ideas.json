@@ -1,0 +1,91 @@
+{
+ "note": "TRIAL (reader review 4 Oct 2026, suggestions 13 to 15): ideas that span places. An idea is a term from data/terms.json (a material, method or system) or a pattern from data/patterns.json (Christopher Alexander's A Pattern Language). A term idea's instances are every feature carrying one of its `terms`. A pattern idea names only its pattern id; its title, the book's text and its neighbours come from data/patterns.json, and its instances are the features that assert it with a strong fit: feature `patterns` in the catalogues, and the hand assignments in data/pattern-members.json until those exist. Pattern pages are the 14 non-generic patterns that two or more places follow strongly (plan of 6 Oct 2026); generic patterns never get one. scripts/build_ideas.py compiles each idea to data/ideas/<id>.json; agent-written text sits in data/ideas/written/<id>.json and is checked by scripts/check_ideas.py.",
+ "ideas": [
+  {
+   "id": "thermal-mass",
+   "kind": "term",
+   "title": "Thermal mass",
+   "terms": [
+    "thermal mass"
+   ]
+  },
+  {
+   "id": "constructed-wetland",
+   "kind": "term",
+   "title": "Constructed wetland",
+   "terms": [
+    "constructed wetland"
+   ]
+  },
+  {
+   "id": "apl-128",
+   "kind": "pattern",
+   "pattern": "apl-128"
+  },
+  {
+   "id": "apl-163",
+   "kind": "pattern",
+   "pattern": "apl-163"
+  },
+  {
+   "id": "apl-112",
+   "kind": "pattern",
+   "pattern": "apl-112"
+  },
+  {
+   "id": "apl-181",
+   "kind": "pattern",
+   "pattern": "apl-181"
+  },
+  {
+   "id": "apl-139",
+   "kind": "pattern",
+   "pattern": "apl-139"
+  },
+  {
+   "id": "apl-79",
+   "kind": "pattern",
+   "pattern": "apl-79"
+  },
+  {
+   "id": "apl-175",
+   "kind": "pattern",
+   "pattern": "apl-175"
+  },
+  {
+   "id": "apl-194",
+   "kind": "pattern",
+   "pattern": "apl-194"
+  },
+  {
+   "id": "apl-170",
+   "kind": "pattern",
+   "pattern": "apl-170"
+  },
+  {
+   "id": "apl-177",
+   "kind": "pattern",
+   "pattern": "apl-177"
+  },
+  {
+   "id": "apl-141",
+   "kind": "pattern",
+   "pattern": "apl-141"
+  },
+  {
+   "id": "apl-192",
+   "kind": "pattern",
+   "pattern": "apl-192"
+  },
+  {
+   "id": "apl-236",
+   "kind": "pattern",
+   "pattern": "apl-236"
+  },
+  {
+   "id": "apl-202",
+   "kind": "pattern",
+   "pattern": "apl-202"
+  }
+ ]
+}

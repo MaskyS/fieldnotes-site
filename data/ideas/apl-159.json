@@ -1,0 +1,875 @@
+{
+ "id": "apl-159",
+ "kind": "pattern",
+ "title": "Light on Two Sides of Every Room",
+ "pattern": {
+  "id": "apl-159",
+  "number": 159,
+  "name": "Light on Two Sides of Every Room",
+  "band": "buildings",
+  "section": "Liminal Space",
+  "confidence": "high",
+  "page": 746,
+  "problem": "When they have a choice, people will always gravitate to those rooms which have light on two sides, and leave the rooms which are lit only from one side unused and empty.",
+  "solution": "Locate each room so that it has outdoor space outside it on at least two sides, and then place windows in these outdoor walls so that natural light falls into every room from more than one direction.",
+  "url": "https://patternlanguage.cc/Patterns/Light-on-Two-Sides-of-Every-Room-(159)",
+  "attribution": "Christopher Alexander, Sara Ishikawa, Murray Silverstein et al., A Pattern Language: Towns, Buildings, Construction (Oxford University Press, 1977); text via patternlanguage.cc, under its LICENSE",
+  "licence": "non-commercial, attribution",
+  "gloss": null,
+  "cite": "Christopher Alexander, Sara Ishikawa, Murray Silverstein et al., A Pattern Language: Towns, Buildings, Construction (Oxford University Press, 1977)",
+  "via": "https://patternlanguage.cc",
+  "licence_url": "https://patternlanguage.cc/LICENSE",
+  "orientation": false
+ },
+ "neighbours": {
+  "above": [
+   {
+    "id": "apl-139",
+    "number": 139,
+    "name": "Farmhouse Kitchen",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Farmhouse-Kitchen-(139)",
+    "said_by": [
+     "apl-139"
+    ],
+    "text": [
+     "Give the kitchen Light on Two Sides of Every Room (159)."
+    ],
+    "places": [
+     {
+      "film": "QHpo46tawBs",
+      "title": "Milagro Cohousing, Tucson",
+      "features": [
+       "founders-open-living"
+      ]
+     },
+     {
+      "film": "hiSjH9bk6bI",
+      "title": "Sara and Jérémie’s Panjab houseboat",
+      "features": [
+       "kitchen-hospitality"
+      ]
+     },
+     {
+      "film": "4fEeh-8OFT8",
+      "title": "An artist couple’s narrow Tokyo home",
+      "features": [
+       "living-kitchen"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-141",
+    "number": 141,
+    "name": "A Room of One's Own",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/A-Room-of-One's-Own-(141)",
+    "said_by": [
+     "apl-141"
+    ],
+    "text": [
+     "And for the detailed shape of the room, see Light on Two Sides of Every Room (159) and The Shape of Indoor Space (191) ..."
+    ],
+    "places": [
+     {
+      "film": "4fEeh-8OFT8",
+      "title": "An artist couple’s narrow Tokyo home",
+      "features": [
+       "study-library"
+      ]
+     },
+     {
+      "film": "P1HCZA-BW9I",
+      "title": "A family’s Eaglemont brick home",
+      "features": [
+       "family-brief"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-143",
+    "number": 143,
+    "name": "Bed Cluster",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Bed-Cluster-(143)",
+    "said_by": [
+     "apl-143"
+    ],
+    "text": [
+     "Give the entire space Light on Two Sides of Every Room (159)."
+    ],
+    "places": [
+     {
+      "film": "LZ6u1AXCefQ",
+      "title": "Jason & Sunni’s cordwood home",
+      "features": [
+       "grandchildren-room"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-144",
+    "number": 144,
+    "name": "Bathing Room",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Bathing-Room-(144)",
+    "said_by": [
+     "apl-144"
+    ],
+    "text": [
+     "Above all, make sure that there is light, plenty of light - Light on Two Sides of Every Room (159) and Filtered Light (238);"
+    ],
+    "places": [
+     {
+      "film": "4fEeh-8OFT8",
+      "title": "An artist couple’s narrow Tokyo home",
+      "features": [
+       "bathroom-suite"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-153",
+    "number": 153,
+    "name": "Rooms to Rent",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Rooms-to-Rent-(153)",
+    "said_by": [
+     "apl-153"
+    ],
+    "text": [
+     "And give the rooms themselves Light on Two Sides of Every Room (159) and The Shape of Indoor Space (191) ..."
+    ],
+    "places": [
+     {
+      "film": "hiSjH9bk6bI",
+      "title": "Sara and Jérémie’s Panjab houseboat",
+      "features": [
+       "independent-studio"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-157",
+    "number": 157,
+    "name": "Home Workshop",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Home-Workshop-(157)",
+    "said_by": [
+     "apl-157"
+    ],
+    "text": [
+     "Give the workshop a corner where it is especially nice to work - Light on Two Sides of Every Room (159), Workspace Enclosure (183);"
+    ],
+    "places": [
+     {
+      "film": "4fEeh-8OFT8",
+      "title": "An artist couple’s narrow Tokyo home",
+      "features": [
+       "artist-practice"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-189",
+    "number": 189,
+    "name": "Dressing Rooms",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Dressing-Rooms-(189)",
+    "said_by": [
+     "apl-189"
+    ],
+    "text": [
+     "Place each dressing room so that it gets plenty of natural Light on Two Sides of Every Room (159)."
+    ],
+    "places": [
+     {
+      "film": "hiSjH9bk6bI",
+      "title": "Sara and Jérémie’s Panjab houseboat",
+      "features": [
+       "dressing-storage"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-106",
+    "number": 106,
+    "name": "Positive Outdoor Space",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Positive-Outdoor-Space-(106)",
+    "said_by": [
+     "apl-159"
+    ],
+    "text": [
+     "The edge has got its rough position already from the overall form of the building - Wings of Light (107), Positive Outdoor Space (106), Long Thin House (109), Cascade of Roofs (116)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-107",
+    "number": 107,
+    "name": "Wings of Light",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Wings-of-Light-(107)",
+    "said_by": [
+     "apl-107",
+     "apl-159"
+    ],
+    "text": [
+     "When you get further down and start defining individual rooms, make use of the daylight which the wings provide by giving each room Light on Two Sides of Every Room (159).",
+     "The edge has got its rough position already from the overall form of the building - Wings of Light (107), Positive Outdoor Space (106), Long Thin House (109), Cascade of Roofs (116)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-109",
+    "number": 109,
+    "name": "Long Thin House",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Long-Thin-House-(109)",
+    "said_by": [
+     "apl-159"
+    ],
+    "text": [
+     "The edge has got its rough position already from the overall form of the building - Wings of Light (107), Positive Outdoor Space (106), Long Thin House (109), Cascade of Roofs (116)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-116",
+    "number": 116,
+    "name": "Cascade of Roofs",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Cascade-of-Roofs-(116)",
+    "said_by": [
+     "apl-159"
+    ],
+    "text": [
+     "The edge has got its rough position already from the overall form of the building - Wings of Light (107), Positive Outdoor Space (106), Long Thin House (109), Cascade of Roofs (116)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-129",
+    "number": 129,
+    "name": "Common Areas at the Heart",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Common-Areas-at-the-Heart-(129)",
+    "said_by": [
+     "apl-129"
+    ],
+    "text": [
+     "For the shape of the common area in fine detail, see Light on Two Sides of Every Room (159) and The Shape of Indoor Space (191)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-130",
+    "number": 130,
+    "name": "Entrance Room",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Entrance-Room-(130)",
+    "said_by": [
+     "apl-130"
+    ],
+    "text": [
+     "As for the indoor part of the entrance room, above all, make sure that it is filled with light from two or even three sides, so that the first impression of the building is of light - Tapestry of Light and Dark (135), Light on Two Sides of Every Room (159)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-131",
+    "number": 131,
+    "name": "The Flow Through Rooms",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/The-Flow-Through-Rooms-(131)",
+    "said_by": [
+     "apl-131"
+    ],
+    "text": [
+     "Always make sure that these rooms for movement have plenty of light in them and perhaps a view - Zen View (134), Tapestry of Light and Dark (135), and Light on Two Sides of Every Room (159)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-132",
+    "number": 132,
+    "name": "Short Passages",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Short-Passages-(132)",
+    "said_by": [
+     "apl-132"
+    ],
+    "text": [
+     "Put in windows, bookshelves, and furnishings to make them as much like actual rooms as possible, with alcoves, seats along the edge - Light on Two Sides of Every Room (159), Alcoves (179), Window Place (180), Thick Walls (197), Closets Between Rooms (198);"
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-136",
+    "number": 136,
+    "name": "Couple's Realm",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Couple's-Realm-(136)",
+    "said_by": [
+     "apl-136"
+    ],
+    "text": [
+     "Give it Light on Two Sides of Every Room (159)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-146",
+    "number": 146,
+    "name": "Flexible Office Space",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Flexible-Office-Space-(146)",
+    "said_by": [
+     "apl-146"
+    ],
+    "text": [
+     "The bays of this kind of workspace must either be free-standing (so that there is light behind the alcoves), or the entire bay must be short enough to bring enough light in from the two ends - Light on Two Sides of Every Room (159)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-149",
+    "number": 149,
+    "name": "Reception Welcomes You",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Reception-Welcomes-You-(149)",
+    "said_by": [
+     "apl-149"
+    ],
+    "text": [
+     "give the space Light on Two Sides of Every Room (159);"
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-150",
+    "number": 150,
+    "name": "A Place to Wait",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/A-Place-to-Wait-(150)",
+    "said_by": [
+     "apl-150"
+    ],
+    "text": [
+     "To the extent that this waiting space is a room, or a group of rooms, it gets its detailed shape from Light on Two Sides of Every Room (159) and The Shape of Indoor Space (191)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-151",
+    "number": 151,
+    "name": "Small Meeting Rooms",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Small-Meeting-Rooms-(151)",
+    "said_by": [
+     "apl-151"
+    ],
+    "text": [
+     "Shape meeting rooms like any other rooms, perhaps with special emphasis on the fact that there must be no glare - Light on Two Sides of Every Room (159) - and on the fact that the rooms should be roughly round or square, and not too long or narrow - Sitting Circle (185)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-152",
+    "number": 152,
+    "name": "Half-Private Office",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Half-Private-Office-(152)",
+    "said_by": [
+     "apl-152"
+    ],
+    "text": [
+     "Shape each office in detail, according to The Shape of Indoor Space (191) give it windows on at least two sides - Light on Two Sides of Every Room (159);"
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-162",
+    "number": 162,
+    "name": "North Face",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/North-Face-(162)",
+    "said_by": [
+     "apl-162"
+    ],
+    "text": [
+     "If it is at all practical, use a white or yellow wall to the north of the building to reflect sunlight into the north-facing rooms - Indoor Sunlight (128), Light on Two Sides of Every Room (159), Garden Wall (173) ..."
+    ],
+    "places": [],
+    "both_here": []
+   }
+  ],
+  "below": [
+   {
+    "id": "apl-192",
+    "number": 192,
+    "name": "Windows Overlooking Life",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Windows-Overlooking-Life-(192)",
+    "said_by": [
+     "apl-159",
+     "apl-192"
+    ],
+    "text": [
+     "Place the individual windows to look onto something beautiful - Windows Overlooking Life (192), Natural Doors and Windows (221);",
+     "this pattern helps to complete the earlier patterns which give each room its shape: Light on Two Sides of Every Room (159), Ceiling Height Variety (190), and The Shape of Indoor Space (191)."
+    ],
+    "places": [
+     {
+      "film": "QHpo46tawBs",
+      "title": "Milagro Cohousing, Tucson",
+      "features": [
+       "beth-kitchen-windows"
+      ]
+     },
+     {
+      "film": "h5L6TZdy_y0",
+      "title": "Dave Orton’s transforming Transit campervan",
+      "features": [
+       "galley"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-180",
+    "number": 180,
+    "name": "Window Place",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Window-Place-(180)",
+    "said_by": [
+     "apl-159",
+     "apl-180"
+    ],
+    "text": [
+     "and make one of the windows in the room a special one, so that a place gathers itself around it - Window Place (180).",
+     "this pattern helps complete the arrangement of the windows given by Entrance Room (130), Zen View (134), Light on Two Sides of Every Room (159), Street Windows (164)."
+    ],
+    "places": [
+     {
+      "film": "koKg8Hgz-mE",
+      "title": "Michel and Gaelle’s split-level Paris apartment",
+      "features": [
+       "living-landing"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-160",
+    "number": 160,
+    "name": "Building Edge",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Building-Edge-(160)",
+    "said_by": [
+     "apl-160"
+    ],
+    "text": [
+     "assume that the position of the building edge is fixed - most recently by Light on Two Sides of Every Room (159) - and before that by the position of the building wings and their interior spaces and by the courts and gardens and streets between the buildings - Wings of Light (107), Positive Outdoor Space (106)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-209",
+    "number": 209,
+    "name": "Roof Layout",
+    "band": "construction",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Roof-Layout-(209)",
+    "said_by": [
+     "apl-159"
+    ],
+    "text": [
+     "Don't let this pattern make your plans too wild - otherwise you will destroy the simplicity of Positive Outdoor Space (106), and you will have a terrible time roofing the building - Roof Layout (209)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-221",
+    "number": 221,
+    "name": "Natural Doors and Windows",
+    "band": "construction",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Natural-Doors-and-Windows-(221)",
+    "said_by": [
+     "apl-159"
+    ],
+    "text": [
+     "Place the individual windows to look onto something beautiful - Windows Overlooking Life (192), Natural Doors and Windows (221);"
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-223",
+    "number": 223,
+    "name": "Deep Reveals",
+    "band": "construction",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Deep-Reveals-(223)",
+    "said_by": [
+     "apl-159",
+     "apl-223"
+    ],
+    "text": [
+     "Use Deep Reveals (223) and Filtered Light (238) ...",
+     "this pattern helps to complete the work of Light on Two Sides of Every Room (159), by going even further to reduce glare;"
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-238",
+    "number": 238,
+    "name": "Filtered Light",
+    "band": "construction",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Filtered-Light-(238)",
+    "said_by": [
+     "apl-159"
+    ],
+    "text": [
+     "Use Deep Reveals (223) and Filtered Light (238) ..."
+    ],
+    "places": [],
+    "both_here": []
+   }
+  ]
+ },
+ "terms": null,
+ "term_group": null,
+ "aliases_from_vocabulary": [],
+ "computed": {
+  "built": "2026-12-17T13:49:59",
+  "instance_hash": "e14ed97b64769fd8",
+  "counts": {
+   "instances": 1,
+   "places": 1,
+   "climate_classes": 1,
+   "climates": [
+    "Cfb"
+   ],
+   "places_without_climate": 0,
+   "cost_stated_for_instance": 0,
+   "running_cost_stated": 0,
+   "place_build_cost_stated": 0,
+   "claims": 6,
+   "claims_with_kind": 6,
+   "instances_with_no_claim": 0,
+   "seen_and_said": 1,
+   "seen_only": 0,
+   "said_only": 0,
+   "not_current": 0,
+   "follows": 0,
+   "departs": 1
+  },
+  "places": [
+   {
+    "film": "koKg8Hgz-mE",
+    "title": "Michel and Gaelle’s split-level Paris apartment",
+    "where": "Montparnasse, France",
+    "country": "France",
+    "film_year": "2016",
+    "channel": "Kirsten Dirksen",
+    "derived": {
+     "climate": {
+      "koppen": "Cfb",
+      "name": "temperate oceanic"
+     },
+     "rain_mm": 632,
+     "zone": "8b",
+     "elevation_m": 59,
+     "from": "Montparnasse, Paris, Ile-de-France, Metropolitan France, 75006, France",
+     "note": "Derived from the location the film discloses, not stated by the film."
+    },
+    "figures": {},
+    "claims_total": 78,
+    "claims_with_kind": 78,
+    "link": "?property=koKg8Hgz-mE"
+   }
+  ],
+  "instances": [
+   {
+    "id": "koKg8Hgz-mE/daylight",
+    "film": "koKg8Hgz-mE",
+    "feature": "daylight",
+    "title": "One window shared across living levels",
+    "place_title": "Converted concierge apartment and cellar",
+    "part_of": null,
+    "phase": "current",
+    "category": "Climate",
+    "terms": [
+     "window"
+    ],
+    "evidence_status": "visual_and_spoken",
+    "seen_or_said": "seen and said",
+    "description": "Jérôme Vinçon arranged the living room, lower kitchen and upper shower to share the apartment’s only window. The tall opening and offset floor let daylight travel downward into the kitchen rather than end at the living-room floor. Jérôme considers the natural light good enough for cooking almost 5 meters [16.4 feet] from the facade, with the cook facing the window and view.",
+    "unknown": "Orientation, glazing performance and measured illuminance are not provided.",
+    "thumbnail": "review/koKg8Hgz-mE/sample-0115.jpg",
+    "moments": {
+     "frames": [
+      105.5,
+      161.5,
+      319.5
+     ],
+     "spoken": [
+      [
+       98.08,
+       162.24
+      ],
+      [
+       264.92,
+       317.4
+      ]
+     ]
+    },
+    "claims": [
+     {
+      "id": "one-window",
+      "text": "The apartment has only one window.",
+      "by": "Jérôme Vinçon",
+      "at": 98.079,
+      "about": "window",
+      "scope": "part",
+      "kind": "fact",
+      "kind_group": "what",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "k-04",
+      "text": "Jérôme wanted the apartment’s only window to bring natural light into both the kitchen and shower.",
+      "by": "Jérôme Vinçon",
+      "at": 111.24,
+      "about": "daylight",
+      "scope": "feature",
+      "kind": "reason",
+      "kind_group": "why",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "k-05",
+      "text": "The kitchen is below the living space because this gives a beautiful view toward the window.",
+      "by": "Jérôme Vinçon",
+      "at": 145.84,
+      "about": "floor-setback",
+      "scope": "part",
+      "kind": "reason",
+      "kind_group": "why",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "k-09",
+      "text": "Because the tall window let daylight penetrate deeply, Jérôme offset the floor to let the light continue downward.",
+      "by": "Jérôme Vinçon",
+      "at": 268.36,
+      "about": "floor-setback",
+      "scope": "part",
+      "kind": "reason",
+      "kind_group": "why",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "k-10",
+      "text": "The kitchen still receives good natural light almost 5 meters from the facade.",
+      "by": "Jérôme Vinçon",
+      "at": 311.919,
+      "about": "daylight",
+      "scope": "feature",
+      "kind": "lesson",
+      "kind_group": "living",
+      "quantity": {
+       "value": 5,
+       "unit": "m",
+       "of": "length",
+       "approx": true
+      },
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "kitchen-setback-distance",
+      "text": "Kitchen work area is almost 5 meters [16.4 feet] inboard.",
+      "by": "Jérôme Vinçon",
+      "at": 317.4,
+      "about": "daylight",
+      "scope": "feature",
+      "kind": "fact",
+      "kind_group": "what",
+      "quantity": {
+       "value": 5,
+       "unit": "m",
+       "of": "length"
+      },
+      "text_source": "automatic captions"
+     }
+    ],
+    "figures": [
+     {
+      "id": "k-10",
+      "text": "The kitchen still receives good natural light almost 5 meters from the facade.",
+      "by": "Jérôme Vinçon",
+      "at": 311.919,
+      "about": "daylight",
+      "scope": "feature",
+      "kind": "lesson",
+      "kind_group": "living",
+      "quantity": {
+       "value": 5,
+       "unit": "m",
+       "of": "length",
+       "approx": true
+      },
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "kitchen-setback-distance",
+      "text": "Kitchen work area is almost 5 meters [16.4 feet] inboard.",
+      "by": "Jérôme Vinçon",
+      "at": 317.4,
+      "about": "daylight",
+      "scope": "feature",
+      "kind": "fact",
+      "kind_group": "what",
+      "quantity": {
+       "value": 5,
+       "unit": "m",
+       "of": "length"
+      },
+      "text_source": "automatic captions"
+     }
+    ],
+    "kinded": {
+     "living": [
+      "k-10"
+     ],
+     "what": [
+      "one-window",
+      "kitchen-setback-distance"
+     ],
+     "why": [
+      "k-04",
+      "k-05",
+      "k-09"
+     ]
+    },
+    "parts_counted": [
+     "window",
+     "floor-setback"
+    ],
+    "assignment": {
+     "fit": "strong",
+     "stance": "departs",
+     "basis": [
+      {
+       "claim": {
+        "id": "one-window",
+        "text": "The apartment has only one window.",
+        "by": "Jérôme Vinçon",
+        "at": 98.079,
+        "about": "window",
+        "scope": "other",
+        "kind": "fact",
+        "kind_group": "what",
+        "text_source": "automatic captions"
+       }
+      }
+     ],
+     "why": "The flat has a single window, so light on two sides is impossible; the plan is arranged so one window serves every level.",
+     "source": "gold-mapping"
+    }
+   }
+  ]
+ },
+ "checks": []
+}

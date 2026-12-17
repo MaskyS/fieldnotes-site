@@ -1,0 +1,908 @@
+{
+ "id": "apl-181",
+ "kind": "pattern",
+ "title": "The Fire",
+ "pattern": {
+  "id": "apl-181",
+  "number": 181,
+  "name": "The Fire",
+  "band": "buildings",
+  "section": "Minor Rooms",
+  "confidence": "medium",
+  "page": 838,
+  "problem": "There is no substitute for fire.",
+  "solution": "Build the fire in a common space—perhaps in the kitchen—where it provides a natural focus for talk and dreams and thought. Adjust the location until it knits together the social spaces and rooms around it, giving them each a glimpse of the fire; and make a window or some other focus to sustain the place during the times when the fire is out.",
+  "url": "https://patternlanguage.cc/Patterns/The-Fire-(181)",
+  "attribution": "Christopher Alexander, Sara Ishikawa, Murray Silverstein et al., A Pattern Language: Towns, Buildings, Construction (Oxford University Press, 1977); text via patternlanguage.cc, under its LICENSE",
+  "licence": "non-commercial, attribution",
+  "gloss": null,
+  "cite": "Christopher Alexander, Sara Ishikawa, Murray Silverstein et al., A Pattern Language: Towns, Buildings, Construction (Oxford University Press, 1977)",
+  "via": "https://patternlanguage.cc",
+  "licence_url": "https://patternlanguage.cc/LICENSE",
+  "orientation": false
+ },
+ "neighbours": {
+  "above": [
+   {
+    "id": "apl-90",
+    "number": 90,
+    "name": "Beer Hall",
+    "band": "towns",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Beer-Hall-(90)",
+    "said_by": [
+     "apl-90"
+    ],
+    "text": [
+     "provide a fire, as the hub of one activity - The Fire (181);"
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-129",
+    "number": 129,
+    "name": "Common Areas at the Heart",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Common-Areas-at-the-Heart-(129)",
+    "said_by": [
+     "apl-129",
+     "apl-181"
+    ],
+    "text": [
+     "Include Farmhouse Kitchen (139), Communal Eating (147), and The Fire (181).",
+     "this pattern helps to create the spirit of the Common Areas at the Heart (129), and even helps to give its layout and position, because it influences the way that paths and rooms relate to one another."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-142",
+    "number": 142,
+    "name": "Sequence of Sitting Spaces",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Sequence-of-Sitting-Spaces-(142)",
+    "said_by": [
+     "apl-142"
+    ],
+    "text": [
+     "and make each one, wherever it is, comfortable and lazy by placing chairs correctly with respect to fires and windows - Zen View (134), Window Place (180), The Fire (181), Sitting Circle (185), Seat Spots (241) ..."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-149",
+    "number": 149,
+    "name": "Reception Welcomes You",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Reception-Welcomes-You-(149)",
+    "said_by": [
+     "apl-149"
+    ],
+    "text": [
+     "Place the fireplace most carefully, to be a focus - The Fire (181) give the receptionist a workspace where she can be comfortable in her own work, and still make visitors feel welcome Workspace Enclosure (183);"
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-185",
+    "number": 185,
+    "name": "Sitting Circle",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Sitting-Circle-(185)",
+    "said_by": [
+     "apl-185"
+    ],
+    "text": [
+     "Use a fire, and columns, and half-open walls to form the shape of the circle - The Fire (181), The Shape of Indoor Space (191), Half-Open Wall (193);"
+    ],
+    "places": [],
+    "both_here": []
+   }
+  ],
+  "below": [
+   {
+    "id": "apl-178",
+    "number": 178,
+    "name": "Compost",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Compost-(178)",
+    "said_by": [
+     "apl-181"
+    ],
+    "text": [
+     "Burn all the dry organic materials that do not go to the Compost (178), so that the leftovers from the materials which come into the house all serve a useful function, either as fertilizer or as fuel;"
+    ],
+    "places": [
+     {
+      "film": "30ghnDOFbNQ",
+      "title": "Marie and Charles’s greenhouse-enclosed summer house",
+      "features": [
+       "composting"
+      ]
+     }
+    ],
+    "both_here": [
+     {
+      "film": "30ghnDOFbNQ",
+      "title": "Marie and Charles’s greenhouse-enclosed summer house"
+     }
+    ]
+   },
+   {
+    "id": "apl-180",
+    "number": 180,
+    "name": "Window Place",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Window-Place-(180)",
+    "said_by": [
+     "apl-181"
+    ],
+    "text": [
+     "perhaps these chairs include a Window Place (180)."
+    ],
+    "places": [
+     {
+      "film": "koKg8Hgz-mE",
+      "title": "Michel and Gaelle’s split-level Paris apartment",
+      "features": [
+       "living-landing"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-185",
+    "number": 185,
+    "name": "Sitting Circle",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Sitting-Circle-(185)",
+    "said_by": [
+     "apl-181"
+    ],
+    "text": [
+     "Make a circle of chairs around the fire - Sitting Circle (185);"
+    ],
+    "places": [],
+    "both_here": []
+   }
+  ]
+ },
+ "terms": null,
+ "term_group": null,
+ "aliases_from_vocabulary": [],
+ "computed": {
+  "built": "2026-12-17T13:49:59",
+  "instance_hash": "2d8fd2fec145592b",
+  "counts": {
+   "instances": 4,
+   "places": 4,
+   "climate_classes": 4,
+   "climates": [
+    "Cfa",
+    "Cfb",
+    "Dfa",
+    "Dfb"
+   ],
+   "places_without_climate": 0,
+   "cost_stated_for_instance": 0,
+   "running_cost_stated": 0,
+   "place_build_cost_stated": 2,
+   "claims": 3,
+   "claims_with_kind": 3,
+   "instances_with_no_claim": 2,
+   "seen_and_said": 4,
+   "seen_only": 0,
+   "said_only": 0,
+   "not_current": 0,
+   "follows": 4,
+   "departs": 0
+  },
+  "places": [
+   {
+    "film": "LZ6u1AXCefQ",
+    "title": "Jason & Sunni’s cordwood home",
+    "where": "Ozarks, Missouri, United States",
+    "country": "United States",
+    "film_year": "2026",
+    "channel": "Kirsten Dirksen",
+    "derived": {
+     "climate": {
+      "koppen": "Dfa",
+      "name": "hot-summer humid continental"
+     },
+     "rain_mm": 1005,
+     "zone": "6b",
+     "elevation_m": null,
+     "from": "Missouri, United States",
+     "note": "Derived from the location the film discloses, not stated by the film."
+    },
+    "figures": {
+     "land area": [
+      {
+       "id": "claim-1",
+       "text": "29 acres of land",
+       "by": "Kirsten Dirksen",
+       "at": null,
+       "about": null,
+       "scope": "place",
+       "kind": "fact",
+       "kind_group": "what",
+       "quantity": {
+        "value": 29,
+        "unit": "acre",
+        "of": "land area"
+       }
+      },
+      {
+       "id": "k-05",
+       "text": "Jason says one sufficiently motivated person can build a house from 29 acres of woods.",
+       "by": "Jason Fine",
+       "at": 100.56,
+       "about": null,
+       "scope": "place",
+       "kind": "advice",
+       "kind_group": "for others",
+       "quantity": {
+        "value": 29,
+        "unit": "acre",
+        "of": "land area"
+       },
+       "text_source": "automatic captions"
+      }
+     ],
+     "build cost": [
+      {
+       "id": "claim-2",
+       "text": "about $50,000 build cost",
+       "by": "Kirsten Dirksen",
+       "at": null,
+       "about": null,
+       "scope": "place",
+       "kind": "money",
+       "kind_group": "relied on",
+       "quantity": {
+        "value": 50000,
+        "unit": "USD",
+        "of": "build cost",
+        "approx": true
+       }
+      },
+      {
+       "id": "k-101",
+       "text": "Jason says they spent less than $50,000 on the rest of the build.",
+       "by": "Kirsten Dirksen",
+       "at": null,
+       "about": null,
+       "scope": "place",
+       "kind": "money",
+       "kind_group": "relied on",
+       "quantity": {
+        "value": 50000,
+        "unit": "USD",
+        "of": "build cost"
+       }
+      }
+     ],
+     "build time": [
+      {
+       "id": "claim-3",
+       "text": "three years milling lumber from the land, then three more years building",
+       "by": "Kirsten Dirksen",
+       "at": null,
+       "about": null,
+       "scope": "place",
+       "kind": "time",
+       "kind_group": "relied on",
+       "quantity": {
+        "value": 6,
+        "unit": "year",
+        "of": "build time",
+        "approx": true
+       }
+      }
+     ],
+     "other": [
+      {
+       "id": "k-19",
+       "text": "Jason says he has done none of those leisure activities for three years.",
+       "by": "Jason Fine",
+       "at": 285.04,
+       "about": null,
+       "scope": "place",
+       "kind": "household",
+       "kind_group": "living",
+       "quantity": {
+        "value": 3,
+        "unit": "year",
+        "of": "other"
+       },
+       "text_source": "automatic captions"
+      },
+      {
+       "id": "k-71",
+       "text": "Sunni drives about 35 minutes to work.",
+       "by": "Sunni",
+       "at": 935.92,
+       "about": null,
+       "scope": "place",
+       "kind": "household",
+       "kind_group": "living",
+       "quantity": {
+        "value": 35,
+        "unit": "minute",
+        "of": "other",
+        "approx": true
+       },
+       "text_source": "automatic captions"
+      }
+     ],
+     "age": [
+      {
+       "id": "k-20",
+       "text": "Sunni did not expect the project to take a decade; they have lived there for ten years.",
+       "by": "Sunni",
+       "at": 290.639,
+       "about": null,
+       "scope": "place",
+       "kind": "time",
+       "kind_group": "relied on",
+       "doubt": "The speaker is inferred from the conversation because the captions do not clearly identify the voice.",
+       "quantity": {
+        "value": 10,
+        "unit": "year",
+        "of": "age"
+       },
+       "text_source": "automatic captions"
+      },
+      {
+       "id": "k-94",
+       "text": "He left boiler work because retirement ages kept rising toward 67½ or 70, and he could not imagine doing that work at 70.",
+       "by": "Jason Fine",
+       "at": 1195.44,
+       "about": null,
+       "scope": "place",
+       "kind": "household",
+       "kind_group": "living",
+       "quantity": {
+        "value": 67.5,
+        "unit": "year",
+        "of": "age",
+        "approx": true
+       },
+       "text_source": "automatic captions"
+      },
+      {
+       "id": "k-97",
+       "text": "Jason left his union boilermaker job at 50 and cashed out his retirement to buy 29 acres of cheap Ozark land.",
+       "by": "Kirsten Dirksen",
+       "at": null,
+       "about": null,
+       "scope": "place",
+       "kind": "money",
+       "kind_group": "relied on",
+       "quantity": {
+        "value": 50,
+        "unit": "year",
+        "of": "age"
+       }
+      }
+     ]
+    },
+    "claims_total": 105,
+    "claims_with_kind": 105,
+    "link": "?property=LZ6u1AXCefQ"
+   },
+   {
+    "film": "aucsiGWbEyU",
+    "title": "Mathieu Munsch's earth-and-straw house",
+    "where": "Vosges region, northeastern France",
+    "country": "France",
+    "film_year": "2026",
+    "channel": "Kirsten Dirksen",
+    "derived": {
+     "climate": {
+      "koppen": "Cfb",
+      "name": "temperate oceanic"
+     },
+     "rain_mm": 1058,
+     "zone": "7b",
+     "elevation_m": null,
+     "from": "Vosges, Grand Est, Metropolitan France, France",
+     "note": "Derived from the location the film discloses, not stated by the film."
+    },
+    "figures": {
+     "floor area": [
+      {
+       "id": "claim-2",
+       "text": "50 m² (538 ft²) main house, kept small on purpose",
+       "by": "Mathieu Munsch",
+       "at": 89,
+       "about": null,
+       "scope": "place",
+       "quantity": {
+        "value": 50,
+        "unit": "m2",
+        "of": "floor area"
+       },
+       "text_source": "automatic captions"
+      }
+     ],
+     "build cost": [
+      {
+       "id": "claim-3",
+       "text": "About €15,000 to build the house",
+       "by": "Mathieu Munsch",
+       "at": 83,
+       "about": null,
+       "scope": "place",
+       "quantity": {
+        "value": 15000,
+        "unit": "EUR",
+        "of": "build cost",
+        "approx": true
+       },
+       "text_source": "automatic captions"
+      }
+     ],
+     "running cost": [
+      {
+       "id": "claim-9",
+       "text": "No real living expenses; about €200 a month for going out with friends",
+       "by": "Mathieu Munsch",
+       "at": 2120.84,
+       "about": null,
+       "scope": "place",
+       "quantity": {
+        "value": 200,
+        "unit": "EUR",
+        "of": "running cost",
+        "per": "month",
+        "approx": true
+       },
+       "text_source": "automatic captions"
+      }
+     ],
+     "land price": [
+      {
+       "id": "claim-12",
+       "text": "€35,000 for a south-facing 4,000 m² plot",
+       "by": "Mathieu Munsch",
+       "at": 779.2,
+       "about": null,
+       "scope": "place",
+       "quantity": {
+        "value": 35000,
+        "unit": "EUR",
+        "of": "land price"
+       },
+       "text_source": "automatic captions"
+      }
+     ]
+    },
+    "claims_total": 21,
+    "claims_with_kind": 0,
+    "link": "?property=aucsiGWbEyU"
+   },
+   {
+    "film": "30ghnDOFbNQ",
+    "title": "Marie and Charles’s greenhouse-enclosed summer house",
+    "where": "Stockholm archipelago, Sweden",
+    "country": "Sweden",
+    "film_year": "2015",
+    "channel": "Kirsten Dirksen",
+    "derived": {
+     "climate": {
+      "koppen": "Dfb",
+      "name": "warm-summer humid continental"
+     },
+     "rain_mm": 590,
+     "zone": "7b",
+     "elevation_m": 23,
+     "from": "Stockholm, Stockholm Municipality, Stockholm County, 111 29, Sweden",
+     "note": "Derived from the location the film discloses, not stated by the film."
+    },
+    "figures": {},
+    "claims_total": 60,
+    "claims_with_kind": 0,
+    "link": "?property=30ghnDOFbNQ"
+   },
+   {
+    "film": "RNbPNnAx9xE",
+    "title": "Steve Mallinger’s timber pavilion home",
+    "where": "New South Wales, Australia",
+    "country": "Australia",
+    "film_year": "2026",
+    "channel": "The Local Project",
+    "derived": {
+     "climate": {
+      "koppen": "Cfa",
+      "name": "humid subtropical"
+     },
+     "rain_mm": 1125,
+     "zone": "10a",
+     "elevation_m": 148,
+     "from": "Middle Dural, Sydney, New South Wales, Australia",
+     "note": "Derived from the location the film discloses, not stated by the film."
+    },
+    "figures": {},
+    "claims_total": 42,
+    "claims_with_kind": 42,
+    "link": "?property=RNbPNnAx9xE"
+   }
+  ],
+  "instances": [
+   {
+    "id": "LZ6u1AXCefQ/small-woodstove",
+    "film": "LZ6u1AXCefQ",
+    "feature": "small-woodstove",
+    "title": "Wood stove in the new living space",
+    "place_title": "Cordwood house",
+    "part_of": null,
+    "phase": "current",
+    "category": "Home and light",
+    "terms": [
+     "wood stove"
+    ],
+    "evidence_status": "visual_and_spoken",
+    "seen_or_said": "seen and said",
+    "description": "Jason expects the small wood stove to keep the new house at 70°F [21°C] regardless of outdoor cold, and says he has experienced local temperatures of 20 below zero Fahrenheit [−29°C]. Sunni says they already spent time beside it during the winter while the house was unfinished; Jason’s whole-house heating claim is an expectation rather than a measured result.",
+    "unknown": "The claim that it can heat the whole house is not a measured performance result.",
+    "thumbnail": "review/LZ6u1AXCefQ/sample-0235.jpg",
+    "moments": {
+     "frames": [
+      825.86,
+      832.26,
+      859.53
+     ],
+     "spoken": [
+      [
+       823,
+       841
+      ]
+     ]
+    },
+    "claims": [
+     {
+      "id": "k-62",
+      "text": "He says the small wood stove could keep the house at 70 degrees regardless of the cold outside.",
+      "by": "Jason Fine",
+      "at": 823.519,
+      "about": "small-woodstove",
+      "scope": "feature",
+      "kind": "climate",
+      "kind_group": "living",
+      "doubt": "The temperature scale is not stated.",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "k-63",
+      "text": "They spent time beside the wood stove in the unfinished house during the winter.",
+      "by": "Sunni",
+      "at": 836.56,
+      "about": "small-woodstove",
+      "scope": "feature",
+      "kind": "household",
+      "kind_group": "living",
+      "doubt": "The speaker is inferred from the conversation because the captions do not clearly identify the voice.",
+      "text_source": "automatic captions"
+     }
+    ],
+    "figures": [],
+    "kinded": {
+     "living": [
+      "k-62",
+      "k-63"
+     ]
+    },
+    "parts_counted": [],
+    "assignment": {
+     "fit": "strong",
+     "stance": "follows",
+     "basis": [
+      {
+       "claim": {
+        "id": "k-63",
+        "text": "They spent time beside the wood stove in the unfinished house during the winter.",
+        "by": "Sunni",
+        "at": 836.56,
+        "about": "small-woodstove",
+        "scope": "feature",
+        "kind": "household",
+        "kind_group": "living",
+        "doubt": "The speaker is inferred from the conversation because the captions do not clearly identify the voice.",
+        "text_source": "automatic captions"
+       }
+      }
+     ],
+     "why": "Through the winter they spent their time by the small wood stove in the unfinished living space.",
+     "source": "gold-mapping"
+    }
+   },
+   {
+    "id": "aucsiGWbEyU/wood-cookstove",
+    "film": "aucsiGWbEyU",
+    "feature": "wood-cookstove",
+    "title": "Wood-fired range with air control and baking oven",
+    "place_title": "Main earth-and-straw house",
+    "part_of": null,
+    "phase": "current",
+    "category": "Energy",
+    "terms": [
+     "wood-fired range"
+    ],
+    "evidence_status": "visual_and_spoken",
+    "seen_or_said": "seen and said",
+    "description": "The wood-fired range supplies cooking heat and, Mathieu says, enough warmth to heat the house, while also serving the hot-water and food-drying systems. He bakes bread, pizza and casseroles in its oven, opening the air inlet to start the fire and reducing it to control the temperature. Mathieu says the oven can reach 350° [662°F, assuming Celsius], hotter than he wants for cooking, and stresses that changes in airflow take time to affect the temperature. He describes these ranges as commonplace locally until about 50 years ago and now often discarded; learning their slower controls has made this one his preferred stove.",
+    "unknown": "The make, rated output, flue construction and measured efficiency are not disclosed.",
+    "thumbnail": "review/aucsiGWbEyU/sample-0691.jpg",
+    "moments": {
+     "frames": [
+      2280.0,
+      2290.8,
+      2306.13,
+      2311.27
+     ],
+     "spoken": [
+      [
+       182.52,
+       186.2
+      ],
+      [
+       2250.2,
+       2314.08
+      ]
+     ]
+    },
+    "claims": [],
+    "figures": [],
+    "kinded": {},
+    "parts_counted": [
+     "pulley-dryer",
+     "retained-heat-box",
+     "gas-backup"
+    ],
+    "assignment": {
+     "fit": "strong",
+     "stance": "follows",
+     "basis": [
+      {
+       "at": 176,
+       "end": 188,
+       "words": "You built everything here. Yeah, everything with my hands, yeah. Wow. [laughter] Wait, that's really impressive. And how do you keep it warm? I just cook on the wood stove and then that's enough to heat the house. My toes are cold. This feels so good."
+      }
+     ],
+     "why": "One wood range in the main room cooks the meals and is the house's only heat.",
+     "source": "gold-mapping"
+    }
+   },
+   {
+    "id": "30ghnDOFbNQ/fireplace",
+    "film": "30ghnDOFbNQ",
+    "feature": "fireplace",
+    "title": "Glazed fireplace with brick hearth and hood",
+    "place_title": "Living room",
+    "part_of": {
+     "id": "supplemental-heating",
+     "title": "Supplemental heating during the cold season"
+    },
+    "phase": "current",
+    "category": "Energy",
+    "terms": [
+     "fireplace",
+     "brick",
+     "glass"
+    ],
+    "evidence_status": "visual_and_spoken",
+    "seen_or_said": "seen and said",
+    "description": "A glazed fireplace set into a brick hearth supplies a place to burn wood within the living space. Marie says the household has wood for winter heating and describes lighting a fire as part of dealing with cold winter mornings.",
+    "unknown": "The fire is unlit; output, efficiency, whether it heats water, and how the flue is sealed where it passes the glazing are not established.",
+    "thumbnail": "review/30ghnDOFbNQ/sample-0253.jpg",
+    "moments": {
+     "frames": [
+      163.0,
+      997.0,
+      999.5
+     ],
+     "spoken": [
+      [
+       542.32,
+       547.12
+      ],
+      [
+       979.76,
+       997.04
+      ]
+     ]
+    },
+    "claims": [],
+    "figures": [],
+    "kinded": {},
+    "parts_counted": [],
+    "assignment": {
+     "fit": "strong",
+     "stance": "follows",
+     "basis": [
+      {
+       "at": 980,
+       "end": 997,
+       "words": "perfect climatization all year round it's more like an older house where it varies with the season so it could be a cold in the mornings in the winter and when you step up you need to put nice uh worm shoes on and you need fire in in the over in the summer it"
+      }
+     ],
+     "why": "A fire in the living room is what warms the family on cold winter mornings.",
+     "source": "gold-mapping"
+    }
+   },
+   {
+    "id": "RNbPNnAx9xE/wood-stove",
+    "film": "RNbPNnAx9xE",
+    "feature": "wood-stove",
+    "title": "Glazed wood stove with exposed flue",
+    "place_title": "Pool house and cabana pavilion",
+    "part_of": {
+     "id": "pool-house-retreat",
+     "title": "Pool house and cabana retreat"
+    },
+    "phase": "current",
+    "category": "Energy",
+    "terms": [
+     "wood stove",
+     "chimney"
+    ],
+    "evidence_status": "visual_and_spoken",
+    "seen_or_said": "seen and said",
+    "description": "A wood-fired stove on a raised stand heats the pool-house sitting area, with an enclosed glazed firebox and an exposed flue rising above it. Andrew Donaldson identifies the stove as part of making this smaller retreat feel cosy.",
+    "unknown": "Heat output, flue specification and whether other house spaces use the same heating arrangement are not supplied.",
+    "thumbnail": "review/RNbPNnAx9xE/sample-0066.jpg",
+    "moments": {
+     "frames": [
+      253.0,
+      277.5
+     ],
+     "spoken": [
+      [
+       271.92,
+       285
+      ]
+     ]
+    },
+    "claims": [
+     {
+      "id": "wood-fired-retreat",
+      "text": "The pool-house retreat has a wood-fired stove.",
+      "by": "Andrew Donaldson",
+      "at": 275.68,
+      "about": "wood-stove",
+      "scope": "feature",
+      "kind": "fact",
+      "kind_group": "what",
+      "text_source": "human captions"
+     }
+    ],
+    "figures": [],
+    "kinded": {
+     "what": [
+      "wood-fired-retreat"
+     ]
+    },
+    "parts_counted": [
+     "firewood-storage"
+    ],
+    "assignment": {
+     "fit": "strong",
+     "stance": "follows",
+     "basis": [
+      {
+       "claim": {
+        "id": "wood-fired-retreat",
+        "text": "The pool-house retreat has a wood-fired stove.",
+        "by": "Andrew Donaldson",
+        "at": 275.68,
+        "about": "wood-stove",
+        "scope": "feature",
+        "kind": "fact",
+        "kind_group": "what",
+        "text_source": "human captions"
+       }
+      }
+     ],
+     "why": "A glazed wood fire is the focus that makes the pool-house retreat cosy.",
+     "source": "gold-mapping"
+    }
+   }
+  ]
+ },
+ "synthesis": {
+  "written_by": "codex",
+  "instance_hash": "dec735df60f7c119",
+  "sentences": [
+   {
+    "text": "Across the four homes, fire sits within living spaces, with roles ranging from winter warmth to the focus of a cosy retreat.",
+    "cites": [
+     "LZ6u1AXCefQ/small-woodstove",
+     "aucsiGWbEyU/wood-cookstove",
+     "30ghnDOFbNQ/fireplace",
+     "RNbPNnAx9xE/wood-stove"
+    ]
+   },
+   {
+    "text": "While two households describe spending winter beside a stove or making a living-room fire on cold mornings, Mathieu says cooking on his range is enough to heat the house.",
+    "cites": [
+     "LZ6u1AXCefQ/small-woodstove",
+     "aucsiGWbEyU/wood-cookstove",
+     "30ghnDOFbNQ/fireplace"
+    ]
+   }
+  ],
+  "stale": true,
+  "published": true,
+  "rejected": [],
+  "changed_rows": [
+   "30ghnDOFbNQ/fireplace",
+   "LZ6u1AXCefQ/small-woodstove",
+   "RNbPNnAx9xE/wood-stove",
+   "aucsiGWbEyU/wood-cookstove"
+  ]
+ },
+ "aliases": [
+  {
+   "surface": "Pool house and cabana retreat",
+   "candidates": [
+    "RNbPNnAx9xE/pool-house-retreat"
+   ],
+   "reason": "A smaller furnished gabled interior contains pale seating, dining space, a white kitchenette and a lit stove.",
+   "status": "proposed",
+   "titles": {
+    "RNbPNnAx9xE/pool-house-retreat": "Pool house and cabana retreat, Steve Mallinger’s timber pavilion home"
+   }
+  }
+ ],
+ "lineage": [
+  {
+   "tradition": "in this area used up until maybe 50 years ago",
+   "applies_to": [
+    "aucsiGWbEyU/wood-cookstove"
+   ],
+   "evidence": {
+    "film": "aucsiGWbEyU",
+    "at": 2251.52,
+    "quote": "something that everybody in this area used up until maybe 50 years ago."
+   },
+   "status": "proposed"
+  }
+ ],
+ "gloss": {
+  "text": "The idea is a way of living based around the stove.",
+  "evidence": {
+   "film": "aucsiGWbEyU",
+   "at": 2264.76,
+   "quote": "the way of like living based around the the stove"
+  },
+  "status": "proposed"
+ },
+ "checks": [
+  {
+   "rule": "stale",
+   "where": "synthesis",
+   "message": "written from instance set dec735df60f7c119, current is 2d8fd2fec145592b"
+  }
+ ]
+}

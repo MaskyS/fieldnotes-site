@@ -1,0 +1,876 @@
+{
+ "id": "apl-192",
+ "kind": "pattern",
+ "title": "Windows Overlooking Life",
+ "pattern": {
+  "id": "apl-192",
+  "number": 192,
+  "name": "Windows Overlooking Life",
+  "band": "buildings",
+  "section": "Shaping the Rooms",
+  "confidence": "medium",
+  "page": 889,
+  "problem": "Rooms without a view are prisons for the people who have to stay in them.",
+  "solution": "In each room, place the windows in such a way that their total area conforms roughly to the appropriate figures for your region (25 percent or more of floor area, in the San Francisco Bay Area), and place them in positions which give the best possible views out over life: activities in streets, quiet gardens, anything different from the indoor scene.",
+  "url": "https://patternlanguage.cc/Patterns/Windows-Overlooking-Life-(192)",
+  "attribution": "Christopher Alexander, Sara Ishikawa, Murray Silverstein et al., A Pattern Language: Towns, Buildings, Construction (Oxford University Press, 1977); text via patternlanguage.cc, under its LICENSE",
+  "licence": "non-commercial, attribution",
+  "gloss": null,
+  "cite": "Christopher Alexander, Sara Ishikawa, Murray Silverstein et al., A Pattern Language: Towns, Buildings, Construction (Oxford University Press, 1977)",
+  "via": "https://patternlanguage.cc",
+  "licence_url": "https://patternlanguage.cc/LICENSE",
+  "orientation": false
+ },
+ "neighbours": {
+  "above": [
+   {
+    "id": "apl-157",
+    "number": 157,
+    "name": "Home Workshop",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Home-Workshop-(157)",
+    "said_by": [
+     "apl-157"
+    ],
+    "text": [
+     "a strong connection to the street - Opening to the Street (165), Windows Overlooking Life (192);"
+    ],
+    "places": [
+     {
+      "film": "4fEeh-8OFT8",
+      "title": "An artist couple’s narrow Tokyo home",
+      "features": [
+       "artist-practice"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-190",
+    "number": 190,
+    "name": "Ceiling Height Variety",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Ceiling-Height-Variety-(190)",
+    "said_by": [
+     "apl-192"
+    ],
+    "text": [
+     "this pattern helps to complete the earlier patterns which give each room its shape: Light on Two Sides of Every Room (159), Ceiling Height Variety (190), and The Shape of Indoor Space (191)."
+    ],
+    "places": [
+     {
+      "film": "RNbPNnAx9xE",
+      "title": "Steve Mallinger’s timber pavilion home",
+      "features": [
+       "batten-corridor"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-199",
+    "number": 199,
+    "name": "Sunny Counter",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Sunny-Counter-(199)",
+    "said_by": [
+     "apl-199"
+    ],
+    "text": [
+     "Give the windows a view toward a garden or the area where children play - Windows Overlooking Life (192)."
+    ],
+    "places": [
+     {
+      "film": "koKg8Hgz-mE",
+      "title": "Michel and Gaelle’s split-level Paris apartment",
+      "features": [
+       "chef-kitchen"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-152",
+    "number": 152,
+    "name": "Half-Private Office",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Half-Private-Office-(152)",
+    "said_by": [
+     "apl-152"
+    ],
+    "text": [
+     "make individual workspaces in the corners - Workspace Enclosure (183), looking out of windows - Windows Overlooking Life (192);"
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-159",
+    "number": 159,
+    "name": "Light on Two Sides of Every Room",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Light-on-Two-Sides-of-Every-Room-(159)",
+    "said_by": [
+     "apl-159",
+     "apl-192"
+    ],
+    "text": [
+     "Place the individual windows to look onto something beautiful - Windows Overlooking Life (192), Natural Doors and Windows (221);",
+     "this pattern helps to complete the earlier patterns which give each room its shape: Light on Two Sides of Every Room (159), Ceiling Height Variety (190), and The Shape of Indoor Space (191)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-183",
+    "number": 183,
+    "name": "Workspace Enclosure",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Workspace-Enclosure-(183)",
+    "said_by": [
+     "apl-183"
+    ],
+    "text": [
+     "For the view, give each workspace a window to the outside - Windows Overlooking Life (192);"
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-191",
+    "number": 191,
+    "name": "The Shape of Indoor Space",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/The-Shape-of-Indoor-Space-(191)",
+    "said_by": [
+     "apl-192"
+    ],
+    "text": [
+     "this pattern helps to complete the earlier patterns which give each room its shape: Light on Two Sides of Every Room (159), Ceiling Height Variety (190), and The Shape of Indoor Space (191)."
+    ],
+    "places": [],
+    "both_here": []
+   }
+  ],
+  "below": [
+   {
+    "id": "apl-236",
+    "number": 236,
+    "name": "Windows Which Open Wide",
+    "band": "construction",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Windows-Which-Open-Wide-(236)",
+    "said_by": [
+     "apl-236"
+    ],
+    "text": [
+     "this pattern helps to complete Window Place (180), Windows Overlooking Life (192), and Natural Doors and Windows (221)."
+    ],
+    "places": [
+     {
+      "film": "2twuMtzLv10",
+      "title": "Margo’s self-built shed home",
+      "features": [
+       "tilt-turn-window"
+      ]
+     },
+     {
+      "film": "OQbOrk0_3x4",
+      "title": "Matt and Cristina’s rainforest home",
+      "features": [
+       "forest-windows"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-221",
+    "number": 221,
+    "name": "Natural Doors and Windows",
+    "band": "construction",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Natural-Doors-and-Windows-(221)",
+    "said_by": [
+     "apl-192",
+     "apl-221"
+    ],
+    "text": [
+     "Fine tune the exact positions of the windows at the time that you build them - Natural Doors and Windows (221);",
+     "You know roughly where you want doors and windows from Zen View (134), Street Windows (164), Window Place (180), Windows Overlooking Life (192), Corner Doors (196)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-222",
+    "number": 222,
+    "name": "Low Sill",
+    "band": "construction",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Low-Sill-(222)",
+    "said_by": [
+     "apl-192",
+     "apl-222"
+    ],
+    "text": [
+     "give each window a very Low Sill (222) to improve the view and Deep Reveals (223) to make the light as soft as possible inside",
+     "this pattern helps to complete Natural Doors and Windows (221), and the special love for the view, and for the earth outside, which Zen View (134), Window Place (180) and Windows Overlooking Life (192) all need."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-223",
+    "number": 223,
+    "name": "Deep Reveals",
+    "band": "construction",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Deep-Reveals-(223)",
+    "said_by": [
+     "apl-192"
+    ],
+    "text": [
+     "give each window a very Low Sill (222) to improve the view and Deep Reveals (223) to make the light as soft as possible inside"
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-239",
+    "number": 239,
+    "name": "Small Panes",
+    "band": "construction",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Small-Panes-(239)",
+    "said_by": [
+     "apl-192"
+    ],
+    "text": [
+     "break the area of each window into Small Panes (239);"
+    ],
+    "places": [],
+    "both_here": []
+   }
+  ]
+ },
+ "terms": null,
+ "term_group": null,
+ "aliases_from_vocabulary": [],
+ "computed": {
+  "built": "2026-12-17T13:49:59",
+  "instance_hash": "eab2935bccc8974d",
+  "counts": {
+   "instances": 2,
+   "places": 2,
+   "climate_classes": 2,
+   "climates": [
+    "BWh",
+    "Csb"
+   ],
+   "places_without_climate": 0,
+   "cost_stated_for_instance": 0,
+   "running_cost_stated": 0,
+   "place_build_cost_stated": 0,
+   "claims": 11,
+   "claims_with_kind": 2,
+   "instances_with_no_claim": 0,
+   "seen_and_said": 2,
+   "seen_only": 0,
+   "said_only": 0,
+   "not_current": 0,
+   "follows": 2,
+   "departs": 0
+  },
+  "places": [
+   {
+    "film": "QHpo46tawBs",
+    "title": "Milagro Cohousing, Tucson",
+    "where": "Arizona, United States",
+    "country": "United States",
+    "film_year": "2026",
+    "channel": "Kirsten Dirksen",
+    "derived": {
+     "climate": {
+      "koppen": "BWh",
+      "name": "hot desert"
+     },
+     "rain_mm": 318,
+     "zone": "9b",
+     "elevation_m": 722,
+     "from": "Tucson, Pima County, Arizona, United States",
+     "note": "Derived from the location the film discloses, not stated by the film."
+    },
+    "figures": {
+     "count": [
+      {
+       "id": "k-06",
+       "text": "The founders initially considered putting their two houses on a shared piece of land.",
+       "by": "unnamed speaker",
+       "at": 115.96,
+       "about": null,
+       "scope": "place",
+       "kind": "alternative",
+       "kind_group": "why",
+       "quantity": {
+        "value": 2,
+        "unit": "home",
+        "of": "count"
+       },
+       "text_source": "automatic captions"
+      }
+     ],
+     "age": [
+      {
+       "id": "k-11",
+       "text": "A resident reports living here for 23 years.",
+       "by": "unnamed speaker",
+       "at": 177.88,
+       "about": null,
+       "scope": "place",
+       "kind": "time",
+       "kind_group": "relied on",
+       "quantity": {
+        "value": 23,
+        "unit": "year",
+        "of": "age"
+       },
+       "text_source": "automatic captions"
+      },
+      {
+       "id": "k-12",
+       "text": "A resident moved from Wisconsin, having drawn communities as a child and fallen in love with the Sonoran Desert at age five.",
+       "by": "unnamed speaker",
+       "at": 177.88,
+       "about": null,
+       "scope": "place",
+       "kind": "household",
+       "kind_group": "living",
+       "quantity": {
+        "value": 5,
+        "unit": "year",
+        "of": "age"
+       },
+       "text_source": "automatic captions"
+      },
+      {
+       "id": "k-25",
+       "text": "Beth’s family moved here when her daughter was nine years old.",
+       "by": "Beth",
+       "at": 398.24,
+       "about": null,
+       "scope": "place",
+       "kind": "household",
+       "kind_group": "living",
+       "quantity": {
+        "value": 9,
+        "unit": "year",
+        "of": "age"
+       },
+       "text_source": "automatic captions"
+      },
+      {
+       "id": "k-56",
+       "text": "A resident raised her children in the Midwest and moved to Tucson at age 44, later growing to love it.",
+       "by": "unnamed speaker",
+       "at": 841.52,
+       "about": null,
+       "scope": "place",
+       "kind": "household",
+       "kind_group": "living",
+       "quantity": {
+        "value": 44,
+        "unit": "year",
+        "of": "age"
+       },
+       "text_source": "automatic captions"
+      }
+     ],
+     "build time": [
+      {
+       "id": "k-87",
+       "text": "The description says 28 households have spent 28 years building the community.",
+       "by": "Kirsten Dirksen",
+       "at": null,
+       "about": null,
+       "scope": "place",
+       "kind": "time",
+       "kind_group": "relied on",
+       "doubt": "The description’s 28-year account differs from the film’s 1993 starting point; the periods described may be different.",
+       "quantity": {
+        "value": 28,
+        "unit": "year",
+        "of": "build time"
+       }
+      }
+     ]
+    },
+    "claims_total": 104,
+    "claims_with_kind": 102,
+    "link": "?property=QHpo46tawBs"
+   },
+   {
+    "film": "h5L6TZdy_y0",
+    "title": "Dave Orton’s transforming Transit campervan",
+    "where": "California, United States",
+    "country": "United States",
+    "film_year": "2019",
+    "channel": "Kirsten Dirksen",
+    "derived": {
+     "climate": {
+      "koppen": "Csb",
+      "name": "warm-summer Mediterranean"
+     },
+     "rain_mm": 1015,
+     "zone": "9b",
+     "elevation_m": 212,
+     "from": "Occidental, Sonoma County, California, United States",
+     "note": "Derived from the location the film discloses, not stated by the film."
+    },
+    "figures": {},
+    "claims_total": 56,
+    "claims_with_kind": 0,
+    "link": "?property=h5L6TZdy_y0"
+   }
+  ],
+  "instances": [
+   {
+    "id": "QHpo46tawBs/beth-kitchen-windows",
+    "film": "QHpo46tawBs",
+    "feature": "beth-kitchen-windows",
+    "title": "Kitchen sink windows facing the communal path",
+    "place_title": "Beth’s home",
+    "part_of": {
+     "id": "beth-compact-home",
+     "title": "Beth’s approximately 1,500-square-foot home"
+    },
+    "phase": "current",
+    "category": "Community",
+    "terms": [
+     "window"
+    ],
+    "evidence_status": "visual_and_spoken",
+    "seen_or_said": "seen and said",
+    "description": "Beth’s kitchen sink and large windows face the shared path so she can notice neighbors passing while working in the kitchen. She says the vegetation gives her a sense of privacy while keeping her connected to the community. Nearby outdoor gathering space also lets her socialize without feeling she must invite people indoors.",
+    "unknown": "The film does not establish unobstructed sightlines to every neighboring porch or an explicit privacy rule.",
+    "thumbnail": "review/QHpo46tawBs/sample-0188.jpg",
+    "moments": {
+     "frames": [
+      636.0,
+      641.93,
+      644.93
+     ],
+     "spoken": [
+      [
+       628.6,
+       654.08
+      ]
+     ]
+    },
+    "claims": [
+     {
+      "id": "k-41",
+      "text": "Kitchen sinks and large windows face the path so residents can see people passing.",
+      "by": "Beth",
+      "at": 628.6,
+      "about": "beth-kitchen-windows",
+      "scope": "feature",
+      "kind": "reason",
+      "kind_group": "why",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "k-42",
+      "text": "Vegetation gives Beth privacy while allowing her to stay connected with the community.",
+      "by": "Beth",
+      "at": 638.64,
+      "about": "beth-kitchen-windows",
+      "scope": "feature",
+      "kind": "household",
+      "kind_group": "living",
+      "text_source": "automatic captions"
+     }
+    ],
+    "figures": [],
+    "kinded": {
+     "living": [
+      "k-42"
+     ],
+     "why": [
+      "k-41"
+     ]
+    },
+    "parts_counted": [],
+    "assignment": {
+     "fit": "strong",
+     "stance": "follows",
+     "basis": [
+      {
+       "claim": {
+        "id": "k-41",
+        "text": "Kitchen sinks and large windows face the path so residents can see people passing.",
+        "by": "Beth",
+        "at": 628.6,
+        "about": "beth-kitchen-windows",
+        "scope": "feature",
+        "kind": "reason",
+        "kind_group": "why",
+        "text_source": "automatic captions"
+       }
+      }
+     ],
+     "why": "The kitchen sink and broad windows face the path so people passing are seen while working.",
+     "source": "gold-mapping"
+    }
+   },
+   {
+    "id": "h5L6TZdy_y0/galley",
+    "film": "h5L6TZdy_y0",
+    "feature": "galley",
+    "title": "Doorway galley with portable cooking",
+    "place_title": "Sliding-door galley",
+    "part_of": null,
+    "phase": "current",
+    "category": "Food",
+    "terms": [
+     "kitchen",
+     "timber",
+     "sink"
+    ],
+    "evidence_status": "visual_and_spoken",
+    "seen_or_said": "seen and said",
+    "description": "The galley combines a sink cabinet with three drawers, cupboard storage and tables that fold out toward the doorway and the passenger seat. Dave chose the sink's position so he could look outside while working with the sliding door open. A removable stove lets him cook on the sink counter, on the outdoor table or away from the van, limiting the grease, fumes and smells he brings inside.",
+    "unknown": "Countertop composition, food-preparation area and cabinet dimensions are not specified.",
+    "thumbnail": "review/h5L6TZdy_y0/sample-0071.jpg",
+    "moments": {
+     "frames": [
+      186.5,
+      516.0,
+      1284.0
+     ],
+     "spoken": [
+      [
+       122.71,
+       143
+      ],
+      [
+       508.73,
+       518.72
+      ]
+     ]
+    },
+    "claims": [
+     {
+      "id": "old-stove-output",
+      "text": "Previous stove burner rated at 10,000 BTU [10.55 MJ].",
+      "by": "Dave Orton",
+      "at": 469.16,
+      "about": "portable-stove",
+      "scope": "part",
+      "doubt": "The spoken unit lacks a time basis in the caption.",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "stove-output",
+      "text": "Stove burners rated at 17,000 BTU [17.94 MJ].",
+      "by": "Dave Orton",
+      "at": 473.15,
+      "about": "portable-stove",
+      "scope": "part",
+      "doubt": "The caption gives BTU without a time basis; BTU/hour is not assumed.",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "bottle-capacity",
+      "text": "Propane bottle holds one pound [0.454 kg].",
+      "by": "Dave Orton",
+      "at": 487.03,
+      "about": "propane-bottles",
+      "scope": "part",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "bottles-refillable",
+      "text": "The propane bottles are refillable.",
+      "by": "Dave Orton",
+      "at": 489.53,
+      "about": "propane-bottles",
+      "scope": "part",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "freezer-comparison",
+      "text": "Freezer is about twice the former Dometic freezer’s size.",
+      "by": "Dave Orton",
+      "at": 1150.37,
+      "about": "fridge",
+      "scope": "part",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "fridge-power-comparison",
+      "text": "Refrigerator uses about one-third less power than the former Dometic.",
+      "by": "Dave Orton",
+      "at": 1157.54,
+      "about": "fridge",
+      "scope": "part",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "fridge-added-insulation",
+      "text": "Added refrigerator insulation is 2½ inches [63.5 mm].",
+      "by": "Dave Orton",
+      "at": 1166.99,
+      "about": "fridge-insulation",
+      "scope": "part",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "fridge-voltage",
+      "text": "Refrigerator runs on 12-volt DC or 120-volt AC.",
+      "by": "Dave Orton",
+      "at": 1183.07,
+      "about": "fridge",
+      "scope": "part",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "outsourced-drawers",
+      "text": "Dovetail drawers were made by someone else.",
+      "by": "Dave Orton",
+      "at": 1799.73,
+      "about": "galley-drawers",
+      "scope": "part",
+      "text_source": "automatic captions"
+     }
+    ],
+    "figures": [],
+    "kinded": {},
+    "parts_counted": [
+     "outside-table",
+     "inside-table",
+     "galley-drawers",
+     "portable-stove",
+     "microwave",
+     "fridge",
+     "jar-rack",
+     "fridge-insulation",
+     "propane-bottles"
+    ],
+    "assignment": {
+     "fit": "strong",
+     "stance": "follows",
+     "basis": [
+      {
+       "at": 509,
+       "end": 519,
+       "words": "that I decided early on was to have the sink on in this location so when you're working at the sink and using the sink you can look out and see the the world with the slider door open it fill fresh"
+      }
+     ],
+     "why": "The sink was placed in the sliding doorway so that working at it he looks out at the world.",
+     "source": "gold-mapping"
+    }
+   }
+  ]
+ },
+ "synthesis": {
+  "written_by": "codex",
+  "instance_hash": "9e92a76348295e45",
+  "sentences": [
+   {
+    "text": "Both arrangements put an outward view at the sink, bringing it into kitchen work in a house and a campervan.",
+    "cites": [
+     "QHpo46tawBs/beth-kitchen-windows",
+     "h5L6TZdy_y0/galley"
+    ]
+   },
+   {
+    "text": "Beth describes windows onto a communal path, with vegetation preserving privacy while she stays connected to the community; Dave describes looking out at the world through the van’s open sliding door.",
+    "cites": [
+     "QHpo46tawBs/beth-kitchen-windows",
+     "h5L6TZdy_y0/galley"
+    ]
+   }
+  ],
+  "stale": true,
+  "published": true,
+  "rejected": [],
+  "changed_rows": [
+   "QHpo46tawBs/beth-kitchen-windows",
+   "h5L6TZdy_y0/galley"
+  ]
+ },
+ "aliases": [
+  {
+   "surface": "Two downstairs bedrooms with large windows",
+   "candidates": [
+    "QHpo46tawBs/beth-bedrooms"
+   ],
+   "reason": "The camera visits a room with a red bed and corner windows, then a second bedroom with a broad garden-facing window.",
+   "status": "proposed",
+   "titles": {
+    "QHpo46tawBs/beth-bedrooms": "Two downstairs bedrooms with large windows, Milagro Cohousing, Tucson"
+   }
+  },
+  {
+   "surface": "Saguaro retained immediately outside Beth’s bedroom",
+   "candidates": [
+    "QHpo46tawBs/retained-saguaro"
+   ],
+   "reason": "A large armed saguaro stands close to the house and fills the bedroom window view.",
+   "status": "proposed",
+   "titles": {
+    "QHpo46tawBs/retained-saguaro": "Saguaro retained immediately outside Beth’s bedroom, Milagro Cohousing, Tucson"
+   }
+  },
+  {
+   "surface": "Two large matching bathroom windows",
+   "candidates": [
+    "2twuMtzLv10/bathroom-windows"
+   ],
+   "reason": "Large white-framed windows brighten the bathroom, with trees visible through the bath-side glazing.",
+   "status": "proposed",
+   "titles": {
+    "2twuMtzLv10/bathroom-windows": "Two large matching bathroom windows, Margo’s self-built shed home"
+   }
+  },
+  {
+   "surface": "Tall divided window with dark curtains",
+   "candidates": [
+    "koKg8Hgz-mE/window"
+   ],
+   "reason": "A tall many-paned window overlooks the street with long dark curtains at its sides.",
+   "status": "proposed",
+   "titles": {
+    "koKg8Hgz-mE/window": "Tall divided window with dark curtains, Michel and Gaelle’s split-level Paris apartment"
+   }
+  },
+  {
+   "surface": "House windows facing greenhouse planting",
+   "candidates": [
+    "30ghnDOFbNQ/house-windows"
+   ],
+   "reason": "Marie says the family enjoys seeing the tomatoes they grew through these windows.",
+   "status": "proposed",
+   "titles": {
+    "30ghnDOFbNQ/house-windows": "House windows facing greenhouse planting, Marie and Charles’s greenhouse-enclosed summer house"
+   }
+  },
+  {
+   "surface": "Everyday contact with river and wildlife",
+   "candidates": [
+    "hiSjH9bk6bI/river-lifestyle"
+   ],
+   "reason": "The tour repeatedly looks through open and glazed windows onto water, passing boats and wildlife, and ends with Jérémie opening the lower lounge window.",
+   "status": "proposed",
+   "titles": {
+    "hiSjH9bk6bI/river-lifestyle": "Everyday contact with river and wildlife, Sara and Jérémie’s Panjab houseboat"
+   }
+  },
+  {
+   "surface": "Full-height study glazing and curtains",
+   "candidates": [
+    "4fEeh-8OFT8/study-glazing"
+   ],
+   "reason": "Leafy courtyard views are visible through the glass.",
+   "status": "proposed",
+   "titles": {
+    "4fEeh-8OFT8/study-glazing": "Full-height study glazing and curtains, An artist couple’s narrow Tokyo home"
+   }
+  },
+  {
+   "surface": "Low bedroom with garden-level views",
+   "candidates": [
+    "4fEeh-8OFT8/low-bedroom"
+   ],
+   "reason": "Masahiro and the resident describe seeing the plants at eye level while lying down.",
+   "status": "proposed",
+   "titles": {
+    "4fEeh-8OFT8/low-bedroom": "Low bedroom with garden-level views, An artist couple’s narrow Tokyo home"
+   }
+  },
+  {
+   "surface": "Broad garden-facing glazing with sheer curtains",
+   "candidates": [
+    "4fEeh-8OFT8/living-glazing"
+   ],
+   "reason": "A large glazed wall lights the seating area and overlooks leafy planting.",
+   "status": "proposed",
+   "titles": {
+    "4fEeh-8OFT8/living-glazing": "Broad garden-facing glazing with sheer curtains, An artist couple’s narrow Tokyo home"
+   }
+  },
+  {
+   "surface": "Broad living-room glazing with sheer curtains",
+   "candidates": [
+    "P1HCZA-BW9I/daylight"
+   ],
+   "reason": "Large glazed openings admit direct light and give views across the garden and horizon.",
+   "status": "proposed",
+   "titles": {
+    "P1HCZA-BW9I/daylight": "Broad living-room glazing with sheer curtains, A family’s Eaglemont brick home"
+   }
+  },
+  {
+   "surface": "Full-height black-framed landscape glazing",
+   "candidates": [
+    "RNbPNnAx9xE/full-height-glazing"
+   ],
+   "reason": "Long walls and gable ends have black-framed glazing with views into planting and trees.",
+   "status": "proposed",
+   "titles": {
+    "RNbPNnAx9xE/full-height-glazing": "Full-height black-framed landscape glazing, Steve Mallinger’s timber pavilion home"
+   }
+  },
+  {
+   "surface": "Glazed passages overlooking planted courtyards",
+   "candidates": [
+    "RNbPNnAx9xE/glazed-courtyard-links"
+   ],
+   "reason": "Black-framed passages look directly onto planted outdoor spaces and adjacent roofed areas.",
+   "status": "proposed",
+   "titles": {
+    "RNbPNnAx9xE/glazed-courtyard-links": "Glazed passages overlooking planted courtyards, Steve Mallinger’s timber pavilion home"
+   }
+  }
+ ],
+ "lineage": [],
+ "gloss": {
+  "text": "Windows facing a path let people at the sink see someone walking by.",
+  "evidence": {
+   "film": "QHpo46tawBs",
+   "at": 628.6,
+   "quote": "But yeah, the sinks and you know, large windows facing the path, so you can kind of see if there's someone walking by."
+  },
+  "status": "proposed"
+ },
+ "checks": [
+  {
+   "rule": "stale",
+   "where": "synthesis",
+   "message": "written from instance set 9e92a76348295e45, current is eab2935bccc8974d"
+  }
+ ]
+}

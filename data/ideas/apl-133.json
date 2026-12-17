@@ -1,0 +1,414 @@
+{
+ "id": "apl-133",
+ "kind": "pattern",
+ "title": "Staircase as a Stage",
+ "pattern": {
+  "id": "apl-133",
+  "number": 133,
+  "name": "Staircase as a Stage",
+  "band": "buildings",
+  "section": "Light and Space",
+  "confidence": "low",
+  "page": 637,
+  "problem": "A staircase is not just a way of getting from one floor to another. The stair is itself a space, a volume, a part of the building; and unless this space is made to live, it will be a dead spot, and work to disconnect the building and to tear its processes apart.",
+  "solution": "Place the main stair in a key position, central and visible. Treat the whole staircase as a room (or if it is outside, as a courtyard). Arrange it so that the stair and the room are one, with the stair coming down around one or two walls of the room. Flare out the bottom of the stair with open windows or balustrades and with wide steps so that the people coming down the stair become part of the action in the room while they are on the stair, and so that people below will naturally use the stair for seats.",
+  "url": "https://patternlanguage.cc/Patterns/Staircase-as-a-Stage-(133)",
+  "attribution": "Christopher Alexander, Sara Ishikawa, Murray Silverstein et al., A Pattern Language: Towns, Buildings, Construction (Oxford University Press, 1977); text via patternlanguage.cc, under its LICENSE",
+  "licence": "non-commercial, attribution",
+  "gloss": null,
+  "cite": "Christopher Alexander, Sara Ishikawa, Murray Silverstein et al., A Pattern Language: Towns, Buildings, Construction (Oxford University Press, 1977)",
+  "via": "https://patternlanguage.cc",
+  "licence_url": "https://patternlanguage.cc/LICENSE",
+  "orientation": false
+ },
+ "neighbours": {
+  "above": [
+   {
+    "id": "apl-110",
+    "number": 110,
+    "name": "Main Entrance",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Main-Entrance-(110)",
+    "said_by": [
+     "apl-133"
+    ],
+    "text": [
+     "if the entrances are in position - Main Entrance (110);"
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-131",
+    "number": 131,
+    "name": "The Flow Through Rooms",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/The-Flow-Through-Rooms-(131)",
+    "said_by": [
+     "apl-131",
+     "apl-133"
+    ],
+    "text": [
+     "Furnish them like rooms, with carpets, bookshelves, easy chairs and tables, filtered light, and do the same for Entrance Room (130) and Staircase as a Stage (133).",
+     "and the pattern of movement through the building is established - The Flow Through Rooms (131), Short Passages (132), the main stairs must be put in and given an appropriate social character."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-132",
+    "number": 132,
+    "name": "Short Passages",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Short-Passages-(132)",
+    "said_by": [
+     "apl-133"
+    ],
+    "text": [
+     "and the pattern of movement through the building is established - The Flow Through Rooms (131), Short Passages (132), the main stairs must be put in and given an appropriate social character."
+    ],
+    "places": [],
+    "both_here": []
+   }
+  ],
+  "below": [
+   {
+    "id": "apl-134",
+    "number": 134,
+    "name": "Zen View",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Zen-View-(134)",
+    "said_by": [
+     "apl-133",
+     "apl-134"
+    ],
+    "text": [
+     "provide a window or a view half-way up the stair, both to light the stair and to create a natural focus of attention - Zen View (134), Tapestry of Light and Dark (135);",
+     "It helps to place and detail Entrance Transition (112), Entrance Room (130), Short Passages (132), Staircase as a Stage (133) - and outside, Paths and Goals (120)."
+    ],
+    "places": [
+     {
+      "film": "P1HCZA-BW9I",
+      "title": "A family’s Eaglemont brick home",
+      "features": [
+       "views"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-135",
+    "number": 135,
+    "name": "Tapestry of Light and Dark",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Tapestry-of-Light-and-Dark-(135)",
+    "said_by": [
+     "apl-133",
+     "apl-135"
+    ],
+    "text": [
+     "provide a window or a view half-way up the stair, both to light the stair and to create a natural focus of attention - Zen View (134), Tapestry of Light and Dark (135);",
+     "passages, entrances, stairs arc given their rough position by The Flow Through Rooms (131), Short Passages (132), Staircase as a Stage (133), Zen View (134)."
+    ],
+    "places": [
+     {
+      "film": "koKg8Hgz-mE",
+      "title": "Michel and Gaelle’s split-level Paris apartment",
+      "features": [
+       "floor-setback"
+      ]
+     }
+    ],
+    "both_here": [
+     {
+      "film": "koKg8Hgz-mE",
+      "title": "Michel and Gaelle’s split-level Paris apartment"
+     }
+    ]
+   },
+   {
+    "id": "apl-125",
+    "number": 125,
+    "name": "Stair Seats",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Stair-Seats-(125)",
+    "said_by": [
+     "apl-133"
+    ],
+    "text": [
+     "Treat the bottom steps as Stair Seats (125);"
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-191",
+    "number": 191,
+    "name": "The Shape of Indoor Space",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/The-Shape-of-Indoor-Space-(191)",
+    "said_by": [
+     "apl-133"
+    ],
+    "text": [
+     "Get the final shape of the staircase room and the beginnings of its construction from The Shape of Indoor Space (191) ..."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-195",
+    "number": 195,
+    "name": "Staircase Volume",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Staircase-Volume-(195)",
+    "said_by": [
+     "apl-133",
+     "apl-195"
+    ],
+    "text": [
+     "remember to calculate the length and shape of the stair while you are working out its position - Staircase Volume (195).",
+     "Staircase as a Stage (133) and Open Stairs (158) will tell you roughly where to place the various stairs, both indoors and outdoors."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-228",
+    "number": 228,
+    "name": "Stair Vault",
+    "band": "construction",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Stair-Vault-(228)",
+    "said_by": [
+     "apl-228"
+    ],
+    "text": [
+     "this pattern helps complete the rough shape and location of stairs given by Staircase as a Stage (133) and by Staircase Volume (195)."
+    ],
+    "places": [],
+    "both_here": []
+   }
+  ]
+ },
+ "terms": null,
+ "term_group": null,
+ "aliases_from_vocabulary": [],
+ "computed": {
+  "built": "2026-12-17T13:49:59",
+  "instance_hash": "7601892721925937",
+  "counts": {
+   "instances": 1,
+   "places": 1,
+   "climate_classes": 1,
+   "climates": [
+    "Cfb"
+   ],
+   "places_without_climate": 0,
+   "cost_stated_for_instance": 0,
+   "running_cost_stated": 0,
+   "place_build_cost_stated": 0,
+   "claims": 5,
+   "claims_with_kind": 5,
+   "instances_with_no_claim": 0,
+   "seen_and_said": 1,
+   "seen_only": 0,
+   "said_only": 0,
+   "not_current": 0,
+   "follows": 1,
+   "departs": 0
+  },
+  "places": [
+   {
+    "film": "koKg8Hgz-mE",
+    "title": "Michel and Gaelle’s split-level Paris apartment",
+    "where": "Montparnasse, France",
+    "country": "France",
+    "film_year": "2016",
+    "channel": "Kirsten Dirksen",
+    "derived": {
+     "climate": {
+      "koppen": "Cfb",
+      "name": "temperate oceanic"
+     },
+     "rain_mm": 632,
+     "zone": "8b",
+     "elevation_m": 59,
+     "from": "Montparnasse, Paris, Ile-de-France, Metropolitan France, 75006, France",
+     "note": "Derived from the location the film discloses, not stated by the film."
+    },
+    "figures": {},
+    "claims_total": 78,
+    "claims_with_kind": 78,
+    "link": "?property=koKg8Hgz-mE"
+   }
+  ],
+  "instances": [
+   {
+    "id": "koKg8Hgz-mE/circulation",
+    "film": "koKg8Hgz-mE",
+    "feature": "circulation",
+    "title": "Staircase integrated with living platforms",
+    "place_title": "Converted concierge apartment and cellar",
+    "part_of": {
+     "id": "apartment",
+     "title": "Michel and Gaelle’s split-level apartment"
+    },
+    "phase": "current",
+    "category": "Structure",
+    "terms": [
+     "stair"
+    ],
+    "evidence_status": "visual_and_spoken",
+    "seen_or_said": "seen and said",
+    "description": "Jérôme Vinçon made the stair landings into places to live, allowing the staircase and its associated spaces to occupy almost the whole room width. Moving between floors therefore also means passing through the living spaces, with views between the kitchen, sitting area and bathroom. Jérôme describes the resulting glimpses of legs and bodies as part of the experience of the apartment, including exposure while showering; the openness gives up visual privacy.",
+    "unknown": "No dimensioned drawing, guard specification or construction sequence is supplied.",
+    "thumbnail": "review/koKg8Hgz-mE/sample-0028.jpg",
+    "moments": {
+     "frames": [
+      85.0,
+      253.5,
+      657.0
+     ],
+     "spoken": [
+      [
+       54.2,
+       78.92
+      ]
+     ]
+    },
+    "claims": [
+     {
+      "id": "k-02",
+      "text": "Jérôme made the stair landing an inhabited space instead of treating the staircase and landing as separate elements.",
+      "by": "Jérôme Vinçon",
+      "at": 54.199,
+      "about": "circulation",
+      "scope": "feature",
+      "kind": "alternative",
+      "kind_group": "why",
+      "doubt": "The caption says “shutters”; the precise staircase element being contrasted is unclear.",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "k-03",
+      "text": "The staircase takes almost the entire room width, becoming both circulation and a space in its own right.",
+      "by": "Jérôme Vinçon",
+      "at": 71.759,
+      "about": "circulation",
+      "scope": "feature",
+      "kind": "method",
+      "kind_group": "how",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "k-25",
+      "text": "Removing 10 cm from the narrow stair passage would leave insufficient room for Jérôme’s shoulders.",
+      "by": "Jérôme Vinçon",
+      "at": 699.16,
+      "about": "lower-stair",
+      "scope": "part",
+      "kind": "reason",
+      "kind_group": "why",
+      "quantity": {
+       "value": 10,
+       "unit": "cm",
+       "of": "length"
+      },
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "k-27",
+      "text": "Jérôme designed the staircase so his head fits exactly between its two steel stringers.",
+      "by": "Jérôme Vinçon",
+      "at": 723.519,
+      "about": "upper-stair",
+      "scope": "part",
+      "kind": "reason",
+      "kind_group": "why",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "k-39",
+      "text": "The open circulation can expose someone’s legs or their naked body while showering.",
+      "by": "Jérôme Vinçon",
+      "at": 979.24,
+      "about": "circulation",
+      "scope": "feature",
+      "kind": "household",
+      "kind_group": "living",
+      "doubt": "The caption garbles the end of the showering example, but the description of bodily visibility is clear.",
+      "text_source": "automatic captions"
+     }
+    ],
+    "figures": [
+     {
+      "id": "k-25",
+      "text": "Removing 10 cm from the narrow stair passage would leave insufficient room for Jérôme’s shoulders.",
+      "by": "Jérôme Vinçon",
+      "at": 699.16,
+      "about": "lower-stair",
+      "scope": "part",
+      "kind": "reason",
+      "kind_group": "why",
+      "quantity": {
+       "value": 10,
+       "unit": "cm",
+       "of": "length"
+      },
+      "text_source": "automatic captions"
+     }
+    ],
+    "kinded": {
+     "how": [
+      "k-03"
+     ],
+     "living": [
+      "k-39"
+     ],
+     "why": [
+      "k-02",
+      "k-25",
+      "k-27"
+     ]
+    },
+    "parts_counted": [
+     "upper-stair",
+     "lower-stair"
+    ],
+    "assignment": {
+     "fit": "strong",
+     "stance": "follows",
+     "basis": [
+      {
+       "at": 54,
+       "end": 79,
+       "words": "'m the opposite of building a staircase with shutters and a landing, but rather making the landing a space. That's still a counterintuitive thought. Sometimes you think of the staircase you might have in a building, and so I went here. It takes up almost the entire width of the room, the staircase, but it becomes the circulation, it becomes an autonomous space."
+      }
+     ],
+     "why": "The architect made the stairs an inhabited part of the living space rather than a closed stair.",
+     "source": "gold-mapping"
+    }
+   }
+  ]
+ },
+ "checks": []
+}

@@ -1,0 +1,1022 @@
+{
+ "id": "apl-37",
+ "kind": "pattern",
+ "title": "House Cluster",
+ "pattern": {
+  "id": "apl-37",
+  "number": 37,
+  "name": "House Cluster",
+  "band": "towns",
+  "section": "Housing Clusters",
+  "confidence": "high",
+  "page": 197,
+  "problem": "People will not feel comfortable in their houses unless a group of houses forms a cluster, with the public land between them jointly owned by all the householders.",
+  "solution": "Arrange houses to form very rough, but identifiable clusters of 8 to 12 households around some common land and paths. Arrange the clusters so that anyone can walk through them, without feeling like a trespasser.",
+  "url": "https://patternlanguage.cc/Patterns/House-Cluster-(37)",
+  "attribution": "Christopher Alexander, Sara Ishikawa, Murray Silverstein et al., A Pattern Language: Towns, Buildings, Construction (Oxford University Press, 1977); text via patternlanguage.cc, under its LICENSE",
+  "licence": "non-commercial, attribution",
+  "gloss": null,
+  "cite": "Christopher Alexander, Sara Ishikawa, Murray Silverstein et al., A Pattern Language: Towns, Buildings, Construction (Oxford University Press, 1977)",
+  "via": "https://patternlanguage.cc",
+  "licence_url": "https://patternlanguage.cc/LICENSE",
+  "orientation": false
+ },
+ "neighbours": {
+  "above": [
+   {
+    "id": "apl-68",
+    "number": 68,
+    "name": "Connected Play",
+    "band": "towns",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Connected-Play-(68)",
+    "said_by": [
+     "apl-68"
+    ],
+    "text": [
+     "Do this by connecting several House Cluster (37) with Green Streets (51) and safe paths."
+    ],
+    "places": [
+     {
+      "film": "QHpo46tawBs",
+      "title": "Milagro Cohousing, Tucson",
+      "features": [
+       "pedestrian-paths"
+      ]
+     }
+    ],
+    "both_here": [
+     {
+      "film": "QHpo46tawBs",
+      "title": "Milagro Cohousing, Tucson"
+     }
+    ]
+   },
+   {
+    "id": "apl-5",
+    "number": 5,
+    "name": "Lace of Country Streets",
+    "band": "towns",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Lace-of-Country-Streets-(5)",
+    "said_by": [
+     "apl-5"
+    ],
+    "text": [
+     "arrange the half acre lots to form clusters of houses and neighborhoods, even when they are rather spread out -- Identifiable Neighborhood (14), House Cluster (37)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-7",
+    "number": 7,
+    "name": "The Countryside",
+    "band": "towns",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/The-Countryside-(7)",
+    "said_by": [
+     "apl-7"
+    ],
+    "text": [
+     "Within each natural preserve, we imagine a limited number of houses -- House Cluster (37) -- with access on unpaved country lanes -- Green Streets (51) ..."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-8",
+    "number": 8,
+    "name": "Mosaic of Subcultures",
+    "band": "towns",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Mosaic-of-Subcultures-(8)",
+    "said_by": [
+     "apl-8"
+    ],
+    "text": [
+     "the largest perhaps as much as a quarter of a mile -- Community of 7000 (12), Identifiable Neighborhood (14), House Cluster (37)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-14",
+    "number": 14,
+    "name": "Identifiable Neighborhood",
+    "band": "towns",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Identifiable-Neighborhood-(14)",
+    "said_by": [
+     "apl-14",
+     "apl-37"
+    ],
+    "text": [
+     "and arrange houses and workshops within the neighborhood in clusters of about a dozen at a time -- House Cluster (37), Work Community (41) ...",
+     "the fundamental unit of organization within the neighborhood - Identifiable Neighborhood (14) - is the cluster of a dozen houses."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-29",
+    "number": 29,
+    "name": "Density Rings",
+    "band": "towns",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Density-Rings-(29)",
+    "said_by": [
+     "apl-29",
+     "apl-37"
+    ],
+    "text": [
+     "Within the rings of density, encourage housing to take the form of housing clusters -- self-governing cooperatives of 8 to 15 households, their physical size varying according to the density -- House Cluster (37).",
+     "By varying the density and composition of different clusters, this pattern may also help to generate the Density Rings (29), Household Mix (35), and Degrees of Publicness (36)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-35",
+    "number": 35,
+    "name": "Household Mix",
+    "band": "towns",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Household-Mix-(35)",
+    "said_by": [
+     "apl-37"
+    ],
+    "text": [
+     "By varying the density and composition of different clusters, this pattern may also help to generate the Density Rings (29), Household Mix (35), and Degrees of Publicness (36)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-36",
+    "number": 36,
+    "name": "Degrees of Publicness",
+    "band": "towns",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Degrees-of-Publicness-(36)",
+    "said_by": [
+     "apl-36",
+     "apl-37"
+    ],
+    "text": [
+     "Within a neighborhood, place higher density clusters along the busier streets - Housing Hill (39), Row Houses (38), and lower density clusters along the backwaters House Cluster (37), Row Houses (38).",
+     "By varying the density and composition of different clusters, this pattern may also help to generate the Density Rings (29), Household Mix (35), and Degrees of Publicness (36)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-38",
+    "number": 38,
+    "name": "Row Houses",
+    "band": "towns",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Row-Houses-(38)",
+    "said_by": [
+     "apl-38"
+    ],
+    "text": [
+     "In other respects build row houses in clusters House Cluster (37), Building Complex (95) ..."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-47",
+    "number": 47,
+    "name": "Health Center",
+    "band": "towns",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Health-Center-(47)",
+    "said_by": [
+     "apl-47"
+    ],
+    "text": [
+     "If there are several houses in one area, treat them as a cluster or as a row -- House Cluster (37), Row Houses (38) ..."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-48",
+    "number": 48,
+    "name": "Housing In Between",
+    "band": "towns",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Housing-In-Between-(48)",
+    "said_by": [
+     "apl-48"
+    ],
+    "text": [
+     "If there are several houses in one area, treat them as a cluster or as a row -- House Cluster (37), Row Houses (38)."
+    ],
+    "places": [],
+    "both_here": []
+   }
+  ],
+  "below": [
+   {
+    "id": "apl-79",
+    "number": 79,
+    "name": "Your Own Home",
+    "band": "towns",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Your-Own-Home-(79)",
+    "said_by": [
+     "apl-37"
+    ],
+    "text": [
+     "keep parking in Small Parking Lots (103),and make the houses in the cluster suit the households which will live there - The Family (75), House for a Small Family (76), House for a Couple (77), House for One Person (78), Your Own Home (79)."
+    ],
+    "places": [
+     {
+      "film": "LZ6u1AXCefQ",
+      "title": "Jason & Sunni’s cordwood home",
+      "features": [
+       "main-house"
+      ]
+     },
+     {
+      "film": "QHpo46tawBs",
+      "title": "Milagro Cohousing, Tucson",
+      "features": [
+       "individual-home-ownership"
+      ]
+     },
+     {
+      "film": "2twuMtzLv10",
+      "title": "Margo’s self-built shed home",
+      "features": [
+       "shed-house"
+      ]
+     }
+    ],
+    "both_here": [
+     {
+      "film": "QHpo46tawBs",
+      "title": "Milagro Cohousing, Tucson"
+     }
+    ]
+   },
+   {
+    "id": "apl-175",
+    "number": 175,
+    "name": "Greenhouse",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Greenhouse-(175)",
+    "said_by": [
+     "apl-175"
+    ],
+    "text": [
+     "In a House Cluster (37) or a Work Community (41), this workshop makes an essential contribution to the Common Land (67)."
+    ],
+    "places": [
+     {
+      "film": "aucsiGWbEyU",
+      "title": "Mathieu Munsch's earth-and-straw house",
+      "features": [
+       "sunken-greenhouse"
+      ]
+     },
+     {
+      "film": "efI77fzBgvg",
+      "title": "Greater World’s Earthship community",
+      "features": [
+       "simple-greenhouse-zone",
+       "global-greenhouse-partition",
+       "food-inner-planting"
+      ]
+     },
+     {
+      "film": "30ghnDOFbNQ",
+      "title": "Marie and Charles’s greenhouse-enclosed summer house",
+      "features": [
+       "greenhouse",
+       "greenhouse-crops"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-67",
+    "number": 67,
+    "name": "Common Land",
+    "band": "towns",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Common-Land-(67)",
+    "said_by": [
+     "apl-37",
+     "apl-67"
+    ],
+    "text": [
+     "Always provide common land between the houses - Common Land (67) and a shared common workshop Home Workshop (157).",
+     "Once it is defined, the individual buildings of the cluster form around it - House Cluster (37), Row Houses (38), Housing Hill (39), Work Community (41)."
+    ],
+    "places": [
+     {
+      "film": "QHpo46tawBs",
+      "title": "Milagro Cohousing, Tucson",
+      "features": [
+       "common-lawn"
+      ]
+     }
+    ],
+    "both_here": [
+     {
+      "film": "QHpo46tawBs",
+      "title": "Milagro Cohousing, Tucson"
+     }
+    ]
+   },
+   {
+    "id": "apl-76",
+    "number": 76,
+    "name": "House for a Small Family",
+    "band": "towns",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/House-for-a-Small-Family-(76)",
+    "said_by": [
+     "apl-37",
+     "apl-76"
+    ],
+    "text": [
+     "keep parking in Small Parking Lots (103),and make the houses in the cluster suit the households which will live there - The Family (75), House for a Small Family (76), House for a Couple (77), House for One Person (78), Your Own Home (79).",
+     "in any case, at the very least, form the beginning of a House Cluster (37)."
+    ],
+    "places": [
+     {
+      "film": "QHpo46tawBs",
+      "title": "Milagro Cohousing, Tucson",
+      "features": [
+       "beth-compact-home"
+      ]
+     }
+    ],
+    "both_here": [
+     {
+      "film": "QHpo46tawBs",
+      "title": "Milagro Cohousing, Tucson"
+     }
+    ]
+   },
+   {
+    "id": "apl-78",
+    "number": 78,
+    "name": "House for One Person",
+    "band": "towns",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/House-for-One-Person-(78)",
+    "said_by": [
+     "apl-37"
+    ],
+    "text": [
+     "keep parking in Small Parking Lots (103),and make the houses in the cluster suit the households which will live there - The Family (75), House for a Small Family (76), House for a Couple (77), House for One Person (78), Your Own Home (79)."
+    ],
+    "places": [
+     {
+      "film": "2twuMtzLv10",
+      "title": "Margo’s self-built shed home",
+      "features": [
+       "shed-house"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-157",
+    "number": 157,
+    "name": "Home Workshop",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Home-Workshop-(157)",
+    "said_by": [
+     "apl-37",
+     "apl-157"
+    ],
+    "text": [
+     "Always provide common land between the houses - Common Land (67) and a shared common workshop Home Workshop (157).",
+     "at the center of each House Cluster (37) and in Your Own Home (79) there needs to be one room or outbuilding, which is freely attached and accessible from the outside."
+    ],
+    "places": [
+     {
+      "film": "4fEeh-8OFT8",
+      "title": "An artist couple’s narrow Tokyo home",
+      "features": [
+       "artist-practice"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-178",
+    "number": 178,
+    "name": "Compost",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Compost-(178)",
+    "said_by": [
+     "apl-178"
+    ],
+    "text": [
+     "and this nourishment, in the form of compost, can only be created when the garbage and the wastes from the individual houses and House Cluster (37) and from the Animals (74) are properly organized."
+    ],
+    "places": [
+     {
+      "film": "30ghnDOFbNQ",
+      "title": "Marie and Charles’s greenhouse-enclosed summer house",
+      "features": [
+       "composting"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-35",
+    "number": 35,
+    "name": "Household Mix",
+    "band": "towns",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Household-Mix-(35)",
+    "said_by": [
+     "apl-35"
+    ],
+    "text": [
+     "the mix of households in an area does almost more than anything else to generate, or destroy, the character of an Identifiable Neighborhood (14), of a House Cluster (37), of a Work Community (41), or, most generally of all, of a Life Cycle (26)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-36",
+    "number": 36,
+    "name": "Degrees of Publicness",
+    "band": "towns",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Degrees-of-Publicness-(36)",
+    "said_by": [
+     "apl-37"
+    ],
+    "text": [
+     "Arrange paths clearly - Circulation Realms (98) - and lay these paths out in such a way that they create busier paths and backwaters, even within the cluster - Degrees of Publicness (36);"
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-38",
+    "number": 38,
+    "name": "Row Houses",
+    "band": "towns",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Row-Houses-(38)",
+    "said_by": [
+     "apl-37",
+     "apl-38"
+    ],
+    "text": [
+     "at higher densities, modify the cluster with the additional structure given by Row Houses (38) or Housing Hill (39).",
+     "in certain parts of a community, the detached homes and gardens of a House Cluster (37) will not work, because they are not dense enough to generate the denser parts of Density Rings (29) and Degrees of Publicness (36)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-39",
+    "number": 39,
+    "name": "Housing Hill",
+    "band": "towns",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Housing-Hill-(39)",
+    "said_by": [
+     "apl-37"
+    ],
+    "text": [
+     "at higher densities, modify the cluster with the additional structure given by Row Houses (38) or Housing Hill (39)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-48",
+    "number": 48,
+    "name": "Housing In Between",
+    "band": "towns",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Housing-In-Between-(48)",
+    "said_by": [
+     "apl-48"
+    ],
+    "text": [
+     "most housing is in residential neighborhoods, and in the clusters within neighborhoods -- Identifiable Neighborhood (14), House Cluster (37);"
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-49",
+    "number": 49,
+    "name": "Looped Local Roads",
+    "band": "towns",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Looped-Local-Roads-(49)",
+    "said_by": [
+     "apl-49"
+    ],
+    "text": [
+     "assume that neighborhoods, house clusters, work communities, and major roads are more or less defined -- Local Transport Areas (11), Identifiable Neighborhood (14), Parallel Roads (23), House Cluster (37), Work Community (41)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-53",
+    "number": 53,
+    "name": "Main Gateways",
+    "band": "towns",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Main-Gateways-(53)",
+    "said_by": [
+     "apl-53"
+    ],
+    "text": [
+     "There are neighborhoods -- Identifiable Neighborhood (14), clusters -- House Cluster (37), communities of work -- Work Community (41);"
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-71",
+    "number": 71,
+    "name": "Still Water",
+    "band": "towns",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Still-Water-(71)",
+    "said_by": [
+     "apl-71"
+    ],
+    "text": [
+     "It also helps to differentiate the public space in House Cluster (37), Work Community (41), Health Center (47), Common Land (67), Local Sports (72)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-75",
+    "number": 75,
+    "name": "The Family",
+    "band": "towns",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/The-Family-(75)",
+    "said_by": [
+     "apl-37",
+     "apl-75"
+    ],
+    "text": [
+     "keep parking in Small Parking Lots (103),and make the houses in the cluster suit the households which will live there - The Family (75), House for a Small Family (76), House for a Couple (77), House for One Person (78), Your Own Home (79).",
+     "If you place it properly, this house can help to form a cluster, or a row of houses, or a hill of houses - House Cluster (37), Row Houses (38), Housing Hill (39) - or it can help to keep a working community alive - Housing In Between (48)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-77",
+    "number": 77,
+    "name": "House for a Couple",
+    "band": "towns",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/House-for-a-Couple-(77)",
+    "said_by": [
+     "apl-37",
+     "apl-77"
+    ],
+    "text": [
+     "keep parking in Small Parking Lots (103),and make the houses in the cluster suit the households which will live there - The Family (75), House for a Small Family (76), House for a Couple (77), House for One Person (78), Your Own Home (79).",
+     "If this can not be so, try to build the house for the couple in such a way as to tie it together with some other households, to form the beginnings of a group household, or, if this fails, at least to form the beginnings of a House Cluster (37)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-98",
+    "number": 98,
+    "name": "Circulation Realms",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Circulation-Realms-(98)",
+    "said_by": [
+     "apl-37"
+    ],
+    "text": [
+     "Arrange paths clearly - Circulation Realms (98) - and lay these paths out in such a way that they create busier paths and backwaters, even within the cluster - Degrees of Publicness (36);"
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-103",
+    "number": 103,
+    "name": "Small Parking Lots",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Small-Parking-Lots-(103)",
+    "said_by": [
+     "apl-37",
+     "apl-103"
+    ],
+    "text": [
+     "keep parking in Small Parking Lots (103),and make the houses in the cluster suit the households which will live there - The Family (75), House for a Small Family (76), House for a Couple (77), House for One Person (78), Your Own Home (79).",
+     "since a small parking lot is a kind of gateway - the place - where you leave your car, and enter a pedestrian realm - this pattern helps to complete Shopping Street (32), House Cluster (37), Work Community (41), Green Streets (51), Main Gateways (53), Circulation Realms (98), and any other areas which need small and convenient amounts of parking."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-111",
+    "number": 111,
+    "name": "Half-Hidden Garden",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Half-Hidden-Garden-(111)",
+    "said_by": [
+     "apl-111"
+    ],
+    "text": [
+     "this pattern helps to form the fundamental layout of House Cluster (37), Row Houses (38), Work Community (41), Your Own Home (79), and Building Complex (95), because it influences the relative position of the buildings and their gardens."
+    ],
+    "places": [],
+    "both_here": []
+   }
+  ]
+ },
+ "terms": null,
+ "term_group": null,
+ "aliases_from_vocabulary": [],
+ "computed": {
+  "built": "2026-12-17T13:49:59",
+  "instance_hash": "7b78546bedca851f",
+  "counts": {
+   "instances": 1,
+   "places": 1,
+   "climate_classes": 1,
+   "climates": [
+    "BWh"
+   ],
+   "places_without_climate": 0,
+   "cost_stated_for_instance": 0,
+   "running_cost_stated": 0,
+   "place_build_cost_stated": 0,
+   "claims": 5,
+   "claims_with_kind": 4,
+   "instances_with_no_claim": 0,
+   "seen_and_said": 1,
+   "seen_only": 0,
+   "said_only": 0,
+   "not_current": 0,
+   "follows": 1,
+   "departs": 0
+  },
+  "places": [
+   {
+    "film": "QHpo46tawBs",
+    "title": "Milagro Cohousing, Tucson",
+    "where": "Arizona, United States",
+    "country": "United States",
+    "film_year": "2026",
+    "channel": "Kirsten Dirksen",
+    "derived": {
+     "climate": {
+      "koppen": "BWh",
+      "name": "hot desert"
+     },
+     "rain_mm": 318,
+     "zone": "9b",
+     "elevation_m": 722,
+     "from": "Tucson, Pima County, Arizona, United States",
+     "note": "Derived from the location the film discloses, not stated by the film."
+    },
+    "figures": {
+     "count": [
+      {
+       "id": "k-06",
+       "text": "The founders initially considered putting their two houses on a shared piece of land.",
+       "by": "unnamed speaker",
+       "at": 115.96,
+       "about": null,
+       "scope": "place",
+       "kind": "alternative",
+       "kind_group": "why",
+       "quantity": {
+        "value": 2,
+        "unit": "home",
+        "of": "count"
+       },
+       "text_source": "automatic captions"
+      }
+     ],
+     "age": [
+      {
+       "id": "k-11",
+       "text": "A resident reports living here for 23 years.",
+       "by": "unnamed speaker",
+       "at": 177.88,
+       "about": null,
+       "scope": "place",
+       "kind": "time",
+       "kind_group": "relied on",
+       "quantity": {
+        "value": 23,
+        "unit": "year",
+        "of": "age"
+       },
+       "text_source": "automatic captions"
+      },
+      {
+       "id": "k-12",
+       "text": "A resident moved from Wisconsin, having drawn communities as a child and fallen in love with the Sonoran Desert at age five.",
+       "by": "unnamed speaker",
+       "at": 177.88,
+       "about": null,
+       "scope": "place",
+       "kind": "household",
+       "kind_group": "living",
+       "quantity": {
+        "value": 5,
+        "unit": "year",
+        "of": "age"
+       },
+       "text_source": "automatic captions"
+      },
+      {
+       "id": "k-25",
+       "text": "Beth’s family moved here when her daughter was nine years old.",
+       "by": "Beth",
+       "at": 398.24,
+       "about": null,
+       "scope": "place",
+       "kind": "household",
+       "kind_group": "living",
+       "quantity": {
+        "value": 9,
+        "unit": "year",
+        "of": "age"
+       },
+       "text_source": "automatic captions"
+      },
+      {
+       "id": "k-56",
+       "text": "A resident raised her children in the Midwest and moved to Tucson at age 44, later growing to love it.",
+       "by": "unnamed speaker",
+       "at": 841.52,
+       "about": null,
+       "scope": "place",
+       "kind": "household",
+       "kind_group": "living",
+       "quantity": {
+        "value": 44,
+        "unit": "year",
+        "of": "age"
+       },
+       "text_source": "automatic captions"
+      }
+     ],
+     "build time": [
+      {
+       "id": "k-87",
+       "text": "The description says 28 households have spent 28 years building the community.",
+       "by": "Kirsten Dirksen",
+       "at": null,
+       "about": null,
+       "scope": "place",
+       "kind": "time",
+       "kind_group": "relied on",
+       "doubt": "The description’s 28-year account differs from the film’s 1993 starting point; the periods described may be different.",
+       "quantity": {
+        "value": 28,
+        "unit": "year",
+        "of": "build time"
+       }
+      }
+     ]
+    },
+    "claims_total": 104,
+    "claims_with_kind": 102,
+    "link": "?property=QHpo46tawBs"
+   }
+  ],
+  "instances": [
+   {
+    "id": "QHpo46tawBs/clustered-households",
+    "film": "QHpo46tawBs",
+    "feature": "clustered-households",
+    "title": "Clustered homes around shared pedestrian spaces",
+    "place_title": "Milagro Cohousing",
+    "part_of": null,
+    "phase": "current",
+    "category": "Community",
+    "terms": [],
+    "evidence_status": "visual_and_spoken",
+    "seen_or_said": "seen and said",
+    "description": "Milagro brings 28 households together around shared pedestrian spaces, according to the film’s description. The founders chose closely grouped homes to make everyday contact with neighbors part of life while leaving more desert undeveloped, instead of following the surrounding pattern of one house per three acres [1.2 ha].",
+    "unknown": "The film does not establish occupancy at filming, household boundaries or the legal ownership structure of shared land.",
+    "thumbnail": "review/QHpo46tawBs/sample-0262.jpg",
+    "moments": {
+     "frames": [
+      191.3,
+      910.57
+     ],
+     "spoken": [
+      [
+       910,
+       921
+      ]
+     ]
+    },
+    "claims": [
+     {
+      "id": "f-01",
+      "text": "The houses facing north have deeper porches.",
+      "by": "Beth",
+      "at": 481.32,
+      "about": "clustered-households",
+      "scope": "feature",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "k-40",
+      "text": "Residents own their individual houses while also having communal space.",
+      "by": "Beth",
+      "at": 620.84,
+      "about": "individual-home-ownership",
+      "scope": "part",
+      "kind": "land",
+      "kind_group": "relied on",
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "k-60",
+      "text": "The founders wanted clustered homes to build community and retain desert rather than the area’s usual one house per three acres.",
+      "by": "unnamed speaker",
+      "at": 910.72,
+      "about": "clustered-households",
+      "scope": "feature",
+      "kind": "alternative",
+      "kind_group": "why",
+      "quantity": {
+       "value": 3,
+       "unit": "acre",
+       "of": "threshold",
+       "per": "home"
+      },
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "household-count",
+      "text": "28 households",
+      "by": "Kirsten Dirksen",
+      "at": null,
+      "about": "clustered-households",
+      "scope": "feature",
+      "kind": "fact",
+      "kind_group": "what",
+      "quantity": {
+       "value": 28,
+       "unit": "household",
+       "of": "count"
+      }
+     },
+     {
+      "id": "borrowed-tools",
+      "text": "Borrowed tools among the community benefits",
+      "by": "Kirsten Dirksen",
+      "at": null,
+      "about": "shared-tool-borrowing",
+      "scope": "part",
+      "kind": "household",
+      "kind_group": "living"
+     }
+    ],
+    "figures": [
+     {
+      "id": "k-60",
+      "text": "The founders wanted clustered homes to build community and retain desert rather than the area’s usual one house per three acres.",
+      "by": "unnamed speaker",
+      "at": 910.72,
+      "about": "clustered-households",
+      "scope": "feature",
+      "kind": "alternative",
+      "kind_group": "why",
+      "quantity": {
+       "value": 3,
+       "unit": "acre",
+       "of": "threshold",
+       "per": "home"
+      },
+      "text_source": "automatic captions"
+     },
+     {
+      "id": "household-count",
+      "text": "28 households",
+      "by": "Kirsten Dirksen",
+      "at": null,
+      "about": "clustered-households",
+      "scope": "feature",
+      "kind": "fact",
+      "kind_group": "what",
+      "quantity": {
+       "value": 28,
+       "unit": "household",
+       "of": "count"
+      }
+     }
+    ],
+    "kinded": {
+     "living": [
+      "borrowed-tools"
+     ],
+     "relied on": [
+      "k-40"
+     ],
+     "what": [
+      "household-count"
+     ],
+     "why": [
+      "k-60"
+     ]
+    },
+    "parts_counted": [
+     "individual-home-ownership",
+     "shared-tool-borrowing"
+    ],
+    "assignment": {
+     "fit": "strong",
+     "stance": "follows",
+     "basis": [
+      {
+       "claim": {
+        "id": "k-60",
+        "text": "The founders wanted clustered homes to build community and retain desert rather than the area’s usual one house per three acres.",
+        "by": "unnamed speaker",
+        "at": 910.72,
+        "about": "clustered-households",
+        "scope": "feature",
+        "kind": "alternative",
+        "kind_group": "why",
+        "quantity": {
+         "value": 3,
+         "unit": "acre",
+         "of": "threshold",
+         "per": "home"
+        },
+        "text_source": "automatic captions"
+       }
+      }
+     ],
+     "why": "Homes are grouped tightly around shared ground on purpose, to make community and leave the desert open.",
+     "source": "gold-mapping"
+    }
+   }
+  ]
+ },
+ "checks": []
+}

@@ -1,0 +1,73 @@
+{
+ "note": "TRIAL (plan D12, D16), 4 Oct 2026: the vocabulary for a claim's `kind` (docs/ontology.md). `kind` says what a statement does for a reader judging whether the place would work for them: a plain fact, the reason behind a choice, how it was done, what the place relied on to exist, what living with it is like, or what the speaker tells others. It is asserted because nothing else in the record can derive it. `topic` stays the subject area a theme is made of (law). Groups are what a place-level account is derived from: `relied on` answers what it took, `living` answers what it is like to live with, and the overview can name a group member nobody spoke of. One value per claim; when two fit, `ties` decides.",
+ "kinds": {
+  "fact": {
+   "group": "what",
+   "means": "what is there or what happened, with no reason, condition or outcome in it: a size, a count, a material, an event"
+  },
+  "reason": {
+   "group": "why",
+   "means": "why a choice was made, why something works or fails, what it is for; the statement carries its because"
+  },
+  "alternative": {
+   "group": "why",
+   "means": "an option weighed and not taken, or the usual way the speaker departed from, with what it would have cost or meant"
+  },
+  "method": {
+   "group": "how",
+   "means": "how something was done or is done: steps, sequence, technique, the tool in use"
+  },
+  "money": {
+   "group": "relied on",
+   "means": "where the money came from and what it did and did not pay for: savings, a pension, a loan, a mortgage or none, income during the build, sweat equity"
+  },
+  "land": {
+   "group": "relied on",
+   "means": "how the land or home was found, bought, held, shared, divided or sold: tenure, title, lots, swaps, leases, resale"
+  },
+  "labour": {
+   "group": "relied on",
+   "means": "who did the work and how much of it: the owners alone, family, friends, hired trades, a company, a community; hours, days, years given"
+  },
+  "skill": {
+   "group": "relied on",
+   "means": "what the builders knew and where it came from: upbringing, trade, training, books, mentors, a tradition or precedent the technique descends from, or the lack of any"
+  },
+  "sourcing": {
+   "group": "relied on",
+   "means": "where materials, tools and equipment came from: the land itself, salvage, gifts, trade, purchase"
+  },
+  "time": {
+   "group": "relied on",
+   "means": "how long the work took, and how long people have lived with the result"
+  },
+  "household": {
+   "group": "living",
+   "means": "who lives there and how their lives shape the place and are shaped by it: ages, children, work and commute, neighbours, how decisions are made together"
+  },
+  "climate": {
+   "group": "living",
+   "means": "the conditions the place stands in and how it holds up in them: cold, heat, humidity, rain, wind, and the comfort indoors"
+  },
+  "upkeep": {
+   "group": "living",
+   "means": "what running and maintaining it takes: routines, chores, repairs, running costs, who does them and who pays"
+  },
+  "lesson": {
+   "group": "living",
+   "means": "how it turned out: what failed, disappointed, surprised or was harder than expected, what they would change or do again"
+  },
+  "advice": {
+   "group": "for others",
+   "means": "what the speaker tells others to do or avoid"
+  }
+ },
+ "ties": [
+  "A reason whose because is something the place relied on (money, land, labour, skill, sourcing, time) takes that condition: it is what a reader has to check holds for them, and the because stays in the text. A reason whose because is how a material, a design or the weather behaves stays `reason`.",
+  "What hired or paid work would have cost, or why the owners did the work themselves, is `labour`; where the money came from is `money`.",
+  "Why the people undertook the project at all, or chose this place, is `reason`; who they are and how they live is `household`.",
+  "An option weighed and not taken is `alternative` even when it carries a price or a reason.",
+  "How the place performs in its weather (temperatures held, heat kept, rain coped with) is `climate`, even when the statement names the feature that does it; what keeping it working takes is `upkeep`.",
+  "A plain number about a thing, with no because, condition or outcome in it, is `fact`."
+ ]
+}

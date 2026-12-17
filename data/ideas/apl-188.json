@@ -1,0 +1,481 @@
+{
+ "id": "apl-188",
+ "kind": "pattern",
+ "title": "Bed Alcove",
+ "pattern": {
+  "id": "apl-188",
+  "number": 188,
+  "name": "Bed Alcove",
+  "band": "buildings",
+  "section": "Minor Rooms",
+  "confidence": "high",
+  "page": 868,
+  "problem": "Bedrooms make no sense.",
+  "solution": "Don’t put single beds in empty rooms called bedrooms, but instead put individual bed alcoves off rooms with other nonsleeping functions, so the bed itself becomes a tiny private haven. If you are building a very small house no more than 300 or 400 square feet—perhaps with the idea of adding to it gradually—this pattern plays an essential role. It will probably be best then to put the alcoves off the family room.",
+  "url": "https://patternlanguage.cc/Patterns/Bed-Alcove-(188)",
+  "attribution": "Christopher Alexander, Sara Ishikawa, Murray Silverstein et al., A Pattern Language: Towns, Buildings, Construction (Oxford University Press, 1977); text via patternlanguage.cc, under its LICENSE",
+  "licence": "non-commercial, attribution",
+  "gloss": null,
+  "cite": "Christopher Alexander, Sara Ishikawa, Murray Silverstein et al., A Pattern Language: Towns, Buildings, Construction (Oxford University Press, 1977)",
+  "via": "https://patternlanguage.cc",
+  "licence_url": "https://patternlanguage.cc/LICENSE",
+  "orientation": false
+ },
+ "neighbours": {
+  "above": [
+   {
+    "id": "apl-141",
+    "number": 141,
+    "name": "A Room of One's Own",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/A-Room-of-One's-Own-(141)",
+    "said_by": [
+     "apl-141",
+     "apl-188"
+    ],
+    "text": [
+     "Even for small children, give them at least an alcove in the communal sleeping area - Bed Alcove (188);",
+     "bed alcoves help to generate the form of Bed Cluster (143), Communal Sleeping (186) and Marriage Bed (187) For children, each alcove also functions as A Room of One's Own (141), so that even in the smallest house, not only the adults, but every child can have at least a small place to call his own."
+    ],
+    "places": [
+     {
+      "film": "4fEeh-8OFT8",
+      "title": "An artist couple’s narrow Tokyo home",
+      "features": [
+       "study-library"
+      ]
+     },
+     {
+      "film": "P1HCZA-BW9I",
+      "title": "A family’s Eaglemont brick home",
+      "features": [
+       "family-brief"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-78",
+    "number": 78,
+    "name": "House for One Person",
+    "band": "towns",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/House-for-One-Person-(78)",
+    "said_by": [
+     "apl-78"
+    ],
+    "text": [
+     "make the main room essentially a kind of farmhouse kitchen - Farmhouse Kitchen (139), with alcoves opening off it for sitting, working, bathing, sleeping, dressing - Bathing Room (144), Window Place (180), Workspace Enclosure (183), Bed Alcove (188), Dressing Rooms (189);"
+    ],
+    "places": [
+     {
+      "film": "2twuMtzLv10",
+      "title": "Margo’s self-built shed home",
+      "features": [
+       "shed-house"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-143",
+    "number": 143,
+    "name": "Bed Cluster",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Bed-Cluster-(143)",
+    "said_by": [
+     "apl-143",
+     "apl-188"
+    ],
+    "text": [
+     "In both cases, build the individual alcoves according to Bed Alcove (188);",
+     "bed alcoves help to generate the form of Bed Cluster (143), Communal Sleeping (186) and Marriage Bed (187) For children, each alcove also functions as A Room of One's Own (141), so that even in the smallest house, not only the adults, but every child can have at least a small place to call his own."
+    ],
+    "places": [
+     {
+      "film": "LZ6u1AXCefQ",
+      "title": "Jason & Sunni’s cordwood home",
+      "features": [
+       "grandchildren-room"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-94",
+    "number": 94,
+    "name": "Sleeping in Public",
+    "band": "towns",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Sleeping-in-Public-(94)",
+    "said_by": [
+     "apl-94"
+    ],
+    "text": [
+     "make seats there, and perhaps even a bed alcove or two in public might be a nice touch - Bed Alcove (188), Seat Spots (241);"
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-138",
+    "number": 138,
+    "name": "Sleeping to the East",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Sleeping-to-the-East-(138)",
+    "said_by": [
+     "apl-138"
+    ],
+    "text": [
+     "Place all the beds with care, so that they get the morning light, not only as a group - Couple's Realm (136), Bed Cluster (143), but individually, so that each gets eastern light from some specific window - Marriage Bed (187), Bed Alcove (188)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-154",
+    "number": 154,
+    "name": "Teenager's Cottage",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Teenager's-Cottage-(154)",
+    "said_by": [
+     "apl-154"
+    ],
+    "text": [
+     "Arrange the cottage to contain a Sitting Circle (185) and a Bed Alcove (188) but not a private bath and kitchen - sharing these is essential: it allows the boy or girl to keep enough connection with the family."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-186",
+    "number": 186,
+    "name": "Communal Sleeping",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Communal-Sleeping-(186)",
+    "said_by": [
+     "apl-186",
+     "apl-188"
+    ],
+    "text": [
+     "Place the Alcoves (179) and Marriage Bed (187) and the Bed Alcove (188) and Dressing Rooms (189) accordingly.",
+     "bed alcoves help to generate the form of Bed Cluster (143), Communal Sleeping (186) and Marriage Bed (187) For children, each alcove also functions as A Room of One's Own (141), so that even in the smallest house, not only the adults, but every child can have at least a small place to call his own."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-187",
+    "number": 187,
+    "name": "Marriage Bed",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Marriage-Bed-(187)",
+    "said_by": [
+     "apl-187",
+     "apl-188"
+    ],
+    "text": [
+     "for more details on the space around the bed, see Bed Alcove (188);",
+     "bed alcoves help to generate the form of Bed Cluster (143), Communal Sleeping (186) and Marriage Bed (187) For children, each alcove also functions as A Room of One's Own (141), so that even in the smallest house, not only the adults, but every child can have at least a small place to call his own."
+    ],
+    "places": [],
+    "both_here": []
+   }
+  ],
+  "below": [
+   {
+    "id": "apl-189",
+    "number": 189,
+    "name": "Dressing Rooms",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Dressing-Rooms-(189)",
+    "said_by": [
+     "apl-188",
+     "apl-189"
+    ],
+    "text": [
+     "Where space is very tight, combine the bed alcove with Dressing Rooms (189).",
+     "if the beds are in position - Marriage Bed (187), Bed Alcove (188) - we can give detailed attention to the dressing spaces - both to the closets where people keep their clothes and to the space they use for dressing."
+    ],
+    "places": [
+     {
+      "film": "hiSjH9bk6bI",
+      "title": "Sara and Jérémie’s Panjab houseboat",
+      "features": [
+       "dressing-storage"
+      ]
+     }
+    ],
+    "both_here": [
+     {
+      "film": "hiSjH9bk6bI",
+      "title": "Sara and Jérémie’s Panjab houseboat"
+     }
+    ]
+   },
+   {
+    "id": "apl-190",
+    "number": 190,
+    "name": "Ceiling Height Variety",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Ceiling-Height-Variety-(190)",
+    "said_by": [
+     "apl-188"
+    ],
+    "text": [
+     "Build the ceiling low - Ceiling Height Variety (190);"
+    ],
+    "places": [
+     {
+      "film": "RNbPNnAx9xE",
+      "title": "Steve Mallinger’s timber pavilion home",
+      "features": [
+       "batten-corridor"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-193",
+    "number": 193,
+    "name": "Half-Open Wall",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Half-Open-Wall-(193)",
+    "said_by": [
+     "apl-188",
+     "apl-193"
+    ],
+    "text": [
+     "Perhaps Half-Open Wall (193) will help to give the alcove the right enclosure.",
+     "Wherever there are Half-Private Office (152), Six-Foot Balcony (167), Alcoves (179), Sitting Circle (185), Bed Alcove (188), Building Thoroughfare (101), Arcades (119), or The Flow Through Rooms (131), the spaces must be given a subtle balance of enclosure and openness by partly opening up the walls or keeping them half-open."
+    ],
+    "places": [
+     {
+      "film": "OQbOrk0_3x4",
+      "title": "Matt and Cristina’s rainforest home",
+      "features": [
+       "art-partition"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-186",
+    "number": 186,
+    "name": "Communal Sleeping",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Communal-Sleeping-(186)",
+    "said_by": [
+     "apl-186"
+    ],
+    "text": [
+     "It remains only to build in the actual detailed space which forms the beds themselves - Marriage Bed (187), Bed Alcove (188)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-191",
+    "number": 191,
+    "name": "The Shape of Indoor Space",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/The-Shape-of-Indoor-Space-(191)",
+    "said_by": [
+     "apl-188"
+    ],
+    "text": [
+     "And finally, give each alcove, no matter how small, the characteristics of any indoor space - The Shape of Indoor Space (191) ..."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-197",
+    "number": 197,
+    "name": "Thick Walls",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Thick-Walls-(197)",
+    "said_by": [
+     "apl-188"
+    ],
+    "text": [
+     "add some storage in the walls around the alcove - Thick Walls (197), Open Shelves (200), and a window, in a natural position - Natural Doors and Windows (221)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-200",
+    "number": 200,
+    "name": "Open Shelves",
+    "band": "buildings",
+    "generic": true,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Open-Shelves-(200)",
+    "said_by": [
+     "apl-188"
+    ],
+    "text": [
+     "add some storage in the walls around the alcove - Thick Walls (197), Open Shelves (200), and a window, in a natural position - Natural Doors and Windows (221)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-221",
+    "number": 221,
+    "name": "Natural Doors and Windows",
+    "band": "construction",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Natural-Doors-and-Windows-(221)",
+    "said_by": [
+     "apl-188"
+    ],
+    "text": [
+     "add some storage in the walls around the alcove - Thick Walls (197), Open Shelves (200), and a window, in a natural position - Natural Doors and Windows (221)."
+    ],
+    "places": [],
+    "both_here": []
+   }
+  ]
+ },
+ "terms": null,
+ "term_group": null,
+ "aliases_from_vocabulary": [],
+ "computed": {
+  "built": "2026-12-17T13:49:59",
+  "instance_hash": "6d4780ea8547997f",
+  "counts": {
+   "instances": 1,
+   "places": 1,
+   "climate_classes": 1,
+   "climates": [
+    "Cfb"
+   ],
+   "places_without_climate": 0,
+   "cost_stated_for_instance": 0,
+   "running_cost_stated": 0,
+   "place_build_cost_stated": 0,
+   "claims": 0,
+   "claims_with_kind": 0,
+   "instances_with_no_claim": 1,
+   "seen_and_said": 1,
+   "seen_only": 0,
+   "said_only": 0,
+   "not_current": 0,
+   "follows": 1,
+   "departs": 0
+  },
+  "places": [
+   {
+    "film": "hiSjH9bk6bI",
+    "title": "Sara and Jérémie’s Panjab houseboat",
+    "where": "Paris, France",
+    "country": "France",
+    "film_year": "2022",
+    "channel": "Kirsten Dirksen",
+    "derived": {
+     "climate": {
+      "koppen": "Cfb",
+      "name": "temperate oceanic"
+     },
+     "rain_mm": 641,
+     "zone": "8b",
+     "elevation_m": 32,
+     "from": "Paris, Ile-de-France, Metropolitan France, France",
+     "note": "Derived from the location the film discloses, not stated by the film."
+    },
+    "figures": {},
+    "claims_total": 47,
+    "claims_with_kind": 0,
+    "link": "?property=hiSjH9bk6bI"
+   }
+  ],
+  "instances": [
+   {
+    "id": "hiSjH9bk6bI/studio-sleeping",
+    "film": "hiSjH9bk6bI",
+    "feature": "studio-sleeping",
+    "title": "Raised sleeping alcove behind marine door",
+    "place_title": "Studio sleeping alcove",
+    "part_of": {
+     "id": "independent-studio",
+     "title": "Self-contained guest studio aboard Panjab"
+    },
+    "phase": "current",
+    "category": "Life",
+    "terms": [
+     "bedroom"
+    ],
+    "evidence_status": "visual_and_spoken",
+    "seen_or_said": "seen and said",
+    "description": "The studio’s bed occupies a raised sleeping alcove reached through a marine door. Sara describes the room as cosy and practical, part of their effort to use every square meter aboard.",
+    "unknown": "Bed dimensions, clearances and intended permanent occupancy are not established.",
+    "thumbnail": "review/hiSjH9bk6bI/sample-0388.jpg",
+    "moments": {
+     "frames": [
+      1189.5,
+      1197.5,
+      1201.5
+     ],
+     "spoken": [
+      [
+       1187.6,
+       1204
+      ]
+     ]
+    },
+    "claims": [],
+    "figures": [],
+    "kinded": {},
+    "parts_counted": [],
+    "assignment": {
+     "fit": "strong",
+     "stance": "follows",
+     "basis": [
+      {
+       "at": 1188,
+       "end": 1204,
+       "words": "so this is a very cozy room it's a very like a in place it's very nice lovely it's very practical so we used like every single square meter in that boat nothing was left no"
+      }
+     ],
+     "why": "The studio's double bed fits a small rounded enclosure that Sara calls cosy.",
+     "source": "gold-mapping"
+    }
+   }
+  ]
+ },
+ "checks": []
+}

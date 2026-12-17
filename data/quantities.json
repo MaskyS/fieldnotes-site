@@ -1,0 +1,95 @@
+{
+ "note": "The vocabulary for a claim's `quantity` (docs/ontology.md). A claim that states a number carries the number as data in the speaker's own unit; what it is a number of is asserted from `of`, because nothing else in the record can derive it. Conversions and the film's year are derived by the reader, never stored.",
+ "units": {
+  "money": [
+   "USD",
+   "EUR",
+   "GBP",
+   "CAD",
+   "AUD",
+   "NZD",
+   "JPY",
+   "SEK",
+   "NOK",
+   "DKK",
+   "CHF",
+   "MXN",
+   "BRL",
+   "INR",
+   "ZAR"
+  ],
+  "area": [
+   "m2",
+   "ft2",
+   "acre",
+   "ha"
+  ],
+  "length": [
+   "m",
+   "ft",
+   "mm",
+   "cm",
+   "in"
+  ],
+  "duration": [
+   "minute",
+   "hour",
+   "day",
+   "week",
+   "month",
+   "year"
+  ],
+  "count": [
+   "home",
+   "household",
+   "person",
+   "room",
+   "storey"
+  ],
+  "temperature": [
+   "C",
+   "F"
+  ],
+  "volume": [
+   "L",
+   "gal",
+   "m3"
+  ]
+ },
+ "of": {
+  "build cost": "what it cost to build or convert the home the film is about, materials and labour as stated, the whole thing",
+  "component cost": "what one part cost: the shell, the plumbing, the windows, a kitchen",
+  "land price": "what the land or plot cost to buy",
+  "purchase price": "what the home, boat or vehicle cost to buy before the work",
+  "running cost": "a recurring cost of living there: energy, water, rent, a mortgage payment",
+  "unit cost": "a cost per unit of something: per square foot, per home, per delivery; `per` names the unit",
+  "asking price": "what the place is offered for sale at",
+  "land area": "the site or plot as a whole, or the community's land",
+  "floor area": "the home's habitable floor area, or that of the main building",
+  "component area": "one room, one part, one addition",
+  "length": "a dimension of the home or plot: a width, a height, a depth",
+  "threshold": "a size or amount in a rule, not a measurement of this place: 'under 20 m² needs no permit'",
+  "build time": "how long the build or conversion took, or has taken so far",
+  "component time": "how long one part took",
+  "age": "how long ago something happened or how old something is",
+  "count": "how many of something: homes, households, people, rooms",
+  "other": "a number that is none of these; the reader will show it as prose only",
+  "rainfall": "how much rain (precipitation) falls at the place in a year, as said; `per` is `year`. A range gives its midpoint with `approx`",
+  "low temperature": "how cold it gets outdoors at the place in winter, as said: the coldest nights, not a typical day and never an indoor temperature. The one figure that may be below zero",
+  "elevation": "how high the place is above sea level",
+  "capacity": "how much a tank, cistern, basin or container holds, or a volume of water or material; a flow gives `per` (`day`). `gal` is the US gallon"
+ },
+ "per": [
+  "m2",
+  "ft2",
+  "acre",
+  "ha",
+  "home",
+  "household",
+  "person",
+  "month",
+  "year",
+  "day",
+  "delivery"
+ ]
+}

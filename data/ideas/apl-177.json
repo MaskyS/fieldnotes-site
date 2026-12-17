@@ -1,0 +1,622 @@
+{
+ "id": "apl-177",
+ "kind": "pattern",
+ "title": "Vegetable Garden",
+ "pattern": {
+  "id": "apl-177",
+  "number": 177,
+  "name": "Vegetable Garden",
+  "band": "buildings",
+  "section": "Gardens",
+  "confidence": "medium",
+  "page": 818,
+  "problem": "In a healthy town every family can grow vegetables for itself. The time is past to think of this as a hobby for enthusiasts; it is a fundamental part of human life.",
+  "solution": "Set aside one piece of land either in the private garden or on common land as a vegetable garden. About one-tenth of an acre is needed for each family of four. Make sure the vegetable garden is in a sunny place and central to all the households it serves. Fence it in and build a small storage shed for gardening tools beside it.",
+  "url": "https://patternlanguage.cc/Patterns/Vegetable-Garden-(177)",
+  "attribution": "Christopher Alexander, Sara Ishikawa, Murray Silverstein et al., A Pattern Language: Towns, Buildings, Construction (Oxford University Press, 1977); text via patternlanguage.cc, under its LICENSE",
+  "licence": "non-commercial, attribution",
+  "gloss": null,
+  "cite": "Christopher Alexander, Sara Ishikawa, Murray Silverstein et al., A Pattern Language: Towns, Buildings, Construction (Oxford University Press, 1977)",
+  "via": "https://patternlanguage.cc",
+  "licence_url": "https://patternlanguage.cc/LICENSE",
+  "orientation": false
+ },
+ "neighbours": {
+  "above": [
+   {
+    "id": "apl-175",
+    "number": 175,
+    "name": "Greenhouse",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Greenhouse-(175)",
+    "said_by": [
+     "apl-175"
+    ],
+    "text": [
+     "Place the greenhouse so that it has easy access to the Vegetable Garden (177) and the Compost (178)."
+    ],
+    "places": [
+     {
+      "film": "aucsiGWbEyU",
+      "title": "Mathieu Munsch's earth-and-straw house",
+      "features": [
+       "sunken-greenhouse"
+      ]
+     },
+     {
+      "film": "efI77fzBgvg",
+      "title": "Greater World’s Earthship community",
+      "features": [
+       "simple-greenhouse-zone",
+       "global-greenhouse-partition",
+       "food-inner-planting"
+      ]
+     },
+     {
+      "film": "30ghnDOFbNQ",
+      "title": "Marie and Charles’s greenhouse-enclosed summer house",
+      "features": [
+       "greenhouse",
+       "greenhouse-crops"
+      ]
+     }
+    ],
+    "both_here": [
+     {
+      "film": "aucsiGWbEyU",
+      "title": "Mathieu Munsch's earth-and-straw house"
+     }
+    ]
+   },
+   {
+    "id": "apl-170",
+    "number": 170,
+    "name": "Fruit Trees",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Fruit-Trees-(170)",
+    "said_by": [
+     "apl-177"
+    ],
+    "text": [
+     "we have one pattern, already, which brings out the useful character of gardens - both public and private ones - Fruit Trees (170);"
+    ],
+    "places": [
+     {
+      "film": "QHpo46tawBs",
+      "title": "Milagro Cohousing, Tucson",
+      "features": [
+       "shared-figs",
+       "shared-mulberries",
+       "shared-pomegranate"
+      ]
+     },
+     {
+      "film": "OQbOrk0_3x4",
+      "title": "Matt and Cristina’s rainforest home",
+      "features": [
+       "food-forest",
+       "citrus",
+       "cherry-apple"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-67",
+    "number": 67,
+    "name": "Common Land",
+    "band": "towns",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Common-Land-(67)",
+    "said_by": [
+     "apl-67",
+     "apl-177"
+    ],
+    "text": [
+     "provide communal functions within the land - Public Outdoor Room (69), Local Sports (72), Vegetable Garden (177);",
+     "we supplement this with a smaller, but as important aspect of the garden - one which every public and private garden should contain: enhance common land - Common Land (67) and private gardens - Half-Hidden Garden (111) with a patch where people can grow vegetables."
+    ],
+    "places": [
+     {
+      "film": "QHpo46tawBs",
+      "title": "Milagro Cohousing, Tucson",
+      "features": [
+       "common-lawn"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-118",
+    "number": 118,
+    "name": "Roof Garden",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Roof-Garden-(118)",
+    "said_by": [
+     "apl-118"
+    ],
+    "text": [
+     "Treat each individual garden much the way as any other garden, with flowers, vegetables, outdoor rooms, canvas awnings, climbing plants - Outdoor Room (163), Vegetable Garden (177), Raised Flowers (245), Climbing Plants (246) ..."
+    ],
+    "places": [
+     {
+      "film": "30ghnDOFbNQ",
+      "title": "Marie and Charles’s greenhouse-enclosed summer house",
+      "features": [
+       "roof-terrace"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-39",
+    "number": 39,
+    "name": "Housing Hill",
+    "band": "towns",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Housing-Hill-(39)",
+    "said_by": [
+     "apl-39"
+    ],
+    "text": [
+     "and place the common land right at the bottom of the stair with playgrounds, flowers and vegetables for everyone - Common Land (67), Connected Play (68), Vegetable Garden (177) ..."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-40",
+    "number": 40,
+    "name": "Old People Everywhere",
+    "band": "towns",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Old-People-Everywhere-(40)",
+    "said_by": [
+     "apl-40"
+    ],
+    "text": [
+     "somewhere in the orbit of the old age pocket, provide the kind of work which old people can manage best - especially teaching and looking after tiny children - Network of Learning (18), Children's Home (86), Settled Work (156), Vegetable Garden (177) ..."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-111",
+    "number": 111,
+    "name": "Half-Hidden Garden",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Half-Hidden-Garden-(111)",
+    "said_by": [
+     "apl-177"
+    ],
+    "text": [
+     "we supplement this with a smaller, but as important aspect of the garden - one which every public and private garden should contain: enhance common land - Common Land (67) and private gardens - Half-Hidden Garden (111) with a patch where people can grow vegetables."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-169",
+    "number": 169,
+    "name": "Terraced Slope",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Terraced-Slope-(169)",
+    "said_by": [
+     "apl-169"
+    ],
+    "text": [
+     "Plant vegetables and orchards on the terraces - Vegetable Garden (177), Fruit Trees (170);"
+    ],
+    "places": [],
+    "both_here": []
+   }
+  ],
+  "below": [
+   {
+    "id": "apl-144",
+    "number": 144,
+    "name": "Bathing Room",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Bathing-Room-(144)",
+    "said_by": [
+     "apl-177"
+    ],
+    "text": [
+     "and if possible, try to use water from the sinks and drains to irrigate the soil - Bathing Room (144) ..."
+    ],
+    "places": [
+     {
+      "film": "4fEeh-8OFT8",
+      "title": "An artist couple’s narrow Tokyo home",
+      "features": [
+       "bathroom-suite"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-178",
+    "number": 178,
+    "name": "Compost",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Compost-(178)",
+    "said_by": [
+     "apl-177",
+     "apl-178"
+    ],
+    "text": [
+     "To fertilize the vegetables, use the natural compost which is generated by the house and the neighborhood - Compost (178);",
+     "the garden is a valuable part of the house, because it can help you grow fruit and vegetables - Fruit Trees (170), Vegetable Garden (177)."
+    ],
+    "places": [
+     {
+      "film": "30ghnDOFbNQ",
+      "title": "Marie and Charles’s greenhouse-enclosed summer house",
+      "features": [
+       "composting"
+      ]
+     }
+    ],
+    "both_here": []
+   }
+  ]
+ },
+ "terms": null,
+ "term_group": null,
+ "aliases_from_vocabulary": [],
+ "computed": {
+  "built": "2026-12-17T13:49:59",
+  "instance_hash": "33c017560569cc9b",
+  "counts": {
+   "instances": 2,
+   "places": 2,
+   "climate_classes": 2,
+   "climates": [
+    "Cfb",
+    "Dfa"
+   ],
+   "places_without_climate": 0,
+   "cost_stated_for_instance": 0,
+   "running_cost_stated": 0,
+   "place_build_cost_stated": 1,
+   "claims": 0,
+   "claims_with_kind": 0,
+   "instances_with_no_claim": 2,
+   "seen_and_said": 2,
+   "seen_only": 0,
+   "said_only": 0,
+   "not_current": 0,
+   "follows": 2,
+   "departs": 0
+  },
+  "places": [
+   {
+    "film": "swrez2ZA0cc",
+    "title": "Morris homestead",
+    "where": "Ozarks, Missouri, United States",
+    "country": "United States",
+    "film_year": "2026",
+    "channel": "Kirsten Dirksen",
+    "derived": {
+     "climate": {
+      "koppen": "Dfa",
+      "name": "hot-summer humid continental"
+     },
+     "rain_mm": 1005,
+     "zone": "6b",
+     "elevation_m": null,
+     "from": "Missouri, United States",
+     "note": "Derived from the location the film discloses, not stated by the film."
+    },
+    "figures": {
+     "land area": [
+      {
+       "id": "claim-1",
+       "text": "360-acre homestead built over 20 years",
+       "by": "Kirsten Dirksen",
+       "at": null,
+       "about": null,
+       "scope": "place",
+       "quantity": {
+        "value": 360,
+        "unit": "acre",
+        "of": "land area"
+       }
+      }
+     ]
+    },
+    "claims_total": 6,
+    "claims_with_kind": 0,
+    "link": "?property=swrez2ZA0cc"
+   },
+   {
+    "film": "aucsiGWbEyU",
+    "title": "Mathieu Munsch's earth-and-straw house",
+    "where": "Vosges region, northeastern France",
+    "country": "France",
+    "film_year": "2026",
+    "channel": "Kirsten Dirksen",
+    "derived": {
+     "climate": {
+      "koppen": "Cfb",
+      "name": "temperate oceanic"
+     },
+     "rain_mm": 1058,
+     "zone": "7b",
+     "elevation_m": null,
+     "from": "Vosges, Grand Est, Metropolitan France, France",
+     "note": "Derived from the location the film discloses, not stated by the film."
+    },
+    "figures": {
+     "floor area": [
+      {
+       "id": "claim-2",
+       "text": "50 m² (538 ft²) main house, kept small on purpose",
+       "by": "Mathieu Munsch",
+       "at": 89,
+       "about": null,
+       "scope": "place",
+       "quantity": {
+        "value": 50,
+        "unit": "m2",
+        "of": "floor area"
+       },
+       "text_source": "automatic captions"
+      }
+     ],
+     "build cost": [
+      {
+       "id": "claim-3",
+       "text": "About €15,000 to build the house",
+       "by": "Mathieu Munsch",
+       "at": 83,
+       "about": null,
+       "scope": "place",
+       "quantity": {
+        "value": 15000,
+        "unit": "EUR",
+        "of": "build cost",
+        "approx": true
+       },
+       "text_source": "automatic captions"
+      }
+     ],
+     "running cost": [
+      {
+       "id": "claim-9",
+       "text": "No real living expenses; about €200 a month for going out with friends",
+       "by": "Mathieu Munsch",
+       "at": 2120.84,
+       "about": null,
+       "scope": "place",
+       "quantity": {
+        "value": 200,
+        "unit": "EUR",
+        "of": "running cost",
+        "per": "month",
+        "approx": true
+       },
+       "text_source": "automatic captions"
+      }
+     ],
+     "land price": [
+      {
+       "id": "claim-12",
+       "text": "€35,000 for a south-facing 4,000 m² plot",
+       "by": "Mathieu Munsch",
+       "at": 779.2,
+       "about": null,
+       "scope": "place",
+       "quantity": {
+        "value": 35000,
+        "unit": "EUR",
+        "of": "land price"
+       },
+       "text_source": "automatic captions"
+      }
+     ]
+    },
+    "claims_total": 21,
+    "claims_with_kind": 0,
+    "link": "?property=aucsiGWbEyU"
+   }
+  ],
+  "instances": [
+   {
+    "id": "swrez2ZA0cc/garden-terraces",
+    "film": "swrez2ZA0cc",
+    "feature": "garden-terraces",
+    "title": "Terraces below the house",
+    "place_title": "House & immediate grounds",
+    "part_of": null,
+    "phase": "current",
+    "category": "Food",
+    "terms": [],
+    "evidence_status": "visual_and_spoken",
+    "seen_or_said": "seen and said",
+    "description": "Aerial and ground views show several terraces carrying raised vegetable beds below the house. These are distinct from the wider orchard.",
+    "unknown": "Exact levels, retaining-wall foundations and bed dimensions are estimated.",
+    "thumbnail": "review/sample-0063.jpg",
+    "moments": {
+     "frames": [
+      216.02,
+      271.77,
+      511.78
+     ],
+     "spoken": [
+      [
+       226,
+       243
+      ]
+     ]
+    },
+    "claims": [],
+    "figures": [],
+    "kinded": {},
+    "parts_counted": [],
+    "assignment": {
+     "fit": "strong",
+     "stance": "follows",
+     "basis": [
+      {
+       "frame": "frame-0063",
+       "time": 216.0158,
+       "path": "review/sample-0063.jpg"
+      }
+     ],
+     "why": "Vegetable beds sit on terraces directly below the house.",
+     "source": "gold-mapping"
+    }
+   },
+   {
+    "id": "aucsiGWbEyU/garden-orchard",
+    "film": "aucsiGWbEyU",
+    "feature": "garden-orchard",
+    "title": "Garlic beds, berries around walnuts and an orchard claim",
+    "place_title": "Cultivated beds, orchard and mushroom grove",
+    "part_of": null,
+    "phase": "current",
+    "category": "Food",
+    "terms": [],
+    "evidence_status": "visual_and_spoken",
+    "seen_or_said": "seen and said",
+    "description": "Mathieu grows vegetables in beds, including garlic planted two weeks before the visit, and plants currants and other small fruits around walnut trees to create food sources that need less continuing work. He describes an orchard of 150 trees and says the fruit trees already on the property helped persuade him to buy it. He largely leaves gardening aside in winter because working wet earth is unpleasant, using that season for jobs such as preparing firewood instead.",
+    "unknown": "The tree count, orchard extent, cultivars and annual yields are not verified or mapped.",
+    "thumbnail": "review/aucsiGWbEyU/sample-0177.jpg",
+    "moments": {
+     "frames": [
+      551.7,
+      562.6,
+      570.13
+     ],
+     "spoken": [
+      [
+       393.8,
+       396.2
+      ],
+      [
+       548.6,
+       570.6
+      ]
+     ]
+    },
+    "claims": [],
+    "figures": [],
+    "kinded": {},
+    "parts_counted": [],
+    "assignment": {
+     "fit": "strong",
+     "stance": "follows",
+     "basis": [
+      {
+       "at": 549,
+       "end": 571,
+       "words": "Yeah, so so all of these are garden beds. Like over here I planted garlic like 2 weeks ago. So that's one of the only crops that you can plant before the winter. Over here there's a lot of small fruits. It's currants. Like berries. Yeah, it's trying to like make systems that produce food passively. So like that's a walnut tree. Around the walnuts I put small berry fruits. Yeah, over here there's my mushroom"
+      }
+     ],
+     "why": "Food beds of garlic and berries sit on the slope by the house and need little work.",
+     "source": "gold-mapping"
+    }
+   }
+  ]
+ },
+ "synthesis": {
+  "written_by": "codex",
+  "instance_hash": "8300b2c8b7b85588",
+  "sentences": [
+   {
+    "text": "Both places put food beds close to the house.",
+    "cites": [
+     "swrez2ZA0cc/garden-terraces",
+     "aucsiGWbEyU/garden-orchard"
+    ]
+   },
+   {
+    "text": "The arrangements range from raised vegetable beds on terraces separate from an orchard to beds sharing a slope with shrubs and trees, where Mathieu describes trying to produce food with little ongoing work.",
+    "cites": [
+     "swrez2ZA0cc/garden-terraces",
+     "aucsiGWbEyU/garden-orchard"
+    ]
+   }
+  ],
+  "stale": true,
+  "published": true,
+  "rejected": [],
+  "changed_rows": [
+   "aucsiGWbEyU/garden-orchard"
+  ]
+ },
+ "aliases": [
+  {
+   "surface": "Cedar raised beds",
+   "candidates": [
+    "swrez2ZA0cc/cedar-beds"
+   ],
+   "reason": "The tour shows vegetables in a larger present-day bed arrangement.",
+   "status": "proposed",
+   "titles": {
+    "swrez2ZA0cc/cedar-beds": "Cedar raised beds, Morris homestead"
+   }
+  },
+  {
+   "surface": "Food growing around the enclosed house",
+   "candidates": [
+    "30ghnDOFbNQ/greenhouse-crops"
+   ],
+   "reason": "Tomato vines, cucumber growth, a fig tree and overhead grapes occupy the spaces between house and glass.",
+   "status": "proposed",
+   "titles": {
+    "30ghnDOFbNQ/greenhouse-crops": "Food growing around the enclosed house, Marie and Charles’s greenhouse-enclosed summer house"
+   }
+  },
+  {
+   "surface": "Mixed greenhouse vegetables",
+   "candidates": [
+    "VBspR2p0YYM/greenhouse-crops"
+   ],
+   "reason": "Rob grows a mixture of vegetables in beds supplied by the recirculating fish water, including peppers, carrots and cucumbers.",
+   "status": "proposed",
+   "titles": {
+    "VBspR2p0YYM/greenhouse-crops": "Mixed greenhouse vegetables, Rob Torcellini’s backyard aquaponic greenhouse"
+   }
+  }
+ ],
+ "lineage": [],
+ "gloss": {
+  "text": "Garden beds planted with food crops such as garlic.",
+  "evidence": {
+   "film": "aucsiGWbEyU",
+   "at": 548.6,
+   "quote": "Yeah, so so all of these are garden beds. Like over here I planted garlic like 2 weeks ago."
+  },
+  "status": "proposed"
+ },
+ "checks": [
+  {
+   "rule": "stale",
+   "where": "synthesis",
+   "message": "written from instance set 8300b2c8b7b85588, current is 33c017560569cc9b"
+  }
+ ]
+}

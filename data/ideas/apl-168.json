@@ -1,0 +1,650 @@
+{
+ "id": "apl-168",
+ "kind": "pattern",
+ "title": "Connection to the Earth",
+ "pattern": {
+  "id": "apl-168",
+  "number": 168,
+  "name": "Connection to the Earth",
+  "band": "buildings",
+  "section": "Liminal Space",
+  "confidence": "high",
+  "page": 785,
+  "problem": "A house feels isolated from the nature around it, unless its floors are interleaved directly with the earth that is around the house.",
+  "solution": "Connect the building to the earth around it by building a series of paths and terraces and steps around the edge. Place them deliberately to make the boundary ambiguous—so that it is impossible to say exactly where the building stops and earth begins.",
+  "url": "https://patternlanguage.cc/Patterns/Connection-to-the-Earth-(168)",
+  "attribution": "Christopher Alexander, Sara Ishikawa, Murray Silverstein et al., A Pattern Language: Towns, Buildings, Construction (Oxford University Press, 1977); text via patternlanguage.cc, under its LICENSE",
+  "licence": "non-commercial, attribution",
+  "gloss": null,
+  "cite": "Christopher Alexander, Sara Ishikawa, Murray Silverstein et al., A Pattern Language: Towns, Buildings, Construction (Oxford University Press, 1977)",
+  "via": "https://patternlanguage.cc",
+  "licence_url": "https://patternlanguage.cc/LICENSE",
+  "orientation": false
+ },
+ "neighbours": {
+  "above": [
+   {
+    "id": "apl-163",
+    "number": 163,
+    "name": "Outdoor Room",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Outdoor-Room-(163)",
+    "said_by": [
+     "apl-163"
+    ],
+    "text": [
+     "This outdoor room is formed, most often, by free standing columns - Column Place (226), walls - Garden Wall (173), low Sitting Wall (243), perhaps a trellis overhead - Trellised Walk (174), or a translucent canvas awning - Canvas Roofs (244), and a ground surface which helps to provide Connection to the Earth (168)."
+    ],
+    "places": [
+     {
+      "film": "LZ6u1AXCefQ",
+      "title": "Jason & Sunni’s cordwood home",
+      "features": [
+       "screened-porch"
+      ]
+     },
+     {
+      "film": "QHpo46tawBs",
+      "title": "Milagro Cohousing, Tucson",
+      "features": [
+       "porch-lattice"
+      ]
+     },
+     {
+      "film": "hiSjH9bk6bI",
+      "title": "Sara and Jérémie’s Panjab houseboat",
+      "features": [
+       "outdoor-living"
+      ]
+     },
+     {
+      "film": "RNbPNnAx9xE",
+      "title": "Steve Mallinger’s timber pavilion home",
+      "features": [
+       "outdoor-entertaining"
+      ]
+     },
+     {
+      "film": "OQbOrk0_3x4",
+      "title": "Matt and Cristina’s rainforest home",
+      "features": [
+       "outdoor-cooking"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-140",
+    "number": 140,
+    "name": "Private Terrace on the Street",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Private-Terrace-on-the-Street-(140)",
+    "said_by": [
+     "apl-168"
+    ],
+    "text": [
+     "this pattern helps to create the Building Edge (160) and its Arcades (119), Private Terrace on the Street (140), the Gallery Surround (166), and Six-Foot Balcony (167), by specifying the way the floor of the building reaches out into the land and gardens round about it."
+    ],
+    "places": [
+     {
+      "film": "QHpo46tawBs",
+      "title": "Milagro Cohousing, Tucson",
+      "features": [
+       "facing-porches"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-167",
+    "number": 167,
+    "name": "Six-Foot Balcony",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Six-Foot-Balcony-(167)",
+    "said_by": [
+     "apl-168"
+    ],
+    "text": [
+     "this pattern helps to create the Building Edge (160) and its Arcades (119), Private Terrace on the Street (140), the Gallery Surround (166), and Six-Foot Balcony (167), by specifying the way the floor of the building reaches out into the land and gardens round about it."
+    ],
+    "places": [
+     {
+      "film": "30ghnDOFbNQ",
+      "title": "Marie and Charles’s greenhouse-enclosed summer house",
+      "features": [
+       "sheltered-balcony"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-119",
+    "number": 119,
+    "name": "Arcades",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Arcades-(119)",
+    "said_by": [
+     "apl-168"
+    ],
+    "text": [
+     "this pattern helps to create the Building Edge (160) and its Arcades (119), Private Terrace on the Street (140), the Gallery Surround (166), and Six-Foot Balcony (167), by specifying the way the floor of the building reaches out into the land and gardens round about it."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-125",
+    "number": 125,
+    "name": "Stair Seats",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Stair-Seats-(125)",
+    "said_by": [
+     "apl-125"
+    ],
+    "text": [
+     "and make the steps connect directly to surrounding buildings - Connection to the Earth (168) ..."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-160",
+    "number": 160,
+    "name": "Building Edge",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Building-Edge-(160)",
+    "said_by": [
+     "apl-160",
+     "apl-168"
+    ],
+    "text": [
+     "Do it with arcades, galleries, porches, and terraces Arcades (119), Outdoor Room (163) , Gallery Surround (166), Six-Foot Balcony (167), Connection to the Earth (168);",
+     "this pattern helps to create the Building Edge (160) and its Arcades (119), Private Terrace on the Street (140), the Gallery Surround (166), and Six-Foot Balcony (167), by specifying the way the floor of the building reaches out into the land and gardens round about it."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-166",
+    "number": 166,
+    "name": "Gallery Surround",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Gallery-Surround-(166)",
+    "said_by": [
+     "apl-168"
+    ],
+    "text": [
+     "this pattern helps to create the Building Edge (160) and its Arcades (119), Private Terrace on the Street (140), the Gallery Surround (166), and Six-Foot Balcony (167), by specifying the way the floor of the building reaches out into the land and gardens round about it."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-215",
+    "number": 215,
+    "name": "Ground Floor Slab",
+    "band": "construction",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Ground-Floor-Slab-(215)",
+    "said_by": [
+     "apl-215"
+    ],
+    "text": [
+     "Build the low wall which forms the edge of the ground floor slab out of brick, and tie it directly into all the terraces and paths around the building - Connection to the Earth (168), Soft Tile and Brick (248)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-247",
+    "number": 247,
+    "name": "Paving With Cracks Between the Stones",
+    "band": "construction",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Paving-With-Cracks-Between-the-Stones-(247)",
+    "said_by": [
+     "apl-247"
+    ],
+    "text": [
+     "Use paving with cracks, to help make paths and terraces which change and show the passage of time and so help people feel the earth beneath their feet - Connection to the Earth (168);"
+    ],
+    "places": [],
+    "both_here": []
+   }
+  ],
+  "below": [
+   {
+    "id": "apl-163",
+    "number": 163,
+    "name": "Outdoor Room",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Outdoor-Room-(163)",
+    "said_by": [
+     "apl-168"
+    ],
+    "text": [
+     "Use the connection to the earth to form the ground for outdoor rooms, and entrances, and terraces - Entrance Room (130), Private Terrace on the Street (140), Outdoor Room (163), Terraced Slope (169);"
+    ],
+    "places": [
+     {
+      "film": "LZ6u1AXCefQ",
+      "title": "Jason & Sunni’s cordwood home",
+      "features": [
+       "screened-porch"
+      ]
+     },
+     {
+      "film": "QHpo46tawBs",
+      "title": "Milagro Cohousing, Tucson",
+      "features": [
+       "porch-lattice"
+      ]
+     },
+     {
+      "film": "hiSjH9bk6bI",
+      "title": "Sara and Jérémie’s Panjab houseboat",
+      "features": [
+       "outdoor-living"
+      ]
+     },
+     {
+      "film": "RNbPNnAx9xE",
+      "title": "Steve Mallinger’s timber pavilion home",
+      "features": [
+       "outdoor-entertaining"
+      ]
+     },
+     {
+      "film": "OQbOrk0_3x4",
+      "title": "Matt and Cristina’s rainforest home",
+      "features": [
+       "outdoor-cooking"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-140",
+    "number": 140,
+    "name": "Private Terrace on the Street",
+    "band": "buildings",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Private-Terrace-on-the-Street-(140)",
+    "said_by": [
+     "apl-168"
+    ],
+    "text": [
+     "Use the connection to the earth to form the ground for outdoor rooms, and entrances, and terraces - Entrance Room (130), Private Terrace on the Street (140), Outdoor Room (163), Terraced Slope (169);"
+    ],
+    "places": [
+     {
+      "film": "QHpo46tawBs",
+      "title": "Milagro Cohousing, Tucson",
+      "features": [
+       "facing-porches"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-242",
+    "number": 242,
+    "name": "Front Door Bench",
+    "band": "construction",
+    "generic": false,
+    "page": true,
+    "url": "https://patternlanguage.cc/Patterns/Front-Door-Bench-(242)",
+    "said_by": [
+     "apl-242"
+    ],
+    "text": [
+     "Seat Spots (241), acting within several larger patterns, creates an atmosphere around the edge of the building which invites lingering - Arcades (119), Building Edge (160), Sunny Place (161), Connection to the Earth (168);"
+    ],
+    "places": [
+     {
+      "film": "QHpo46tawBs",
+      "title": "Milagro Cohousing, Tucson",
+      "features": [
+       "beth-deep-porch"
+      ]
+     }
+    ],
+    "both_here": []
+   },
+   {
+    "id": "apl-130",
+    "number": 130,
+    "name": "Entrance Room",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Entrance-Room-(130)",
+    "said_by": [
+     "apl-168"
+    ],
+    "text": [
+     "Use the connection to the earth to form the ground for outdoor rooms, and entrances, and terraces - Entrance Room (130), Private Terrace on the Street (140), Outdoor Room (163), Terraced Slope (169);"
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-169",
+    "number": 169,
+    "name": "Terraced Slope",
+    "band": "buildings",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Terraced-Slope-(169)",
+    "said_by": [
+     "apl-168",
+     "apl-169"
+    ],
+    "text": [
+     "Use the connection to the earth to form the ground for outdoor rooms, and entrances, and terraces - Entrance Room (130), Private Terrace on the Street (140), Outdoor Room (163), Terraced Slope (169);",
+     "and it helps create the Connection to the Earth (168)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-214",
+    "number": 214,
+    "name": "Root Foundations",
+    "band": "construction",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Root-Foundations-(214)",
+    "said_by": [
+     "apl-214"
+    ],
+    "text": [
+     "First, stake out the positions of the ground floor columns, before you do any other earthwork, so that you can move the columns whenever necessary to leave rocks or plants intact - Site Repair (104), Connection to the Earth (168)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-215",
+    "number": 215,
+    "name": "Ground Floor Slab",
+    "band": "construction",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Ground-Floor-Slab-(215)",
+    "said_by": [
+     "apl-168",
+     "apl-215"
+    ],
+    "text": [
+     "prepare to tie the terraces continuously into the wall which forms the edge of the ground floor slab, to make the very structure of the building feel connected to the earth - Ground Floor Slab (215);",
+     "this pattern helps to complete Connection to the Earth (168), Efficient Structure (206), Columns at the Corners (212), and Root Foundations (214)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-241",
+    "number": 241,
+    "name": "Seat Spots",
+    "band": "construction",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Seat-Spots-(241)",
+    "said_by": [
+     "apl-241"
+    ],
+    "text": [
+     "but it is usually best to make the final decisions about them after the building is really there - so that you can make them fit the building and help to tie it into its surroundings - Path Shape (121), Activity Pockets (124), Private Terrace on the Street (140), Building Edge (160), Sunny Place (161), Outdoor Room (163), Connection to the Earth (168), Trellised Walk (174), Garden Seat (176), etc."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-247",
+    "number": 247,
+    "name": "Paving With Cracks Between the Stones",
+    "band": "construction",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Paving-With-Cracks-Between-the-Stones-(247)",
+    "said_by": [
+     "apl-168",
+     "apl-247"
+    ],
+    "text": [
+     "and further out, along the paths a little distance from the house, leave cracks between the tiles to let the grass and flowers grow between them - Paving With Cracks Between the Stones (247) ...",
+     "many patterns call for paths and terraces and places where the outdoor areas around a building feel connected to the earth - Green Streets (51), Path Shape (121), Private Terrace on the Street (140), Outdoor Room (163), Connection to the Earth (168), Terraced Slope (169)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-248",
+    "number": 248,
+    "name": "Soft Tile and Brick",
+    "band": "construction",
+    "generic": false,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Soft-Tile-and-Brick-(248)",
+    "said_by": [
+     "apl-168",
+     "apl-248"
+    ],
+    "text": [
+     "and where you come to form the terrace surfaces, use things like hand-made bricks and softbaked crumbling biscuit-fired tile - Soft Tile and Brick (248);",
+     "several patterns call for the use of tiles and bricks - Connection to the Earth (168), Good Materials (207), Floor Surface (233), Sitting Wall (243), Paving With Cracks Between the Stones (247)."
+    ],
+    "places": [],
+    "both_here": []
+   },
+   {
+    "id": "apl-249",
+    "number": 249,
+    "name": "Ornament",
+    "band": "construction",
+    "generic": true,
+    "page": false,
+    "url": "https://patternlanguage.cc/Patterns/Ornament-(249)",
+    "said_by": [
+     "apl-249"
+    ],
+    "text": [
+     "boundaries and edges and transitions are defined - Main Entrance (110), Building Edge (160), Connection to the Earth (168), Garden Wall (173), Window Place (180), Corner Doors (196), Frames as Thickened Edges (225), Column Place (226), Column Connections (227), Roof Caps (232), Soft Inside Walls (235), Sitting Wall (243), and so on - it is time to put in the finishing touches, to fill the gaps, to mark the boundaries, by making ornament."
+    ],
+    "places": [],
+    "both_here": []
+   }
+  ]
+ },
+ "terms": null,
+ "term_group": null,
+ "aliases_from_vocabulary": [],
+ "computed": {
+  "built": "2026-12-17T13:49:59",
+  "instance_hash": "79f5e72fea898aca",
+  "counts": {
+   "instances": 2,
+   "places": 1,
+   "climate_classes": 1,
+   "climates": [
+    "Cfa"
+   ],
+   "places_without_climate": 0,
+   "cost_stated_for_instance": 0,
+   "running_cost_stated": 0,
+   "place_build_cost_stated": 0,
+   "claims": 0,
+   "claims_with_kind": 0,
+   "instances_with_no_claim": 2,
+   "seen_and_said": 2,
+   "seen_only": 0,
+   "said_only": 0,
+   "not_current": 0,
+   "follows": 2,
+   "departs": 0
+  },
+  "places": [
+   {
+    "film": "4fEeh-8OFT8",
+    "title": "An artist couple’s narrow Tokyo home",
+    "where": "Tokyo, Japan",
+    "country": "Japan",
+    "film_year": "2017",
+    "channel": "Kirsten Dirksen",
+    "derived": {
+     "climate": {
+      "koppen": "Cfa",
+      "name": "humid subtropical"
+     },
+     "rain_mm": 1432,
+     "zone": "9a",
+     "elevation_m": 27,
+     "from": "Tokyo, Japan",
+     "note": "Derived from the location the film discloses, not stated by the film."
+    },
+    "figures": {},
+    "claims_total": 29,
+    "claims_with_kind": 0,
+    "link": "?property=4fEeh-8OFT8"
+   }
+  ],
+  "instances": [
+   {
+    "id": "4fEeh-8OFT8/bathroom-suite",
+    "film": "4fEeh-8OFT8",
+    "feature": "bathroom-suite",
+    "title": "Garden-facing lowered bathroom",
+    "place_title": "Lower garden-facing bathroom",
+    "part_of": {
+     "id": "main-dwelling",
+     "title": "Lowered-floor house behind the gatehouse"
+    },
+    "phase": "current",
+    "category": "Water",
+    "terms": [
+     "bathroom",
+     "bath",
+     "shower"
+    ],
+    "evidence_status": "visual_and_spoken",
+    "seen_or_said": "seen and said",
+    "description": "The bathroom occupies the lowered floor beside the garden, combining a basin, bath and shower area with a glass partition. Masahiro Harada describes its low position as making bathing feel like soaking in a hole in the ground, with the intimacy of an animal’s shelter.",
+    "unknown": "Water source, water heating and wastewater disposal are not shown.",
+    "thumbnail": "review/4fEeh-8OFT8/sample-0085.jpg",
+    "moments": {
+     "frames": [
+      272.5,
+      279.0,
+      338.0
+     ],
+     "spoken": [
+      [
+       262.96,
+       277.5
+      ]
+     ]
+    },
+    "claims": [],
+    "figures": [],
+    "kinded": {},
+    "parts_counted": [
+     "recessed-bathtub",
+     "shower-wet-floor",
+     "rope-wall-fitting"
+    ],
+    "assignment": {
+     "fit": "strong",
+     "stance": "follows",
+     "basis": [
+      {
+       "at": 263,
+       "end": 278,
+       "words": "lot of good things happen. So it feels like there's hot water in a hole dug in the ground and you're soaking in it. It's very rustic. You feel like an animal taking a"
+      }
+     ],
+     "why": "The sunk floor puts the bath at the level of the planting outside.",
+     "source": "gold-mapping"
+    }
+   },
+   {
+    "id": "4fEeh-8OFT8/low-bedroom",
+    "film": "4fEeh-8OFT8",
+    "feature": "low-bedroom",
+    "title": "Low bedroom with garden-level views",
+    "place_title": "Lower bedroom",
+    "part_of": {
+     "id": "main-dwelling",
+     "title": "Lowered-floor house behind the gatehouse"
+    },
+    "phase": "current",
+    "category": "Life",
+    "terms": [
+     "bedroom"
+    ],
+    "evidence_status": "visual_and_spoken",
+    "seen_or_said": "seen and said",
+    "description": "The bedroom’s low sleeping surfaces sit beside garden glazing, with storage incorporated into the wall at their heads. Masahiro Harada explains that lowering the floor places a reclining person’s sightline alongside the grass and plants, making it feel like lying outdoors. He compares this close view of nature in central Tokyo to an insect’s perspective.",
+    "unknown": "The floor level relative to surveyed ground and the sleeping surfaces’ dimensions are unknown.",
+    "thumbnail": "review/4fEeh-8OFT8/sample-0091.jpg",
+    "moments": {
+     "frames": [
+      290.5,
+      322.5,
+      348.5
+     ],
+     "spoken": [
+      [
+       277.5,
+       343.5
+      ]
+     ]
+    },
+    "claims": [],
+    "figures": [],
+    "kinded": {},
+    "parts_counted": [
+     "bedroom-bin-wall"
+    ],
+    "assignment": {
+     "fit": "strong",
+     "stance": "follows",
+     "basis": [
+      {
+       "at": 278,
+       "end": 344,
+       "words": "bath. Here too, the floor is lowered a little so when you lie down here it feels like you're lying in a grassy field. You get a perspective like you're looking at the grass from the side. You feel like a grasshopper or a locust, and you can relax as if you're lying on the ground. Even though it's in the middle of Tokyo, you can feel nature. That was an old fence, so we made a wall garden on the wall, like putting it in a pocket. When you lie down here, your line of sight is just right to see the green next door, so it's kind of like a house with a hole in it, I don't know, but this is the kind of fun you get just by lowering the"
+      }
+     ],
+     "why": "Lying down puts the garden at eye level, as if resting in the grass.",
+     "source": "gold-mapping"
+    }
+   }
+  ]
+ },
+ "checks": []
+}
